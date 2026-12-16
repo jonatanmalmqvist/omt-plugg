@@ -145,27 +145,68 @@ function mkDict(){
 }
 
 
+// ---- Synk via privat GitHub-repo (samma framsteg och nyckel på mobil och dator)
+const GH="omt_gh",REPO="jonatanmalmqvist/omt-plugg-data",FIL="state.json",URL="https://api.github.com/repos/"+REPO+"/contents/"+FIL;
+const tok=()=>{try{return localStorage.getItem(GH)||""}catch(e){return ""}};
+let sha=null,synkFel="";const sset=Storage.prototype.setItem;
+const b64e=t=>btoa(String.fromCharCode(...new TextEncoder().encode(t)));
+const b64d=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\n/g,"")),c=>c.charCodeAt(0)));
+function hamta(forst){ // synkront före appen, så att appen startar med senaste läget
+ if(!tok())return;
+ try{const x=new XMLHttpRequest();x.open("GET",URL+"?t="+Date.now(),false);x.setRequestHeader("Authorization","Bearer "+tok());x.setRequestHeader("Accept","application/vnd.github+json");x.send();
+  if(x.status===404){sha=null;return}
+  if(x.status!==200){synkFel=x.status===401?"GitHub-token fungerar inte":"Synk misslyckades ("+x.status+")";return}
+  const j=JSON.parse(x.responseText);sha=j.sha;const R=JSON.parse(b64d(j.content));
+  const L=JSON.parse(localStorage.getItem("omt_s")||"{}");
+  if(R.key&&!key())localStorage.setItem(KEY,R.key);
+  if(R.S&&(forst||(R.S.upd||0)>(L.upd||0))){sset.call(localStorage,"omt_s",JSON.stringify(R.S));sset.call(localStorage,"omt_c",JSON.stringify(R.C||{}));return true}
+ }catch(e){synkFel="Ingen kontakt med GitHub"}
+}
+let pt=null,busy=false,igen=false;
+async function skicka(){
+ if(!tok())return;if(busy){igen=true;return}busy=true;
+ try{
+  const body=()=>JSON.stringify({message:"synk",sha:sha||undefined,content:b64e(JSON.stringify({S:JSON.parse(localStorage.getItem("omt_s")||"{}"),C:JSON.parse(localStorage.getItem("omt_c")||"{}"),key:key()||undefined}))});
+  const h={"Authorization":"Bearer "+tok(),"Accept":"application/vnd.github+json","Content-Type":"application/json"};
+  let r=await fetch(URL,{method:"PUT",headers:h,body:body(),keepalive:true});
+  if(r.status===409||r.status===422){const g=await fetch(URL+"?t="+Date.now(),{headers:h});if(g.ok){sha=(await g.json()).sha;r=await fetch(URL,{method:"PUT",headers:h,body:body()})}}
+  if(r.ok){sha=(await r.json()).content.sha;synkFel="";visa()}else synkFel=r.status===401?"GitHub-token fungerar inte":"Synk misslyckades ("+r.status+")";
+ }catch(e){synkFel="Ingen kontakt med GitHub"}
+ busy=false;if(igen){igen=false;skicka()}
+}
+Storage.prototype.setItem=function(k,v){sset.call(this,k,v);if(this===localStorage&&(k==="omt_s"||k==="omt_c")){clearTimeout(pt);pt=setTimeout(skicka,2500)}};
+let dold=0;addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){dold=Date.now();if(pt){clearTimeout(pt);pt=null;skicka()}}else if(dold&&Date.now()-dold>60000&&!busy&&!pt){if(hamta())location.reload()}});
+hamta();
+
 // Flytt av framsteg från Claude-versionen (en gång per telefon)
 try{const x=new XMLHttpRequest();x.open("GET","flytt.json?"+Date.now(),false);x.send();
  if(x.status===200){const F=JSON.parse(x.responseText),flag="omt_flytt_"+F.id;
-  if(!localStorage.getItem(flag)){
-   const s=JSON.parse(localStorage.getItem("omt_s")||"{}"),c=JSON.parse(localStorage.getItem("omt_c")||"{}");
+  const s0=JSON.parse(localStorage.getItem("omt_s")||"{}");
+  if(!localStorage.getItem(flag)&&!(s0.flyttat||[]).includes(F.id)){
+   const s=s0,c=JSON.parse(localStorage.getItem("omt_c")||"{}");
    s.xp=(s.xp||0)+(F.S.xp||0);s.rxp=s.rxp||{};for(const k in F.S.rxp)s.rxp[k]=(s.rxp[k]||0)+F.S.rxp[k];
    s.days=s.days||{};for(const d in F.S.days)if(!s.days[d])s.days[d]=F.S.days[d];
    if(F.S.ejKlar&&!s.days[F.S.ejKlar.d]?.fall)s.ejKlar=F.S.ejKlar;
-   for(const k in F.C)if(!c[k])c[k]=F.C[k];
+   for(const k in F.C)if(!c[k])c[k]=F.C[k];s.flyttat=(s.flyttat||[]).concat(F.id);s.upd=Date.now();
    localStorage.setItem("omt_s",JSON.stringify(s));localStorage.setItem("omt_c",JSON.stringify(c));localStorage.setItem(flag,"1")}}}catch(e){}
 
 window.claude={use:async n=>n==="sample"?(key()?sample:null):n==="tts"?("speechSynthesis" in window?tts:null):n==="dictation"?mkDict():null};
 
-// Knapp i sidhuvudet för nyckeln
+// Knapp i sidhuvudet: synk och nyckel
+let knapp=null;
+function visa(){if(!knapp)return;knapp.textContent=!tok()?"Koppla synk":synkFel?"⚠ Synk":!key()?"Lägg in nyckel":"Lärare ✓ · synk ✓"}
 addEventListener("DOMContentLoaded",()=>{
  const top=document.querySelector(".top");if(!top)return;
- const b=document.createElement("button");b.className="pill";b.style.border="0";b.style.cursor="pointer";
- b.textContent=key()?"Lärare ✓":"Lägg in nyckel";
- b.onclick=()=>{const v=prompt(key()?"Ny API-nyckel (lämna tomt för att ta bort):":"Klistra in API-nyckeln från Claude Console (arbetsytan OMT-plugg):","");
-  if(v===null)return;try{v.trim()?localStorage.setItem(KEY,v.trim()):localStorage.removeItem(KEY)}catch(e){}location.reload()};
- top.appendChild(b);
+ knapp=document.createElement("button");knapp.className="pill";knapp.style.border="0";knapp.style.cursor="pointer";visa();
+ knapp.onclick=()=>{
+  if(synkFel&&tok()&&!confirm(synkFel+". Vill du byta GitHub-token?"))return;
+  if(!tok()||synkFel){const v=prompt("Klistra in GitHub-token (gäller bara repot omt-plugg-data). Samma token på mobil och dator:","");if(v===null)return;
+   if(v.trim()){sset.call(localStorage,GH,v.trim());synkFel="";sha=null;
+    hamta(true);if(!synkFel)skicka().then(()=>location.reload());else{alert(synkFel);visa()}return}}
+  const v=prompt(key()?"Ny API-nyckel (lämna tomt för att ta bort):":"Klistra in API-nyckeln från Claude Console (arbetsytan OMT-plugg). Den sparas privat och följer med till dina andra enheter:","");
+  if(v===null)return;try{v.trim()?localStorage.setItem(KEY,v.trim()):localStorage.removeItem(KEY)}catch(e){}
+  skicka().then(()=>location.reload())};
+ top.appendChild(knapp);
 });
 })();
 

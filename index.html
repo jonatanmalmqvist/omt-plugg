@@ -295,7 +295,7 @@ function v_kort(){
  const c=Q[qi],d=day();
  if(!c&&inPass()){d.kortKlar=1;save();route();return}
  if(!c){app.innerHTML=`<h1>Kort</h1><p>Inga kort kvar i dag. Snyggt.</p><p class="mut">${d.kort} repetitioner i dag.</p><a class="btn y" href="#hem" style="text-decoration:none;display:inline-block">Till dagens pass</a>`;return}
- app.innerHTML=`<p class="mut">${esc(RN[c.r])} · ${Math.min(d.kort,GOAL_KORT)} av ${GOAL_KORT} i dag · ${Q.length-qi} kvar i kön</p>
+ app.innerHTML=`<p class="mut">${CARDS[c.id]?"Repetition: "+esc(RN[c.r]||"eget kort"):"Nytt: "+esc(RN[c.r]||"eget kort")} · ${Math.min(d.kort,GOAL_KORT)} av ${GOAL_KORT} i dag · ${Q.length-qi} kvar i kön</p>
  <div class="card">${(S.svagKo||[]).includes(c.id)?`<p class="mut" style="margin:0 0 6px">Från ditt senaste fall</p>`:""}<div class="q">${esc(c.q)}</div>${visad?`<div class="a">${esc(c.a)}</div>${c.varfor?`<div class="why"><b>Varför det spelar roll:</b> ${esc(c.varfor)}</div>`:""}${c.las||c.kalla?`<details class="las"><summary>Läs på</summary>${c.las?`<p>${esc(c.las)}</p>`:""}${c.kalla?`<div class="src">Källa: ${esc(c.kalla)}</div>`:""}</details>`:""}`:""}</div>
  ${visad?`<div class="grade"><button class="btn g" data-g="1">Igen</button><button class="btn g" data-g="2">Svårt</button><button class="btn" data-g="3">Bra</button><button class="btn y" data-g="4">Lätt</button></div>`:`<p class="mut">Säg svaret högt först.</p><button class="btn y" id="vis" style="width:100%">Visa svar</button>`}`;
  if(!visad)$("#vis").onclick=()=>{visad=true;v_kort()};

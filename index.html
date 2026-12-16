@@ -406,14 +406,14 @@ function v_fall(){
  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>avsluta(+b.dataset.s));
 }
 function facitHTML(){const f=FL.f.facit||{},L=(a,fn)=>(a||[]).map(fn).join("");
- return `<div class="card fac"><h2 style="margin-top:0">Facit</h2><p><b>Diagnos:</b> ${esc(FL.f.diagnos)}</p>
+ return `<div class="card" style="border:2px solid var(--y,#ffe500)"><p style="margin-top:0"><b>Välj betyg för att spara fallet</b>. Sedan går passet vidare.</p><div class="row"><button class="btn g" data-s="1">Underkänt</button><button class="btn" data-s="2">Godkänt</button><button class="btn y" data-s="3">Väl godkänt</button></div></div><div class="card fac"><h2 style="margin-top:0">Facit</h2><p><b>Diagnos:</b> ${esc(FL.f.diagnos)}</p>
  <h3>1 Struktur</h3><p>${esc(f.struktur)}</p><h3>2 Smärta</h3><p>${esc(f.smarttyp)}</p><h3>3 Patokinesiologi / kinesiopatologi</h3><p>${esc(f.patokin)}</p>
  <h3>4 Bidragande</h3><ul class="ul">${L(f.bidragande,x=>`<li><b>${esc(x.fynd_i_fallet)}</b>: ${esc(x.varfor)}</li>`)}</ul>
  <h3>5 Diff</h3><ul class="ul">${L(f.diff,x=>`<li><b>${esc(x.diagnos)}</b>: ${esc(x.diffa_bort_med)}</li>`)}</ul>
  <h3>6 Undersökning</h3><ul class="ul">${L(f.undersokning,x=>`<li><b>${esc(x.steg)}: ${esc(x.test)}</b> · ${esc(x.varfor)}</li>`)}</ul>
  <h3>7 Behandling</h3><ul class="ul">${L(f.behandling,x=>`<li><b>${esc(x.atgard)}</b>: ${esc(x.motivering)}. Dos: ${esc(x.dos)}. KI: ${esc(x.ki)}</li>`)}</ul>
  ${(f.fallgropar||[]).length?`<h3>Fallgropar</h3><ul class="ul">${L(f.fallgropar,x=>`<li>${esc(x)}</li>`)}</ul>`:""}</div>
- <p>Hur gick det?</p><div class="row"><button class="btn g" data-s="1">Underkänt</button><button class="btn" data-s="2">Godkänt</button><button class="btn y" data-s="3">Väl godkänt</button></div>`}
+`}
 function avsluta(s){const ek=FL.ejKlar&&S.ejKlar;if(ek){(S.days[S.ejKlar.d]??={kort:0,schema:0,quiz:0,fall:0}).fall=1;delete S.ejKlar}else day().fall=1;const rt=[...FL.msgs].reverse().find(m=>m.role==="assistant"&&FL.rattad);S.logs.unshift({d:today(),r:FL.r,id:FL.f.id,s,txt:(FL.rattning||"").slice(0,3000)});S.logs=S.logs.slice(0,40);addXP(30+20*s,FL.r);tts?.stop?.();FL.s=s;analysera(FL);FL=null;sparaFL();if(ek)location.hash="#hem";else if(inPass())route();else location.hash="#logg"}
 function prompt0(){return LARARE+"\n\n---\nFALLET (läs upp exakt så här):\n"+FL.f.text+"\n\nFACIT (hemligt, visa aldrig under förhöret, använd bara vid rättning):\n"+JSON.stringify({diagnos:FL.f.diagnos,...FL.f.facit})+"\n\nUndersökningsschemat för regionen i programmets ordning:\n"+(DATA[FL.r].schema||[]).map(s=>s.steg+": "+(s.punkter||[]).map(p=>p.vad).join("; ")).join("\n")+svagText()+"\n\n---\nBörja nu: säg en kort hälsning, läs upp fallet ordagrant och ställ fråga 1. Inget annat."}
 async function starta(){if(!sample)return;FL.msgs=[{role:"user",content:prompt0()}];await fraga()}

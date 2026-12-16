@@ -1,0 +1,1772 @@
+{
+ "id": "armbage",
+ "namn": "Armbåge och underarm",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "S0095H Armbåge underarm US och beh VT26_final rev.docx (lathunden saknar anamnes)",
+   "punkter": [
+    {
+     "vad": "Utbredning: lokalt vid epikondylen eller ned i underarm/hand",
+     "varfor": "lokal = sena/led, följer nerv eller dermatom = nerv/rot"
+    },
+    {
+     "vad": "Debut: trauma (fall på sträckt arm) eller smygande",
+     "varfor": "trauma → tänk fraktur caput radii/ligament, smygande → överbelastning"
+    },
+    {
+     "vad": "Smärtkaraktär: värk, huggande, pirr/domning",
+     "varfor": "pirr/domning → nerv, belastningsvärk → sena/led"
+    },
+    {
+     "vad": "Låsningar/upphakningar",
+     "varfor": "fria kroppar, artros, ledhinder"
+    },
+    {
+     "vad": "Duration och utvecklingsfas",
+     "varfor": "akut/subakut/långvarig styr dos och belastning"
+    },
+    {
+     "vad": "Provokation/avlastning: grepp, lyft, vrida, böjd armbåge länge",
+     "varfor": "grepp/lyft → extensorer/flexorer, lång flexion → n. ulnaris"
+    },
+    {
+     "vad": "Arbete/fritid: repetitivt grepp, racket, golf, kast",
+     "varfor": "hitta överbelastningen = bidragande orsak"
+    },
+    {
+     "vad": "Mediciner, röntgen, andra sjukdomar (RA, diabetes)",
+     "varfor": "röda flaggor och systemiska riskfaktorer"
+    },
+    {
+     "vad": "Tidigare behandling/effekt, tidigare utredning",
+     "varfor": "upprepade kortisoninjektioner → sämre på lång sikt"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Carrying angle 5–10° valgus",
+     "varfor": "Stor vinkel + armen tvingas rak (curl, tricepspress) → kompression medialt"
+    },
+    {
+     "vad": "Extensionsvinkel: några grader från full ext",
+     "varfor": "normalt pga tonus. Hyperextension → tänk generell hypermobilitet"
+    },
+    {
+     "vad": "Olekranon: rak linje med epikondylerna i ext, triangel i 90° flex",
+     "varfor": "avvikelse → fraktur/luxation"
+    },
+    {
+     "vad": "Svullnad över led/er",
+     "varfor": "bursit/inflammation"
+    },
+    {
+     "vad": "Muskulatur, ärr, cyanos",
+     "varfor": "atrofi → nerv. Ärr → adherenser, rörelseinskränkning, nervpåverkan. Cyanos → syrebrist"
+    }
+   ]
+  },
+  {
+   "steg": "Funktionella test/ADL",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Humeroscapulär rytm",
+     "varfor": "Smärta 60–120° = GH-led. 170–180° = AC-led"
+    },
+    {
+     "vad": "Hand mot motsatt axel, hand i nacke, hand bakom rygg",
+     "varfor": "AC-ledssmärta. UR + abd (n. ulnaris). GH IR + add"
+    },
+    {
+     "vad": "Lucia och omvänd Lucia",
+     "varfor": "karpaltunnel och handledsrörlighet"
+    },
+    {
+     "vad": "Handslag (dubbelgrepp)",
+     "varfor": "neurologiska problem, äldre, tennisarmbåge"
+    },
+    {
+     "vad": "Pincettgrepp",
+     "varfor": "efter trauma mot handled, stukning tumme, nerv, artrit/artros i fingrar"
+    },
+    {
+     "vad": "Patientens besvärsrörelse",
+     "varfor": "vilken struktur belastas, används som retest"
+    }
+   ]
+  },
+  {
+   "steg": "Screening närliggande leder",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Nacke, axel och hand utifrån anamnes: nerv, led, muskel",
+     "varfor": "återskapas armbågssmärtan → refererad. C5–C6 kan ge lateral armbågssmärta"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv och passiv rörlighet",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Armbågsflexion 150°, extension 0/-5°",
+     "varfor": "flex mer inskränkt än ext (90/10°) → kapselmönster HU"
+    },
+    {
+     "vad": "Underarmens pronation och supination (sup 80/90°)",
+     "varfor": "pro och sup lika inskränkta → HR/radioulnarlederna"
+    },
+    {
+     "vad": "Rörelsens kvalitet och endfeel",
+     "varfor": "Kompensation med axeln. Hårt endfeel tidigt → benhinder"
+    }
+   ]
+  },
+  {
+   "steg": "Ledtester",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Humeroradialleden (fig 20, \"dansen\")",
+     "varfor": "Mekaniskt hinder, ömhet → leden"
+    },
+    {
+     "vad": "Humeroradialleden ryggliggande: fixera humerus, dra radius distalt (full ext + sup)",
+     "varfor": "HR loose packed = HU close packed → radius isoleras"
+    },
+    {
+     "vad": "Humeroulnarleden (fig 24a): sidliggande, 70° flex + 10° sup",
+     "varfor": "Nedsatt → inskränkt flex/ext. Akta n. ulnaris"
+    },
+    {
+     "vad": "Proximala radioulnarleden (fig 19a–f): 70° flex + ca 35° sup, konvex",
+     "varfor": "nedsatt → inskränkt pro/sup proximalt"
+    },
+    {
+     "vad": "Distala radioulnarleden (fig 17a–18c): ca 10° sup, konkav",
+     "varfor": "nedsatt → inskränkt pro/sup distalt"
+    },
+    {
+     "vad": "Diff-test HR/HU (Petty s. 285): flektera in i smärta, backa, kompression via radius (radialdev) resp. ulna (ulnardev)",
+     "varfor": "ont via radius → HR, via ulna → HU"
+    }
+   ]
+  },
+  {
+   "steg": "Stabilitets-/vacklingstest",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Vacklingstest medialt och lateralt i något flekterat läge",
+     "varfor": "Normalt bilbältesstopp. Glipa/mjukt stopp → UCL- resp. LCL-skada"
+    }
+   ]
+  },
+  {
+   "steg": "Neurologi",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Grovkraft, sensibilitet och reflexer",
+     "varfor": "dermatom + myotom + reflex → rot. Följer perifer nerv → entrapment"
+    },
+    {
+     "vad": "Neurodynamiska test: medianus 1 och 2, radialis, ulnaris",
+     "varfor": "pat:s symtom + sidskillnad + ändras vid differentiering → mekanosensitiv nerv"
+    },
+    {
+     "vad": "Palpera n. medianus: överarmen framför pulsen, ulnart om bicepssenan, radialt om palmaris longus",
+     "varfor": "ömhet/symtom jämfört med andra sidan → kläm just där"
+    },
+    {
+     "vad": "Palpera n. radialis: dorsalt om deltoideusfästet, lateralt om bicepssenan, botten av snusgropen",
+     "varfor": "ömhet/symtom → radialtunnel/supinator"
+    },
+    {
+     "vad": "Palpera n. ulnaris: överarmen bakom pulsen, mediala kärringhålan, insidan av pisiforme",
+     "varfor": "ömhet/symtom → cubitaltunnel/Guyon"
+    },
+    {
+     "vad": "Tinel + kvarhållen flex 3–5 min över sulcus n. ulnaris (utöver lathunden)",
+     "varfor": "symtom → cubitaltunnelsyndrom"
+    }
+   ]
+  },
+  {
+   "steg": "Isometrisk kontraktion",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 3–4",
+   "punkter": [
+    {
+     "vad": "Handledens extensorer: ECRL, ECRB, ECU, extensor digitorum",
+     "varfor": "vilken muskel. ECRL fäster proximalt om epikondylen"
+    },
+    {
+     "vad": "Pronator teres och supinator (armbåge 90°)",
+     "varfor": "ont → flexor/pronator resp. supinator"
+    },
+    {
+     "vad": "ECRL mot brachioradialis",
+     "varfor": "ECRL: dorsalflex + radialdev. Brachioradialis: armbågsflex med tummen upp"
+    },
+    {
+     "vad": "Hand- och handledsflexorer: FCR, FCU, palmaris longus, FDS, FDP",
+     "varfor": "ont → medial epikondylalgi"
+    }
+   ]
+  },
+  {
+   "steg": "Test av töjbarhet",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Handledsextensorer, handledsflexorer, fingerextensorer, fingerflexorer sittande",
+     "varfor": "musklerna går över armbågen → testa med rak armbåge"
+    }
+   ]
+  },
+  {
+   "steg": "Specifika test",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "3-stegstest: grovkraft, töjning, palpation",
+     "varfor": "2 av 3 positiva → tendinopati. Tänk exakt vilken muskel som ska tränas"
+    },
+    {
+     "vad": "Laterala epikondylen: ECRL och ECRB (även ECU, ext. digitorum, supinator)",
+     "varfor": "lateral epikondylalgi"
+    },
+    {
+     "vad": "Mediala epikondylen: flexorerna (FCU, FCR, palmaris longus, FDS, pronator teres)",
+     "varfor": "medial epikondylalgi"
+    },
+    {
+     "vad": "Diffa perifer nerv vid långvariga besvär",
+     "varfor": "nervkomponent kan likna tendinopati"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "9.-Armbåge-Underarm.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "ECRL + brachioradialis proximalt om laterala epikondylen",
+     "varfor": "skilj från ECRB/ext. digitorum/ECU/supinator på epikondylen"
+    },
+    {
+     "vad": "ECRB, extensor digitorum, ECU och supinator på laterala epikondylen",
+     "varfor": "ömt fäste → tendinopati"
+    },
+    {
+     "vad": "Värme, smärta, svullnad",
+     "varfor": "inflammation/infektion"
+    },
+    {
+     "vad": "Bony landmarks",
+     "varfor": "orientering och jämförelse med andra sidan"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Lateral epikondylalgi (tennisarmbåge, LET)",
+   "kanns_igen_pa": [
+    "30–60 år",
+    "smärta vid laterala epikondylen, ev. ned över extensorerna men inte till handen",
+    "ont vid grepp och lyft (kopp, sax, handslag) och vid vridning (nyckel)",
+    "ökad repetitiv belastning",
+    "ingen nacksmärta, inga domningar"
+   ],
+   "struktur": "Gemensamma extensorursprunget på laterala epikondylen, oftast ECRB (även ext. digitorum, ECU, supinator). Överbelastning → tendinopati, oftast degenerativ, inte inflammation (Day 2019)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är lokal, belastningsberoende och kommer vid grepp/kontraktion. Inflammatoriskt inslag möjligt tidigt (lätt morgonstelhet). Inte neuropatisk eftersom parestesier saknas",
+   "patokin": "Kinesiopatologi eftersom upprepad belastning (repetitivt grepp där extensorerna stabiliserar handleden) har gett besvären",
+   "bidragande_leta_efter": [
+    "mer repetitivt grepp än vanligt (sax, verktyg, mus)",
+    "lyfter med handflatan ned",
+    "racketsport: ny racket, greppstorlek, backhandteknik",
+    "ålder 30–60, diabetes, högt kolesterol (Day 2019)",
+    "nack-/bröstryggsbesvär, statiska positioner",
+    "upprepade kortisoninjektioner"
+   ],
+   "diff": [
+    {
+     "diagnos": "Refererad smärta C5–C6 / övre bröstrygg",
+     "skiljer_sig": "nacksmärta, pirr, smärta bortom underarmen",
+     "diffa_bort_med": "screena nacken + neurologi. Bättre direkt efter nackbehandling → refererad"
+    },
+    {
+     "diagnos": "Radialtunnelsyndrom",
+     "skiljer_sig": "ömt över supinatorn ca 4 fingerbredder distalt om epikondylen",
+     "diffa_bort_med": "resisterad supination, RNT, palpation n. radialis"
+    },
+    {
+     "diagnos": "Triggerpunkter (supraspinatus, supinator, triceps, subclavius)",
+     "skiljer_sig": "ingen lokal senförklaring",
+     "diffa_bort_med": "tryck på TrP återskapar smärtan"
+    },
+    {
+     "diagnos": "HR-led / prox. radioulnarled",
+     "skiljer_sig": "ömt i ledspringan, ont vid pro/sup",
+     "diffa_bort_med": "ledtest HR/PRU, diff-test (kompression via radius)"
+    },
+    {
+     "diagnos": "LCL-skada / fraktur caput radii",
+     "skiljer_sig": "kräver trauma",
+     "diffa_bort_med": "varusstress, palpation caput radii, röntgen"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Screening närliggande leder",
+     "test": "screena nacke, bröstrygg, axel",
+     "positivt_betyder": "armbågssmärtan återskapas → refererad"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "armbåge + handled",
+     "positivt_betyder": "ofta full, ont i palmarflex med pronerad underarm → extensorerna"
+    },
+    {
+     "steg": "Ledtester",
+     "test": "HR och PRU + diff-test",
+     "positivt_betyder": "ömt/nedsatt ledspel → leden bidrar"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "neurologi C5–C7, RNT, palpation n. radialis",
+     "positivt_betyder": "nervkomponent"
+    },
+    {
+     "steg": "Isometrisk kontraktion",
+     "test": "ECRL mot brachioradialis, greppstyrka",
+     "positivt_betyder": "exakt muskel att träna, greppstyrka som mått"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "3-stegstest (kontraktion, töjning med rak armbåge, palpation)",
+     "positivt_betyder": "2 av 3 med igenkänning → tendinopati"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information och belastningsstyrning (lyft med handflatan upp, tjockare handtag)",
+     "motivering": "överbelastning är orsaken → undvik det som utlöser men vila inte helt",
+     "dos": "löpande",
+     "ki": "total vila"
+    },
+    {
+     "atgard": "Progressiv extensorträning (Day 2019)",
+     "motivering": "igenkänning vid kontraktion i 3-stegstestet = tendinopati",
+     "dos": "fas 1 isometriskt/isotont 3 × 10 utan symtom → fas 2 lätt last upp till 3 × 15, 60 s vila → fas 3 tung last. Öka när ingen träningsvärk efter 24 h",
+     "ki": "träning som gör det sämre dagen efter"
+    },
+    {
+     "atgard": "Skapulaträning (serratus anterior, trapezius)",
+     "motivering": "svag skapula → mer last distalt (Day 2019)",
+     "dos": "samma faser som extensorträningen",
+     "ki": "smärtprovokation"
+    },
+    {
+     "atgard": "Mulligan MWM: fixera humerus, glid underarmen radialt, pat greppar/dorsalflekterar",
+     "motivering": "greppsmärta som försvinner med lateral glid",
+     "dos": "5 s grepp × 6–10",
+     "ki": "MWM ska vara smärtfri"
+    },
+    {
+     "atgard": "Töjning extensorer (rak armbåge, pronation, palmarflex)",
+     "motivering": "stramt/ont vid töjtest",
+     "dos": "30 s × 3, 3 ggr/dag",
+     "ki": "aggressiv töjning vid fästessmärta"
+    },
+    {
+     "atgard": "Traktion HR/PRU grad 1–2",
+     "motivering": "BARA om ledtestet visar ömhet/nedsatt ledspel",
+     "dos": "10–15 s × 8–10, totalt 5–10 min, retest",
+     "ki": "inget ledfynd = ingen ledbehandling"
+    }
+   ]
+  },
+  {
+   "namn": "Medial epikondylalgi (golfarmbåge)",
+   "kanns_igen_pa": [
+    "smärta vid och strax nedanför mediala epikondylen",
+    "ont vid grepp, palmarflex och pronation",
+    "golf, topspin-forehand, kast, repetitivt arbete",
+    "ovanligare än lateral"
+   ],
+   "struktur": "Gemensamma flexorursprunget på mediala epikondylen, främst pronator teres + FCR (även FCU, palmaris longus, FDS). Överbelastning → tendinopati",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är lokal och kommer vid grepp, palmarflex och pronation. Pirr dig IV–V → n. ulnaris irriterad (neuropatiskt inslag)",
+   "patokin": "Kinesiopatologi eftersom repetitiv belastning/teknik (golfsving, forehand, kast) har gett besvären",
+   "bidragande_leta_efter": [
+    "golf, tennis, kastidrott, ny teknik/utrustning",
+    "repetitivt grepp/lyft, ökad mängd",
+    "gym med fel armbågsvinkel (stor carrying angle tvingas rak)"
+   ],
+   "diff": [
+    {
+     "diagnos": "Cubitaltunnelsyndrom",
+     "skiljer_sig": "pirr dig V + ½ IV",
+     "diffa_bort_med": "Tinel i sulcus, kvarhållen flex, UNT"
+    },
+    {
+     "diagnos": "UCL-skada",
+     "skiljer_sig": "kastidrott, ev. \"pop\"",
+     "diffa_bort_med": "valgusstress i ext + lätt flex: glipa/mjukt stopp"
+    },
+    {
+     "diagnos": "Pronatorsyndrom",
+     "skiljer_sig": "pirr i medianus område",
+     "diffa_bort_med": "isometrisk pronation med armbågen 90°"
+    },
+    {
+     "diagnos": "Refererad från nacken",
+     "skiljer_sig": "nacksmärta, neurologi påverkad",
+     "diffa_bort_med": "screena nacken + neurologi"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "carrying angle",
+     "positivt_betyder": "stor vinkel → medial kompression vid rak arm"
+    },
+    {
+     "steg": "Stabilitets-/vacklingstest",
+     "test": "valgusstress",
+     "positivt_betyder": "glipa → UCL"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "Tinel + palpation n. ulnaris, UNT",
+     "positivt_betyder": "nervkomponent"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "3-stegstest medialt (palmarflex + pronation, töjning med rak armbåge, palpation)",
+     "positivt_betyder": "2 av 3 → tendinopati"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information, ändra teknik",
+     "motivering": "överbelastning → undvik det som utlöser",
+     "dos": "löpande",
+     "ki": "total vila"
+    },
+    {
+     "atgard": "Progressiv flexor/pronatorträning",
+     "motivering": "tendinopati (Clin Sports Med: behandla som LET)",
+     "dos": "låg last, många reps, får provocera men inte sämre dagen efter. Tendinos: tyngre, gärna excentriskt, VAS max 5",
+     "ki": "sämre dagen efter"
+    },
+    {
+     "atgard": "Töjning flexorer (rak armbåge, supination, dorsalflex)",
+     "motivering": "stramt/ont vid töjtest",
+     "dos": "30 s × 3",
+     "ki": "aggressiv töjning vid fästessmärta"
+    },
+    {
+     "atgard": "Slider n. ulnaris",
+     "motivering": "BARA om nervfynd (UNT +)",
+     "dos": "låg, smärtfritt, prova på rummet",
+     "ki": "tilltagande pirr/svaghet → utred nerven"
+    }
+   ]
+  },
+  {
+   "namn": "Cubitaltunnelsyndrom (n. ulnaris vid armbågen)",
+   "kanns_igen_pa": [
+    "pirr/domning dig V + ½ IV, både handflata och handrygg",
+    "värre med böjd armbåge (telefon, sover med böjda armar, lutar på armbågen)",
+    "ömt medialt bakom epikondylen",
+    "senare svag dig IV–V, svårt nypa tumme mot lillfinger"
+   ],
+   "struktur": "N. ulnaris i cubitaltunneln mellan mediala epikondylen och olekranon (även mellan FCU-huvudena). Kompression, traktion eller subluxerande nerv",
+   "smarttyp": "Perifer neuropatisk eftersom parestesierna följer n. ulnaris och inte ett dermatom. Handryggen med → skadan sitter proximalt om Guyons kanal",
+   "patokin": "Oftast kinesiopatologi eftersom långvarig flexion/tryck har gett besvären. Patokinesiologi om fraktur, artros eller valgusinstabilitet är orsaken",
+   "bidragande_leta_efter": [
+    "sover med böjda armar, telefon, armbågen mot bordskant",
+    "kastidrott, gym (stor FCU), klick medialt",
+    "tidigare fraktur/trauma, artros",
+    "nackbesvär"
+   ],
+   "diff": [
+    {
+     "diagnos": "C8-rot",
+     "skiljer_sig": "nacksmärta, dermatom + myotom",
+     "diffa_bort_med": "screena nacke, foramenförsnävning, neurologi"
+    },
+    {
+     "diagnos": "Medial epikondylalgi",
+     "skiljer_sig": "ingen parestesi",
+     "diffa_bort_med": "3-stegstest medialt"
+    },
+    {
+     "diagnos": "Guyons kanal",
+     "skiljer_sig": "bara handflatan dig IV–V, handryggen normal",
+     "diffa_bort_med": "känsel dorsalt, palpation pisiforme/hamatum"
+    },
+    {
+     "diagnos": "TOS / nedre plexus",
+     "skiljer_sig": "besvär med armen över huvudet",
+     "diffa_bort_med": "scalenus/pectoralis minor, armen över huvudet"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Screening närliggande leder",
+     "test": "screena nacke",
+     "positivt_betyder": "symtom återskapas → rot"
+    },
+    {
+     "steg": "Stabilitets-/vacklingstest",
+     "test": "valgusstress",
+     "positivt_betyder": "instabilitet som orsak"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "känsel dig V volart + dorsalt, kraft FDP IV–V, interossei",
+     "positivt_betyder": "bortfall i n. ulnaris område"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "Tinel + kvarhållen flex 3–5 min",
+     "positivt_betyder": "symtom → cubitaltunnel"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "UNT med strukturell differentiering",
+     "positivt_betyder": "mekanosensitiv nerv"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information, avlastning (undvik lång böjd armbåge och tryck, även natt)",
+     "motivering": "flex + tryck klämmer nerven",
+     "dos": "löpande",
+     "ki": "-"
+    },
+    {
+     "atgard": "Sliders n. ulnaris (armbågen still, rör handled och axel/nacke)",
+     "motivering": "UNT + = mekanosensitiv nerv. Ökar cirkulation",
+     "dos": "LÅG, smärtfritt, prova på rummet (antal reps anges inte i kursen)",
+     "ki": "tensioners mycket mer potenta → försiktigt"
+    },
+    {
+     "atgard": "Interface: styv FCU, TrP, ledrörlighet, motorisk kontroll",
+     "motivering": "omgivningen trycker på nerven",
+     "dos": "efter fynd",
+     "ki": "instabilitet → behandla den först"
+    },
+    {
+     "atgard": "Remiss",
+     "motivering": "kraftbortfall, hypotrofi, subluxerande nerv",
+     "dos": "-",
+     "ki": "-"
+    }
+   ]
+  },
+  {
+   "namn": "Radialtunnelsyndrom / supinatorsyndrom (n. interosseus posterior)",
+   "kanns_igen_pa": [
+    "diffus värk lateralt på underarmen, distalt om epikondylen",
+    "repetitiv pro/supination (skruva, vrida)",
+    "\"tennisarmbåge\" som inte blir bättre",
+    "svaga fingrar men ingen dropphand"
+   ],
+   "struktur": "N. radialis djupa gren (n. interosseus posterior) kläms där den går in i supinatorn (Frohses arkad). ECRL får sin gren ovanför armbågen → ingen dropphand",
+   "smarttyp": "Perifer neuropatisk eftersom värken följer nervens förlopp. Kursen: värk, ömhet och utstrålning, inga parestesier, sällan ned till dig I–II",
+   "patokin": "Kinesiopatologi eftersom repetitiv pronation/supination har gett besvären",
+   "bidragande_leta_efter": [
+    "skruvande/vridande arbete, racketsport",
+    "lång tennisarmbåge utan effekt av träning/kortison",
+    "nackbesvär"
+   ],
+   "diff": [
+    {
+     "diagnos": "Lateral epikondylalgi",
+     "skiljer_sig": "ömt PÅ epikondylen",
+     "diffa_bort_med": "3-stegstest, RNT negativ"
+    },
+    {
+     "diagnos": "C6–C7-rot",
+     "skiljer_sig": "nacksmärta, dermatom/reflex",
+     "diffa_bort_med": "screena nacken + neurologi"
+    },
+    {
+     "diagnos": "Saturday night / honeymoon palsy",
+     "skiljer_sig": "kläm i axillen resp. på humerus → dropphand",
+     "diffa_bort_med": "kraft dorsalflex (ECRL), triceps"
+    },
+    {
+     "diagnos": "HR-led/PRU",
+     "skiljer_sig": "ömt i ledspringan",
+     "diffa_bort_med": "ledtest"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Neurologi",
+     "test": "neurologi C5–C8, RNT, palpation n. radialis lateralt om bicepssenan och över supinatorn",
+     "positivt_betyder": "mekanosensitiv n. radialis"
+    },
+    {
+     "steg": "Isometrisk kontraktion",
+     "test": "resisterad supination (armbåge 90°), fingerext mot dorsalflex + radialdev",
+     "positivt_betyder": "smärta → supinator. Svag fingerext men normal ECRL → n. interosseus posterior"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "3-stegstest extensorer",
+     "positivt_betyder": "diffa LET"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Avlastning",
+     "motivering": "repetitiv pro/sup klämmer nerven",
+     "dos": "löpande",
+     "ki": "-"
+    },
+    {
+     "atgard": "Slider n. radialis: armbågen still, rör hand och axel",
+     "motivering": "RNT +",
+     "dos": "LÅG, smärtfritt, prova på rummet",
+     "ki": "tensioners försiktigt"
+    },
+    {
+     "atgard": "Interface: supinatorn (mjukdel, TrP)",
+     "motivering": "ömt/stramt där nerven kläms",
+     "dos": "anges inte i kursen",
+     "ki": "-"
+    },
+    {
+     "atgard": "Remiss",
+     "motivering": "ingen effekt eller kraftbortfall",
+     "dos": "-",
+     "ki": "-"
+    }
+   ]
+  },
+  {
+   "namn": "Stel armbåge/underarm: artros eller efter fraktur/gips",
+   "kanns_igen_pa": [
+    "äldre, tungt arbete/kastidrott, eller tidigare fraktur/luxation med gips",
+    "stel, når inte munnen, kan inte sträcka helt",
+    "ont i ytterlägen, ev. låsningar",
+    "efter gips: kan inte vända handflatan upp"
+   ],
+   "struktur": "Artros: ledbrosk + kapsel HU/HR, osteofyter. Efter fraktur/gips: förkortad kapsel och ligament, adherenser. Inskränkt pro/sup → PRU/DRU",
+   "smarttyp": "Nociceptiv mekanisk eftersom det gör ont vid belastning och i ytterlägen och är lugnt i vila. Inflammatorisk om aktiverad (svullnad, värme, morgonstelhet)",
+   "patokin": "Patokinesiologi eftersom leden (artros/fraktur) ger ändrad rörelse. Kompensation: abd/IR i axeln i stället för pronation",
+   "bidragande_leta_efter": [
+    "ålder, tungt arbete, kastidrott",
+    "fraktur/luxation, hur länge gips",
+    "RA, andra sjukdomar, mediciner",
+    "inaktivitet"
+   ],
+   "diff": [
+    {
+     "diagnos": "Artrit/RA",
+     "skiljer_sig": "flera leder, båda sidor, svullnad, värme",
+     "diffa_bort_med": "anamnes, inspektion → läkare"
+    },
+    {
+     "diagnos": "Fria kroppar",
+     "skiljer_sig": "låsningar, plötsligt hinder",
+     "diffa_bort_med": "anamnes, endfeel"
+    },
+    {
+     "diagnos": "Ej läkt/missad fraktur",
+     "skiljer_sig": "trauma, ömt caput radii",
+     "diffa_bort_med": "palpation → röntgen"
+    },
+    {
+     "diagnos": "Muskulär begränsning",
+     "skiljer_sig": "mjukare endfeel",
+     "diffa_bort_med": "mät i olika lägen av angränsande led, lika inskränkt → led"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "flex/ext/pro/sup",
+     "positivt_betyder": "flex > ext → HU (kapselmönster). Pro = sup → HR/PRU/DRU"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "endfeel",
+     "positivt_betyder": "hårt tidigt → benhinder"
+    },
+    {
+     "steg": "Ledtester",
+     "test": "HR, HU (24a), PRU (19a), DRU (17a)",
+     "positivt_betyder": "nedsatt ledspel → ledbehandling motiverad"
+    },
+    {
+     "steg": "Ledtester",
+     "test": "diff-test HR/HU",
+     "positivt_betyder": "ont via radius → HR, via ulna → HU"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion HU grad 1–2 i viloläge (fig 25)",
+     "motivering": "smärta + nedsatt ledspel → smärtlindring",
+     "dos": "10–15 s × 8–10, totalt 5–10 min, retest",
+     "ki": "ej läkt fraktur"
+    },
+    {
+     "atgard": "Traktion HU grad 3 nära ytterläget + radialglid av ulna (fig 26) eller humerus (fig 27)",
+     "motivering": "kapselmönster + nedsatt ledspel HU",
+     "dos": "10–15 s × 8–10",
+     "ki": "aktiverad artros/artrit (bara grad 1–2), hårt endfeel, osteoporos"
+    },
+    {
+     "atgard": "PRU/DRU-glid grad 3: sup 19c + 18c, pro 19f + 17c",
+     "motivering": "inskränkt pro/sup + nedsatt ledspel",
+     "dos": "10–15 s × 8–10",
+     "ki": "som ovan"
+    },
+    {
+     "atgard": "Aktiv rörlighetsträning hemma + belastad träning",
+     "motivering": "behålla vunnen rörlighet, artros: motverka försämring",
+     "dos": "låg last, många reps, inte i ytterlägen vid smärta",
+     "ki": "fraktur: avlasta först"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "Lateral epikondylalgi",
+   "b": "Radialtunnelsyndrom",
+   "skiljer": [
+    "ömt PÅ epikondylen resp. ca 4 fingerbredder distalt över supinatorn",
+    "ont vid resisterad dorsalflex resp. resisterad supination",
+    "RNT negativ resp. positiv",
+    "radialtunnel: lång tennisarmbåge utan effekt"
+   ]
+  },
+  {
+   "a": "Lateral epikondylalgi",
+   "b": "Refererad smärta C5–C6",
+   "skiljer": [
+    "ingen nacksmärta/pirr resp. nacksmärta, pirr, smärta bortom underarmen",
+    "3-stegstest + resp. nackscreening återskapar smärtan",
+    "neurologi normal resp. påverkad"
+   ]
+  },
+  {
+   "a": "Cubitaltunnelsyndrom",
+   "b": "Guyons kanal",
+   "skiljer": [
+    "känsel dig V + ½ IV både volart och dorsalt resp. bara volart",
+    "Tinel bakom med. epikondylen resp. vid pisiforme/hamatum",
+    "värre med böjd armbåge resp. tryck i handen (cyklister)"
+   ]
+  },
+  {
+   "a": "Radialtunnelsyndrom",
+   "b": "Saturday night / honeymoon palsy",
+   "skiljer": [
+    "ingen dropphand (ECRL-grenen avgår ovanför armbågen) resp. dropphand",
+    "kläm i supinatorn resp. i axillen/på humerus",
+    "Saturday night: även triceps svag"
+   ]
+  },
+  {
+   "a": "Medial epikondylalgi",
+   "b": "UCL-skada",
+   "skiljer": [
+    "smygande överbelastning resp. kast, ev. pop",
+    "3-stegstest + resp. valgusstress glipar",
+    "ömt på epikondylen resp. strax distalt om den"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "carrying-angle",
+   "q": "Vilken carrying angle är normal i armbågen?",
+   "a": "5–10° valgus.",
+   "varfor": "Stor vinkel som tvingas rak ger medial kompression och kan bidra till golfarmbåge.",
+   "las": "Carrying angle är vinkeln mellan över- och underarm i extension med handflatorna framåt. Den är individuell och liknar knäts valgus. Den som har stor vinkel men håller armen rak, t.ex. i bicepscurl eller tricepspress, får kompression på insidan av armbågen. Läraren hade ett fall där smärtan försvann när patienten fick släppa ut armbågarna lite. Fallgrop: att kalla en stor vinkel för fel i sig, det är anpassningen av träningen som är poängen.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Inspektion i vila; S0095H Armbåge dagens anteckningar 20 okt, avsnitt 1"
+  },
+  {
+   "id": "flex-normal",
+   "q": "Vad är normal armbågsflexion?",
+   "a": "Ca 150°.",
+   "varfor": "Når patienten inte munnen saknas flexion, typiskt vid stel armbåge efter gips eller artros.",
+   "las": "Armbågen är främst en gångjärnsled med ca 0–150° rörelse. Flexion har mjukt endfeel eftersom mjukdelarna i armvecket möts. Flexion är den rörelse som tappas mest vid kapselmönster i HU. Du mäter aktivt först och sedan passivt och jämför sidorna. Fallgrop: att missa att 135–150° kan vara normalt hos en muskulös person.",
+   "kalla": "Armbåge-Underarm-Hand-Kompendium, s. 3–4; Pluggblad Armbåge och underarm, s. 1 Normalvärden"
+  },
+  {
+   "id": "ext-normal",
+   "q": "Vad är normal armbågsextension?",
+   "a": "0–5°.",
+   "varfor": "Kan inte sträcka helt är ett av huvudfynden vid stel armbåge.",
+   "las": "I stående står armbågen ofta några grader från full extension på grund av muskeltonus. Passivt ska den nå 0° och vissa har några graders överextension. Extension har hårt endfeel eftersom olekranon går in i fossa olecrani. Vid kapselmönster i HU tappas extension mindre än flexion, ca 90/10°. Fallgrop: att tolka några graders vilovinkel i stående som en inskränkning.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Inspektion i vila; Armbåge-Underarm-Hand-Kompendium, s. 4"
+  },
+  {
+   "id": "prosup-normal",
+   "q": "Vad är normal pronation och supination?",
+   "a": "80–90° vardera.",
+   "varfor": "Efter gips är supinationen ofta nedsatt och patienten kan inte vända handflatan upp.",
+   "las": "Pronation och supination sker när radius roterar runt ulna i PRU och DRU. Testa med armbågen böjd 90° mot kroppen, annars roterar patienten i axeln i stället. Lika inskränkt pronation och supination är kapselmönstret för HR och radioulnarlederna. Jasmines lathund skriver 150° pronation, det är fel. Fallgrop: att mäta med rak arm och få falskt normal rörlighet.",
+   "kalla": "Armbåge-Underarm-Hand-Kompendium, s. 4 (Pronation-supination); S0095H Armbåge dagens anteckningar 20 okt, avsnitt 2"
+  },
+  {
+   "id": "endfeel-ext",
+   "q": "Flexion har mjukt endfeel. Vilket endfeel är normalt i extension?",
+   "a": "Hårt.",
+   "varfor": "Hårt endfeel tidigt i rörelsen tyder på benhinder och då är grad 3 kontraindicerat.",
+   "las": "Endfeel bedömer du passivt i slutet av rörelsen. Extension stoppas normalt av att olekranon går in i sin grop, därför hårt. Kommer ett hårt stopp tidigare än normalt talar det för benhinder, t.ex. osteofyter vid artros. Det går inte att mobilisera bort och hårt endfeel är KI för grad 3. Fallgrop: att föreslå rörelseökande mobilisering utan att ha bedömt endfeel.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 Normalvärden och s. 5 (Stel armbåge, fokus i undersökningen)"
+  },
+  {
+   "id": "kapsel-hu",
+   "q": "Flexion är mycket mer inskränkt än extension. Vilken led misstänker du?",
+   "a": "Humeroulnarleden, kapselmönster ca 90/10°.",
+   "varfor": "Kapselmönster pekar på leden, så du testar ledspel HU och kan motivera traktion.",
+   "las": "Kapselmönster betyder att hela ledkapseln är förkortad eller irriterad och då begränsas rörelserna i ett typiskt förhållande. För HU är flexion mer begränsad än extension. Det ses vid artros och efter gips eller fraktur. Nästa steg är ledtest av HU (fig 24a) för att bekräfta nedsatt ledspel. Fallgrop: att säga kapselmönster för HU när det är pro och sup som är nedsatt.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Kapsulärt mönster"
+  },
+  {
+   "id": "kapsel-prosup",
+   "q": "Pronation och supination är lika inskränkta. Vilka leder misstänker du?",
+   "a": "Humeroradialleden och radioulnarlederna.",
+   "varfor": "Då testar du ledspel i HR, PRU och DRU i stället för HU.",
+   "las": "HR, PRU och DRU deltar alla när radius roterar. Deras kapselmönster är att pronation och supination begränsas lika mycket. Därför räcker inte att testa HU när rotationen är nedsatt. Du testar HR (fig 20), PRU (fig 19a) och DRU (fig 17a). Fallgrop: att bara behandla armbågen och glömma DRU vid handleden.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Kapsulärt mönster och Ledtest"
+  },
+  {
+   "id": "vilo-hu",
+   "q": "Vilken är viloposition i humeroulnarleden?",
+   "a": "Ca 70° flexion och 10° supination.",
+   "varfor": "Där gör du traktion grad 1–2 när målet är smärtlindring.",
+   "las": "Viloposition (loose packed) är läget där kapseln är som mest slapp och ledytorna har minst kontakt. Där är ledspelet störst och lättast att bedöma. HU testas i sidliggande med handflatan upp i det här läget (fig 24a). Smärtlindrande traktion görs också här. Fallgrop: att testa HU i 90°, läraren betonade ca 70°.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Viloposition och Ledtest (fig 24a); S0095H Armbåge dagens anteckningar 20 okt, avsnitt 3c"
+  },
+  {
+   "id": "vilo-hr",
+   "q": "Vilken är viloposition i humeroradialleden?",
+   "a": "Full extension och full supination.",
+   "varfor": "Det är läget där du testar och manipulerar HR.",
+   "las": "HR är loose packed i full extension och supination. Samtidigt är HU closed packed, vilket låser ulna i sin fåra. Därför kan du isolera radius och dra den distalt för att känna ledspelet i HR. Patienten ligger på rygg och du greppar långt distalt på radius. Fallgrop: att blanda ihop HR:s viloläge med HU:s.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Viloposition och Ledtest; S0095H Armbåge dagens anteckningar 20 okt, avsnitt 3b"
+  },
+  {
+   "id": "hr-isolera",
+   "q": "Varför testar du HR i full extension och supination?",
+   "a": "HR är då loose packed och HU closed packed, så radius isoleras.",
+   "varfor": "Då vet du att ömhet eller nedsatt ledspel kommer från HR och inte HU.",
+   "las": "I armbågen är HR och HU ungefär motsatta: när den ena är låst är den andra slapp. I full extension och supination sitter ulna fast i sin fåra. Du fixerar humerus mot dig, har långfingret i ledspringan och drar radius distalt. Greppa långt ned vid handleden där det är mindre mjukdel. Fallgrop: att dra i hela armen så att det blir rörelse och inte traktion i leden.",
+   "kalla": "S0095H Armbåge dagens anteckningar 20 okt, avsnitt 3b; S0095H Armbåge underarm US och beh VT26, Ledtest (Humeroradialleden i liggande)"
+  },
+  {
+   "id": "hu-plan",
+   "q": "Ulna är konkav i HU. Hur lägger du behandlingsplanet?",
+   "a": "Det följer ulnas ledyta och därmed armbågsvinkeln.",
+   "varfor": "Fel plan ger glid åt fel håll, så du måste kunna motivera riktningen.",
+   "las": "Konkavregeln: när den konkava ytan rör sig följer behandlingsplanet med. I HU är ulna konkav, så planet ändras när armbågen böjs eller sträcks. Testar du i en annan vinkel ändras kraftriktningen. I axeln är det tvärtom: caput är konvext och planet ligger still. Fallgrop: att använda samma kraftriktning oavsett armbågsvinkel.",
+   "kalla": "S0095H Armbåge dagens anteckningar 20 okt, avsnitt 3c (Konkav regel)"
+  },
+  {
+   "id": "hu-behandling",
+   "q": "Kapselmönster och nedsatt ledspel i HU. Vilken teknik använder kursen?",
+   "a": "Traktion och radialglid av ulna eller humerus, inte ventral/dorsal glid.",
+   "varfor": "Det är kursens teknik vid inskränkt flex/ext i HU och den du ska beskriva.",
+   "las": "Först traktion i HU (fig 25a och b), grad 1–2 för smärta eller grad 3 för rörlighet. Vid inskränkt flex eller ext ligger patienten på sidan med tumsidan mot golvet. Du glider ulna radialt (fig 26) eller humerus radialt med sandpåse under underarmen (fig 27). Behandla bara om ledtestet visat nedsatt ledspel. Fallgrop: att beskriva ventral eller dorsal glid som i andra leder.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Behandling: Traktion och Vid inskränkt flexion och eller extension (fig 25–27)"
+  },
+  {
+   "id": "pru-sup",
+   "q": "Supinationen är nedsatt. Åt vilket håll glider du caput radii i PRU?",
+   "a": "Volart. Radius är konvex där, glid motsatt.",
+   "varfor": "Konvex eller konkav avgör glidriktningen och det frågar examinatorn efter.",
+   "las": "Konvexregeln: när den konvexa ytan rör sig glider den åt motsatt håll mot rörelsen. I PRU är caput radii konvex mot ulnas urgröpning. Därför glider du caput radii volart för ökad supination (fig 19c). För ökad pronation glider du i stället caput radii dorsalt (fig 19f). Behandla med grad 3 när ledtestet visat nedsatt glid. Fallgrop: att använda samma regel i PRU och DRU.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Vid inskränkt supination (fig 19c); Pluggblad Armbåge och underarm, s. 1 Glid för ökad rörelse"
+  },
+  {
+   "id": "dru-sup",
+   "q": "Supinationen är nedsatt. Åt vilket håll glider du radius i DRU?",
+   "a": "Dorsalt. Radius är konkav där, glid samma håll.",
+   "varfor": "Samma ben har olika regel i PRU och DRU, en vanlig fälla.",
+   "las": "Distalt är radius konkav mot ulnas huvud. Konkavregeln säger att ytan glider åt samma håll som rörelsen. För ökad supination glider du radius dorsalt (fig 18c). För ökad pronation glider du radius volart (fig 17c). DRU:s viloläge är ca 10° supination. Fallgrop: att tro att radius är konvex överallt.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Vid inskränkt supination (fig 18c); Pluggblad Armbåge och underarm, s. 1"
+  },
+  {
+   "id": "diff-hr-hu",
+   "q": "Ont i armbågsflexion. Hur skiljer du HR från HU?",
+   "a": "Backa ur smärtan. Komprimera via radius med radialdev (HR) eller via ulna med ulnardev (HU).",
+   "varfor": "Då vet du vilken led som ska behandlas.",
+   "las": "Flektera armbågen in i smärta och backa någon grad. Radialdeviera handleden och tryck lätt via radius, då belastas HR. Ulnardeviera och tryck via ulna, då belastas HU. Den kompression som ger patientens smärta pekar ut leden. Fallgrop: att säga armbågsleden utan att kunna säga vilken av lederna.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Ledtest (Diff-test, Petty s. 285)"
+  },
+  {
+   "id": "vackling",
+   "q": "Hur ska ett normalt vacklingstest i armbågen kännas?",
+   "a": "Fast stopp, som ett bilbälte.",
+   "varfor": "Glipa eller mjukt stopp vid valgusstress talar för UCL-skada.",
+   "las": "Vacklingstestet belastar kollateralligamenten. Med valgusstress testas mediala (UCL) och med varusstress laterala. Ett friskt ligament ger ett fast stopp som när bilbältet låser. Ökad glipa eller mjukt stopp tyder på skada, särskilt hos kastare. Fallgrop: att bara testa i full extension där benet stabiliserar.",
+   "kalla": "Jasmines lathund 9. Armbåge-Underarm, s. 2 Stabilitets/vacklingstest"
+  },
+  {
+   "id": "ucl",
+   "q": "Kastare med medial smärta och ett pop. Vilket test gör du?",
+   "a": "Valgusstress. Glipa eller mjukt stopp betyder UCL-skada.",
+   "varfor": "Det skiljer UCL-skada från golfarmbåge där 3-stegstestet är positivt.",
+   "las": "Kast ger upprepad valgusbelastning på armbågens insida. Ett pop tyder på ligamentskada och inte smygande överbelastning. UCL-skada ger ömhet strax distalt om mediala epikondylen. Golfarmbåge är ömt på själva epikondylen och ger smärta vid kontraktion. Fallgrop: att kalla all medial armbågssmärta golfarmbåge.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 3 (Medial epikondylalgi, diff UCL-skada); Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 6 Kollateralligamentskada"
+  },
+  {
+   "id": "ecrl-ursprung",
+   "q": "Vilken handledsextensor fäster ovanför laterala epikondylen?",
+   "a": "ECRL och brachioradialis, på laterala suprakondylära åsen.",
+   "varfor": "Ömhet ovanför epikondylen pekar på ECRL och inte ECRB.",
+   "las": "ECRL och brachioradialis har ursprung på åsen strax proximalt om laterala epikondylen. ECRB, extensor digitorum, ECU och supinator fäster på själva epikondylen. Därför palperar du både på och ovanför epikondylen. Kursen frågar uttryckligen vilket ursprung som ligger utanför armbågsleden. Fallgrop: att palpera bara en punkt och missa vilken muskel det gäller.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Palpation; Jasmines lathund 9. Armbåge-Underarm, s. 3 och 5"
+  },
+  {
+   "id": "lat-epi-fasten",
+   "q": "Vilka muskler fäster på laterala epikondylen?",
+   "a": "ECRB, extensor digitorum, ECU och supinator.",
+   "varfor": "Det är dem du kontraherar, töjer och palperar vid tennisarmbåge.",
+   "las": "Dessa muskler bildar det gemensamma extensorursprunget. De stabiliserar handleden vid grepp och överbelastas därför av repetitiva grepp. ECRB är den vanligaste strukturen vid tennisarmbåge. Supinatorn fäster också här och är där n. radialis djupa gren kan klämmas. Fallgrop: att räkna ECRL hit, den fäster ovanför.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Palpation; Jasmines lathund 9. Armbåge-Underarm, s. 3"
+  },
+  {
+   "id": "ecrl-brachiorad",
+   "q": "Hur skiljer du ECRL från brachioradialis i muskeltestet?",
+   "a": "ECRL: dorsalflex och radialdev. Brachioradialis: armbågsflex med tummen upp.",
+   "varfor": "Då vet du exakt vilken muskel som ska tränas.",
+   "las": "De har samma ursprung men olika funktion. ECRL extenderar handleden och för den mot tummen, så du ger motstånd mot flexion och ulnardeviation. Brachioradialis böjer armbågen bäst med underarmen i neutralläge, tummen upp. Den som gör ont vid sitt test är den du behandlar. Fallgrop: att testa handledsextension och tro att du har testat brachioradialis.",
+   "kalla": "Jasmines lathund 9. Armbåge-Underarm, s. 3 (Armbågsflexor och handledsextensor); S0095H Armbåge underarm US och beh VT26, Isometrisk kontraktion"
+  },
+  {
+   "id": "med-epi-fasten",
+   "q": "Vilka muskler fäster på mediala epikondylen?",
+   "a": "FCR, FCU, palmaris longus, FDS och pronator teres.",
+   "varfor": "Vid golfarmbåge är det främst pronator teres och FCR du testar.",
+   "las": "Det gemensamma flexorursprunget sitter på mediala epikondylen. Musklerna böjer handleden och fingrarna och pronerar underarmen. De överbelastas av golfsving, topspin-forehand och kast. Testa med palmarflex och pronation mot motstånd. Fallgrop: att glömma att n. ulnaris ligger precis bakom och kan ge pirr som liknar golfarmbåge.",
+   "kalla": "Jasmines lathund 9. Armbåge-Underarm, s. 4 och s. 3 (Pronator teres)"
+  },
+  {
+   "id": "trestegs",
+   "q": "Vilka steg har 3-stegstestet för tendinopati?",
+   "a": "Kontraktion, töjning och palpation.",
+   "varfor": "Det är ditt huvudtest när fallet låter som tennis- eller golfarmbåge.",
+   "las": "Kontraktion: isometriskt motstånd mot muskeln, t.ex. dorsalflex vid tennisarmbåge. Töjning: muskeln sträcks över alla leder den passerar. Palpation: tryck på ursprunget. Varje steg ska ge patientens kända smärta för att räknas. Fallgrop: att räkna smärta som inte är patientens egen.",
+   "kalla": "Jasmines lathund 9. Armbåge-Underarm, s. 4 Specifika test"
+  },
+  {
+   "id": "trestegs-pos",
+   "q": "När är 3-stegstestet positivt?",
+   "a": "När 2 av 3 steg ger igenkänd smärta.",
+   "varfor": "Då kan du säga tendinopati och motivera träning av just den muskelgruppen.",
+   "las": "Ett enskilt test räcker inte eftersom t.ex. palpation kan vara öm hos friska. Två av tre stärker att det är senan. Tänk exakt vilken muskel som är påverkad så att du vet vad som ska tränas. Vid långvariga besvär ska perifer nerv diffas bort. Fallgrop: att säga tendinopati efter bara palpation.",
+   "kalla": "Jasmines lathund 9. Armbåge-Underarm, s. 4 Specifika test"
+  },
+  {
+   "id": "toj-rak",
+   "q": "Varför töjtestar du handledsextensorerna med rak armbåge?",
+   "a": "De har ursprung på humerus och går över armbågen.",
+   "varfor": "Med böjd armbåge sträcks de för lite och testet kan bli falskt negativt.",
+   "las": "En muskel som går över två leder måste sträckas över båda. Extensorerna går från humerus till handen. Töjning: rak armbåge, pronation och palmarflex med fingrarna. Kursen frågar uttryckligen vad det innebär att de fäster ovan armbågen. Fallgrop: att töja med böjd armbåge och missa ett positivt fynd.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Muskulär töjbarhet; Jasmines lathund 9. Armbåge-Underarm, s. 4"
+  },
+  {
+   "id": "let-struktur",
+   "q": "Ont på laterala epikondylen vid grepp. Vilken struktur är vanligast?",
+   "a": "ECRB:s ursprung.",
+   "varfor": "Strukturfrågan är fråga 1 och svaret ska vara konkret.",
+   "las": "Tennisarmbåge är en tendinopati i det gemensamma extensorursprunget, oftast ECRB. Den kommer av överbelastning av handledsextensorerna. Patienten är ofta 30–60 år och har ont vid grepp, lyft och vridning. Smärtan går inte ned till fingrarna och det finns inga domningar. Fallgrop: att säga bara armbågen eller extensorerna utan att peka ut struktur.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 (Lateral epikondylalgi, fråga 1); Day et al. 2019 (IJSPT 14(5)), s. 819"
+  },
+  {
+   "id": "let-inflammation",
+   "q": "Är tennisarmbåge en inflammation?",
+   "a": "Nej, oftast en degenerativ tendinopati.",
+   "varfor": "Därför är behandlingen belastad träning och inte vila.",
+   "las": "Day 2019 beskriver att besvären kan börja akut som tendinit men oftast är kroniska. I senan finns degenerativa förändringar, oordnade kollagentrådar och ärrvävnad. Senan behöver gradvis belastning för att anpassa sig. Upprepade kortisoninjektioner ger sämre resultat på lång sikt. Fallgrop: att säga epikondylit och föreslå vila.",
+   "kalla": "Day et al. 2019 (IJSPT 14(5)), s. 819; Pluggblad Armbåge och underarm, s. 2"
+  },
+  {
+   "id": "let-smarttyp",
+   "q": "Vilken smärttyp har tennisarmbåge och varför?",
+   "a": "Nociceptiv mekanisk: lokal, belastningsberoende och inga parestesier.",
+   "varfor": "Smärtklassificeringen är fråga 2 och ska alltid motiveras.",
+   "las": "Nociceptiv mekanisk smärta kommer förutsägbart när vävnaden belastas, här vid grepp och kontraktion. Den lugnar i vila. Ett inflammatoriskt inslag kan finnas tidigt med lätt morgonstelhet. Neuropatisk är den inte eftersom pirr och domningar saknas. Fallgrop: att säga en smärttyp utan att säga varför.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 (Lateral epikondylalgi, fråga 2)"
+  },
+  {
+   "id": "let-bidragande",
+   "q": "Nämn tre bidragande orsaker till tennisarmbåge.",
+   "a": "Repetitivt grepp, svag skapula och racketteknik.",
+   "varfor": "Bidragande orsaker är egen tentafråga och var och en ska knytas till fallet.",
+   "las": "Repetitivt grepp överbelastar extensorerna som stabiliserar handleden. Svag skapula gör att mer last hamnar distalt. Ny racket, fel greppstorlek eller dålig backhand ökar lasten på extensorerna. Lyft med handflatan nedåt belastar också. Fallgrop: att räkna upp riskfaktorer som inte står i fallet.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 (fråga 4); Day et al. 2019 (IJSPT 14(5)), s. 819–820"
+  },
+  {
+   "id": "let-systemiskt",
+   "q": "Vilka systemiska faktorer ökar risken för tennisarmbåge?",
+   "a": "Diabetes, högt kolesterol, hormoner, ålder och ärftlighet.",
+   "varfor": "Står det i fallet ska det nämnas som bidragande orsak.",
+   "las": "Day 2019 skriver att systemiska faktorer minskar senans förmåga att tåla belastning. Då kan vanliga vardagsaktiviteter räcka för att starta besvären. Det förklarar varför vissa får tennisarmbåge utan tydlig överbelastning. Det påverkar också hur försiktigt du stegrar träningen. Fallgrop: att missa diabetes i anamnesen som en motiverad bidragande orsak.",
+   "kalla": "Day et al. 2019 (IJSPT 14(5)), s. 819"
+  },
+  {
+   "id": "let-skapula",
+   "q": "Varför tränar du skapulan vid tennisarmbåge?",
+   "a": "Svag skapula ger mer last distalt.",
+   "varfor": "Det motiverar skapulaträning även om smärtan sitter i armbågen.",
+   "las": "Kraft överförs från proximala till distala segment i armen. Är skapulamuskulaturen svag ökar kraven på armbåge och handled. Day 2019 tränar därför serratus anterior och trapezius med samma faser som extensorerna. Det kopplar ihop bidragande orsak och behandling. Fallgrop: att bara behandla den ömma punkten.",
+   "kalla": "Day et al. 2019 (IJSPT 14(5)), s. 820 och 822"
+  },
+  {
+   "id": "let-nacke",
+   "q": "Tennisarmbåge men också nacksmärta. Hur diffar du refererad smärta?",
+   "a": "Screena nacken och neurologi. Bättre direkt efter nackbehandling betyder refererad.",
+   "varfor": "C5–C6 kan ge smärta lateralt i armbågen och måste diffas bort.",
+   "las": "Nervrotspåverkan vid C5–C6 kan ge smärta mot armbågens utsida. Tecken är nacksmärta, pirr och smärta som går bortom underarmen. Screena nackens rörelser, gör neurologi och se om armbågssmärtan återskapas. Blir armbågen bättre direkt efter nackbehandling talar det för refererad smärta. Fallgrop: att missa nacken i ett fall som nämner kontorsarbete och nackbesvär.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 7 Refererad smärta; Pluggblad Armbåge och underarm, s. 2 (diff)"
+  },
+  {
+   "id": "radialtunnel-palp",
+   "q": "Ömt ca 4 fingerbredder distalt om laterala epikondylen. Vad misstänker du?",
+   "a": "Radialtunnelsyndrom, ömt över supinatorn.",
+   "varfor": "Vid tennisarmbåge är det ömt på själva epikondylen.",
+   "las": "N. radialis djupa gren dyker ned i supinatorn en bit nedanför armbågen. Kläms den där blir det ömt över supinatorn och inte på epikondylen. Typiskt är en tennisarmbåge som inte blir bättre av träning. Bekräfta med RNT och resisterad supination. Fallgrop: att palpera bara på epikondylen och missa nerven.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 4–5 (Radialtunnelsyndrom); ULTT och palpation nerver vt 2026, Palpation n radialis"
+  },
+  {
+   "id": "radialtunnel-test",
+   "q": "Vilka fynd skiljer radialtunnelsyndrom från tennisarmbåge?",
+   "a": "Ont vid resisterad supination och positiv RNT.",
+   "varfor": "Tennisarmbåge ger ont vid resisterad dorsalflex och negativ RNT.",
+   "las": "Supinatorn är där nerven kläms, så resisterad supination med armbågen i 90° provocerar. RNT sträcker n. radialis och blir positiv vid mekanosensitiv nerv. Tennisarmbåge provoceras i stället av dorsalflex mot motstånd och töjning med rak armbåge. Använd strukturell differentiering vid RNT. Fallgrop: att tro att ett positivt töjtest skiljer dem åt, båda kan göra ont.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 4–5; Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 7 Supinatorsyndrom"
+  },
+  {
+   "id": "radialtunnel-var",
+   "q": "Var kläms nerven vid radialtunnelsyndrom?",
+   "a": "Djupa grenen av n. radialis i Frohses arkad, in i supinatorn.",
+   "varfor": "Det är där du palperar och behandlar interface.",
+   "las": "Strax ovanför armvecket ligger n. radialis lateralt om bicepssenan. Där delar den sig i en djup motorisk gren och en ytlig sensorisk gren. Den djupa grenen (n. interosseus posterior) går in i supinatorn genom Frohses arkad. Repetitiv pro- och supination kan klämma den. Fallgrop: att blanda ihop den med ytliga grenen som kläms vid handleden.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N radialis"
+  },
+  {
+   "id": "radialtunnel-dropphand",
+   "q": "Varför ger radialtunnelsyndrom ingen dropphand?",
+   "a": "ECRL får sin nervgren ovanför armbågen.",
+   "varfor": "Dropphand pekar i stället på kläm högre upp på n. radialis.",
+   "las": "ECRL kan extendera handleden även om djupa grenen är klämd, eftersom dess gren avgår proximalt om armbågen. Patienten kan få svaga finger- och handextensorer men handleden faller inte. Dropphand kräver kläm högre upp, t.ex. i axillen eller på humerus. Testa ECRL med dorsalflex och radialdev. Fallgrop: att förvänta sig dropphand vid all radialispåverkan.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N radialis (Radialtunnelsyndrom)"
+  },
+  {
+   "id": "radialtunnel-parestesi",
+   "q": "Ger radialtunnelsyndrom parestesier enligt kursen?",
+   "a": "Nej. Värk, ömhet och utstrålning, sällan ned till dig I–II.",
+   "varfor": "Säg inte pirr när fallet beskriver radialtunnel.",
+   "las": "Den djupa grenen är främst motorisk och därför saknas parestesier. Symtomen är värk och ömhet lateralt på underarmen som kan stråla. Pirr på handryggens tumsida pekar i stället på ytliga grenen vid handleden (Wartenberg). Smärttypen är ändå perifer neuropatisk eftersom den följer nervens förlopp. Fallgrop: att avfärda nerven för att pirr saknas.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N radialis"
+  },
+  {
+   "id": "saturday",
+   "q": "Dropphand och svag triceps efter att ha sovit med armen över stolsryggen. Var sitter klämman?",
+   "a": "I axillen (Saturday night palsy).",
+   "varfor": "Triceps med betyder att klämman sitter ovanför tricepsgrenen.",
+   "las": "Långvarigt tryck i axillen klämmer n. radialis innan grenen till triceps har avgått. Därför blir både triceps och handens extensorer svaga. Det typiska är att man somnat med armen hängande över en stolsrygg. Testa armbågsextension och dorsalflex. Fallgrop: att missa triceps och placera klämman för långt ned.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N radialis; Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 7"
+  },
+  {
+   "id": "honeymoon",
+   "q": "Dropphand men normal triceps. Var sitter klämman?",
+   "a": "På humerus distalt om tricepsgrenen (honeymoon palsy).",
+   "varfor": "Kraften i triceps avgör hur högt upp på nerven skadan sitter.",
+   "las": "Här kläms n. radialis på överarmen där den löper runt humerus. Tricepsgrenen har redan avgått så triceps är normal. Handens extensorer är svaga och ger dropphand. Klassiskt är att någon legat på armen under sömn. Fallgrop: att blanda ihop med Saturday night palsy.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N radialis; Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 7"
+  },
+  {
+   "id": "cubital-test",
+   "q": "Vilka test gör du vid misstänkt cubitaltunnelsyndrom?",
+   "a": "Tinel, kvarhållen armbågsflex 3–5 min och UNT.",
+   "varfor": "De provocerar n. ulnaris just vid armbågen.",
+   "las": "N. ulnaris går i tunneln mellan mediala epikondylen och olekranon. Böjd armbåge sträcker och klämmer nerven, så kvarhållen flexion i 3–5 min provocerar. Tinel knackar du i sulcus bakom epikondylen. UNT med strukturell differentiering visar om nerven är mekanosensitiv. Fallgrop: att bara göra Tinel som inte räcker ensamt.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N ulnaris (Cubitaltunnelsyndrom); Pluggblad Armbåge och underarm, s. 4"
+  },
+  {
+   "id": "cubital-kansel",
+   "q": "Var är känseln påverkad vid cubitaltunnelsyndrom?",
+   "a": "Dig V och halva IV, både volart och dorsalt.",
+   "varfor": "Med handryggen sitter klämman ovanför Guyons kanal.",
+   "las": "Den dorsala känselgrenen av n. ulnaris avgår ovanför handleden. Kläms nerven vid armbågen påverkas därför även handryggen. Kläms den i Guyons kanal är bara handflatesidan påverkad. Senare tillkommer svaghet i dig IV–V och svårt att nypa tumme mot lillfinger. Fallgrop: att testa känsel bara i handflatan.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N ulnaris (Cubitaltunnelsyndrom och Guyons kanal)"
+  },
+  {
+   "id": "c8-cubital",
+   "q": "Pirr i lillfingret. Vad skiljer C8-rot från cubitaltunnel?",
+   "a": "Rot: nacksmärta, myotom och nacktest ger symtom. Cubital: Tinel bakom mediala epikondylen.",
+   "varfor": "Rot eller perifer nerv är den viktigaste diffen när fallet har pirr.",
+   "las": "C8 ger dermatom dig IV–V och svag fingerflexion och tumextension. N. ulnaris ger känsel dig V och halva IV och svaga interossei. Rot ger oftast nacksmärta och positiv foramenförsnävning. Perifer nerv provoceras lokalt med Tinel och kvarhållen flexion. Fallgrop: att säga ulnaris utan att ha screenat nacken.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 4 (Cubitaltunnel, diff C8-rot); S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot"
+  },
+  {
+   "id": "pronator-test",
+   "q": "Hur testar du pronatorsyndrom?",
+   "a": "Isometrisk pronation med armbågen i 90°. Pirr i medianus område är positivt.",
+   "varfor": "Det skiljer pronatorsyndrom från karpaltunnelsyndrom.",
+   "las": "Vid pronatorsyndrom kläms n. medianus mellan pronator teres två huvuden. Både motorik och känsel påverkas, även i handflatan. Isometrisk pronation spänner muskeln och provocerar nerven. Svaga muskler är pronator teres, FCR, palmaris longus och FDS. Fallgrop: att kalla alla medianussymtom karpaltunnel.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus (Pronatorsyndrom)"
+  },
+  {
+   "id": "ain",
+   "q": "Svag OK-sign men ingen känselstörning. Pronatorsyndrom eller AIN?",
+   "a": "Anterior interosseus syndrom, det är bara motoriskt.",
+   "varfor": "Pronatorsyndrom ger både motoriska och sensoriska symtom.",
+   "las": "N. interosseus anterior är en ren motorisk gren av medianus. Den styr flexor pollicis longus och FDP till dig I–II. Därför blir det svårt att forma ett runt OK-tecken. Patienten har ofta en dov värk i armen men ingen känselstörning. Fallgrop: att leta efter känselbortfall och avfärda diagnosen.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus (Anteriort interosseus syndrom)"
+  },
+  {
+   "id": "myotom-c6",
+   "q": "Svag armbågsflexion och handledsextension. Vilken rot?",
+   "a": "C6.",
+   "varfor": "Förra tentans fall var en C6-rot, så den ska sitta.",
+   "las": "C6 testas med armbågsflexion (biceps) och även handledens extensorer. Dermatomet är tummen och pekfingret. Reflexen är brachioradialis och biceps delvis. Får du svag armbågsflex, pirr i tummen och nedsatt brachioradialisreflex är det C6. Fallgrop: att förväxla med n. radialis som inte ger svag biceps.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot; Neurologisk undersökning HT24, avsnitt Grov kraft"
+  },
+  {
+   "id": "myotom-c7",
+   "q": "Svag armbågsextension. Vilken rot?",
+   "a": "C7.",
+   "varfor": "Triceps är C7:s nyckelmuskel i myotomtestet.",
+   "las": "C7 testas med armbågsextension och även handledsflexorer eller fingerextensorer. Dermatomet är långfingret. Reflexen är triceps. Tre fynd som pekar på samma rot gör diagnosen säker. Fallgrop: att blanda ihop svag triceps vid C7 med Saturday night palsy, kolla nacken och dermatomet.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot; Neurologisk undersökning HT24, avsnitt Grov kraft"
+  },
+  {
+   "id": "myotom-c8",
+   "q": "Svag fingerflexion och tumextension. Vilken rot?",
+   "a": "C8.",
+   "varfor": "Det skiljer C8 från en ren armbågsdiagnos när fallet har svagt grepp.",
+   "las": "C8 testas med tummens extension och fingrarnas flexion. Dermatomet är dig IV–V. Svagt grepp med pirr i lillfingret kan vara C8 eller n. ulnaris. Th1 testas med interossei, fingrarnas abduktion och adduktion vid dig V. Fallgrop: att säga ulnaris utan att ha screenat nacken.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot"
+  },
+  {
+   "id": "reflex-biceps",
+   "q": "Bicepsreflexen är nedsatt. Vilken rot?",
+   "a": "C5 (C6).",
+   "varfor": "Nedsatt reflex talar för rotpåverkan och inte en perifer armbågsdiagnos.",
+   "las": "Reflexen testas med muskeln lätt förlängd och slag på ditt finger över senan. Biceps är främst C5 med bidrag från C6. Jämför alltid sidorna. En perifer kläm vid armbågen påverkar inte bicepsreflexen. Fallgrop: att testa med muskeln helt förkortad och få falskt nedsatt reflex.",
+   "kalla": "Neurologisk undersökning HT24, avsnitt Reflexer"
+  },
+  {
+   "id": "reflex-brachiorad",
+   "q": "Brachioradialisreflexen är nedsatt. Vilken rot?",
+   "a": "C6.",
+   "varfor": "Den bekräftar en misstänkt C6-påverkan.",
+   "las": "Brachioradialis är den renaste C6-reflexen i armen. Slå på senan nära processus styloideus radii. Kombinera med myotom och dermatom innan du säger rot. Normala reflexer talar för perifer nerv vid t.ex. karpaltunnel. Fallgrop: att bara testa biceps och missa C6.",
+   "kalla": "Neurologisk undersökning HT24, avsnitt Reflexer"
+  },
+  {
+   "id": "unt-utf",
+   "q": "I vilken ordning gör du UNT?",
+   "a": "Skuldra ned, ext fingrar och handled, pronation, full armbågsflex, UR, sist abd.",
+   "varfor": "UNT testar om n. ulnaris är mekanosensitiv, t.ex. vid cubitaltunnel.",
+   "las": "UNT sträcker n. ulnaris som går bakom armbågen, därför full flexion. Fingrarna extenderas med fokus på dig V. Abduktionen i axeln läggs till sist. Positivt är patientens egna symtom, sidoskillnad och att symtomen ändras vid strukturell differentiering. Fallgrop: att ta obehag mot lillfingret som positivt, det är normalt.",
+   "kalla": "ULTT och palpation nerver vt 2026, avsnitt UNT"
+  },
+  {
+   "id": "unt-normal",
+   "q": "Vilken är normalresponsen vid UNT?",
+   "a": "Obehag mot lillfingret vid 20–55° abduktion.",
+   "varfor": "Du behöver normalen för att kunna säga att testet är positivt.",
+   "las": "Alla friska får ett obehag när nerven sträcks. Därför måste du jämföra med normalen och andra sidan. Symtom som kommer tidigare, avviker eller är patientens egna tyder på mekanosensitiv nerv. Strukturell differentiering, t.ex. nacken, bekräftar att det är nerven. Fallgrop: att säga positivt test för att det drar i lillfingret.",
+   "kalla": "ULTT och palpation nerver vt 2026, avsnitt UNT; Pluggblad Armbåge och underarm, s. 1 Nerver"
+  },
+  {
+   "id": "rnt-utf",
+   "q": "I vilken ordning gör du RNT?",
+   "a": "Skuldra ned, ext armbåge, IR, pronation, palmarflex hand och fingrar, sist abd.",
+   "varfor": "RNT är testet som skiljer radialtunnel från tennisarmbåge.",
+   "las": "N. radialis går på armens baksida och utsida och sträcks av motsatta rörelser mot medianus. Därför inåtrotation, pronation och palmarflex. Abduktionen i axeln läggs till sist. Normal respons är obehag dorsalt på underarmen vid 0–45° abduktion. Fallgrop: att glömma att deprimera skuldran först.",
+   "kalla": "ULTT och palpation nerver vt 2026, avsnitt RNT"
+  },
+  {
+   "id": "palp-radialis",
+   "q": "Var palperar du n. radialis i armvecket?",
+   "a": "Lateralt om bicepssenan.",
+   "varfor": "Ömhet där stöder radialtunnel i palpationen.",
+   "las": "På överarmen löper nerven mellan triceps och deltoideus. Strax ovanför armvecket ligger den lateralt om bicepssenan. Sedan delar den sig och djupa grenen går in i supinatorn. Ytliga grenen följer brachioradialis ned till snusgropen. Fallgrop: att palpera medialt om senan, där ligger medianus.",
+   "kalla": "ULTT och palpation nerver vt 2026, Palpation n radialis"
+  },
+  {
+   "id": "palp-medianus",
+   "q": "Var palperar du n. medianus i armvecket?",
+   "a": "Just medialt om bicepssenan, följ den in i pronator teres.",
+   "varfor": "Ömhet där stöder pronatorsyndrom.",
+   "las": "På överarmen ligger medianus ventralt om pulsen mellan biceps och triceps. I armvecket ligger den just ulnart om bicepssenan. Följ den ned i pronator teres där den kan klämmas. Vid handleden ligger den precis radialt om palmaris longus. Fallgrop: att blanda ihop den med a. brachialis.",
+   "kalla": "ULTT och palpation nerver vt 2026, Palpera n medianus"
+  },
+  {
+   "id": "slider-armbage",
+   "q": "Hur gör du en slider vid nervkläm vid armbågen?",
+   "a": "Håll armbågen still och rör hand och axel. Låg dos, smärtfritt.",
+   "varfor": "Glidning ökar cirkulationen utan att sträcka nerven där den kläms.",
+   "las": "Huvudregeln är att stället för entrapment ska vara still och omkringliggande leder rör sig. När ena änden sträcks släpps den andra, så nerven glider utan ökad spänning. Det ökar cirkulationen och minskar irritationen. Dosen är låg och du provar alltid på rummet, kursen anger inget antal. Tensioners är mycket mer potenta och används försiktigt. Fallgrop: att röra armbågen när det är där nerven kläms.",
+   "kalla": "Behandling nerv vt 26, avsnitt Sliders"
+  },
+  {
+   "id": "mwm-let",
+   "q": "Hur gör du Mulligan MWM vid tennisarmbåge?",
+   "a": "Fixera humerus, glid underarmen radialt, patienten greppar smärtfritt.",
+   "varfor": "Försvinner greppsmärtan med glidet har du motiverat MWM.",
+   "las": "Stabilisera humerus nära leden och greppa underarmen nära leden. Glid underarmen radialt och håll kvar. Patienten gör aktiv smärtfri dorsalflex eller grepp. Går smärtan bort med glidet är tekniken rätt. Fallgrop: att fortsätta trots smärta, då är riktningen fel.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, MWM Mulligan vid lateral epicondyalgia"
+  },
+  {
+   "id": "mwm-dos",
+   "q": "Hur doserar du MWM vid tennisarmbåge?",
+   "a": "5 s grepp, 6–10 gånger, helt smärtfritt.",
+   "varfor": "Gör det ont är MWM fel teknik eller fel riktning.",
+   "las": "Varje repetition är ett grepp eller en dorsalflex på ca 5 s med glidet kvar. Upprepa 6–10 gånger. Retesta greppet efteråt utan glid. MWM ska alltid vara smärtfri. Fallgrop: att säga dos utan att nämna smärtfritt.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 2 (Lateral epikondylalgi, fråga 7)"
+  },
+  {
+   "id": "day-fas1",
+   "q": "Hur doserar du fas 1 i extensorträningen enligt Day 2019?",
+   "a": "3 × 10 utan symtom.",
+   "varfor": "Dos är en del av behandlingsfrågan och måste kunna sägas konkret.",
+   "las": "Fas 1 är neuromuskulär träning med isometriska eller isotona kontraktioner. Målet är att aktivera rätt muskel kontrollerat. Patienten ska klara 3 × 10 med bra teknik utan symtom innan nästa fas. Alla börjar med fas 1. Fallgrop: att börja med tung belastning direkt.",
+   "kalla": "Day et al. 2019 (IJSPT 14(5)), s. 822–823"
+  },
+  {
+   "id": "day-fas2",
+   "q": "Hur doserar du fas 2 i extensorträningen?",
+   "a": "Lätt last, upp till 3 × 15, 60 s vila.",
+   "varfor": "Visar att du har en plan för progression.",
+   "las": "Fas 2 är lätt till måttlig last med kort hävarm, koncentriskt och excentriskt. Patienten gör upp till 3 × 15 med 60 s vila. Fas 3 är tung last med lång hävarm. Kriterium för fas 3 är t.ex. greppstyrka minst 80 % av normalen. Fallgrop: att inte kunna säga hur träningen stegras.",
+   "kalla": "Day et al. 2019 (IJSPT 14(5)), s. 823 (Repetitions and resistance)"
+  },
+  {
+   "id": "day-oka",
+   "q": "När ökar du lasten i extensorträningen?",
+   "a": "När ingen träningsvärk finns kvar efter 24 h.",
+   "varfor": "Det är ditt kriterium för progression som examinatorn vill höra.",
+   "las": "I alla faser börjar patienten utan vikt. Last läggs till när det inte finns träningsvärk 24 h efter. Smärtan får inte heller öka mer än ett steg på NPRS 0–10. Patienten får själv justera reps, set och last efter hur det känns. Fallgrop: att säga öka när det känns lätt utan kriterium.",
+   "kalla": "Day et al. 2019 (IJSPT 14(5)), s. 823"
+  },
+  {
+   "id": "tendinos-dos",
+   "q": "Hur skiljer sig träningen vid tendinos från tendinit?",
+   "a": "Tyngre, gärna excentrisk, får provocera smärta.",
+   "varfor": "Rätt dos beror på om senan är irriterad eller degenererad.",
+   "las": "Vid tendinit är senan irriterad och träningen ska vara lätt med låg belastning. Vid tendinos är senan degenererad och behöver tyngre belastning för att byggas om. Excentrisk träning är ett bra val. Smärtan får gå upp till ca VAS 5 under träning men inte vara sämre dagen efter. Fallgrop: att vara för försiktig vid långvariga besvär.",
+   "kalla": "Jasmines lathund 9. Armbåge-Underarm, s. 7 (Tendinos); Armbåge-Underarm-Hand-Kompendium, s. 7"
+  },
+  {
+   "id": "ledbeh-krav",
+   "q": "När får du ge ledbehandling vid tennisarmbåge?",
+   "a": "Bara om ledtestet i HR eller PRU visar ömhet eller nedsatt ledspel.",
+   "varfor": "Ledbehandling utan ledfynd är ett klassiskt underkännande.",
+   "las": "Examinatorn vill att behandlingen motiveras från undersökningsfynd. Tennisarmbåge är en senskada, så träning är grundbehandlingen. Visar ledtestet i HR eller PRU ömhet eller nedsatt ledspel kan traktion grad 1–2 läggas till. Säg då vilket fynd som motiverar den. Fallgrop: att rabbla ledtekniker som inte har stöd i fallet.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 2 (Lateral epikondylalgi, fråga 7)"
+  },
+  {
+   "id": "kaltenborn-grad",
+   "q": "Vad gör Kaltenborn grad 1–2 och grad 3?",
+   "a": "1–2 i viloläget lindrar smärta. 3 nära ytterläget ökar rörligheten.",
+   "varfor": "Graden väljs utifrån målet: smärta eller stelhet.",
+   "las": "Grad 1 tar bort trycket i leden och grad 2 tar upp slacket. Båda görs i viloläget och lindrar smärta. Grad 3 sträcker kapseln och görs nära ytterläget för att öka rörligheten. Vid mycket smärta börjar du med 1–2. Fallgrop: att ge grad 3 till en smärtsam aktiverad led.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 Kaltenborn-dos"
+  },
+  {
+   "id": "kaltenborn-dos",
+   "q": "Hur doserar du ledmobilisering enligt kursen?",
+   "a": "10–15 s × 8–10, totalt 5–10 min, sedan retest.",
+   "varfor": "Retest visar om behandlingen hade effekt.",
+   "las": "Varje drag hålls 10–15 s och upprepas 8–10 gånger. Totalt blir det 5–10 minuter. Efteråt testar du om rörligheten eller smärtan. Lärarna betonar att det ska vara smärtfritt. Fallgrop: att glömma retest som visar att behandlingen var rätt.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 Kaltenborn-dos"
+  },
+  {
+   "id": "manip-hr",
+   "q": "Hur manipulerar du humeroradialleden?",
+   "a": "Ryggligg, viloposition, fixera humerus, thrust via distala radius.",
+   "varfor": "Kräver ett ledfynd i HR innan du får använda den.",
+   "las": "Patienten ligger på rygg med armbågen i HR:s viloläge, full extension och supination. Du fixerar humerus. Thrusten ges som ett snabbt kort drag via radius distalt. Det är kursens enda armbågsmanipulation. Fallgrop: att manipulera utan att ledtestet visat nedsatt ledspel.",
+   "kalla": "S0095H Armbåge underarm US och beh VT26, Manipulation humeroradialleden"
+  },
+  {
+   "id": "ki-grad3",
+   "q": "Nämn tre kontraindikationer för grad 3-mobilisering.",
+   "a": "Ledinflammation, hypermobilitet och hårt endfeel.",
+   "varfor": "KI är en del av behandlingsfrågan och ska alltid nämnas.",
+   "las": "Ledinflammation blir sämre av sträckning. Hypermobil led ska inte göras rörligare. Hårt endfeel betyder benhinder som inte går att mobilisera bort. Fler KI är ökad smärta eller spasm, osteoporos, kärlsjukdom, blödarsjuka och hudåkomma. Fallgrop: att föreslå dos men glömma KI.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 (KI grad 3)"
+  },
+  {
+   "id": "ki-grad3-fall",
+   "q": "75-åring med osteoporos och stel armbåge efter fraktur. Får du göra grad 3?",
+   "a": "Nej. Osteoporos och ej läkt fraktur är KI.",
+   "varfor": "Du måste kunna se KI i fallet innan du föreslår ledbehandling.",
+   "las": "Osteoporos ger risk för fraktur vid kraftig mobilisering. En fraktur som inte är läkt får inte belastas med glid. Välj i stället aktiv rörlighetsträning och eventuellt grad 1–2 när läkaren gett klartecken. Fråga alltid om läkt fraktur och röntgen. Fallgrop: att missa åldern och osteoporosen i fallet.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 (KI grad 3) och s. 5 (Stel armbåge, fråga 7)"
+  },
+  {
+   "id": "rf-bursit",
+   "q": "Svullnad över olekranon med rodnad och värme. Vad misstänker du?",
+   "a": "Infekterad bursit. Remiss akut.",
+   "varfor": "Utan rodnad och värme är det ofta en ofarlig studentarmbåge.",
+   "las": "Bursit är inflammation i slemsäcken över olekranon, ofta efter tryck. Den ser ut som en tennisboll på armbågsspetsen. Rodnad och värme tyder på infektion och då ska patienten till läkare akut. Utan infektion är behandlingen avlastning och att undvika tryck. Fallgrop: att missa värmen och behandla som vanlig bursit.",
+   "kalla": "S0095H Armbåge dagens anteckningar 20 okt, avsnitt 1; Pluggblad Armbåge och underarm, s. 1 Röda flaggor; Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 7 Bursit"
+  },
+  {
+   "id": "rf-lista",
+   "q": "Vilka röda flaggor finns i armbågen?",
+   "a": "Fraktur, infekterad bursit, kompartmentsyndrom och tilltagande kraftbortfall.",
+   "varfor": "Röda flaggor ska nämnas tidigt och leder till remiss.",
+   "las": "Fraktur misstänks efter fall med ömt caput radii. Infekterad bursit ger rodnad, värme och svullnad. Kompartmentsyndrom ger oproportionerlig smärta som ökar vid passiv fingerextension och är akut. Tilltagande kraftbortfall eller hypotrofi i handen ska till läkare. Fallgrop: att glömma kompartmentsyndrom efter trauma.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 1 Röda flaggor"
+  },
+  {
+   "id": "pigluxation",
+   "q": "Småbarn vill inte använda armen efter att ha dragits hastigt i den. Vad misstänker du?",
+   "a": "Pigluxation. Radiushuvudet har glidit delvis ur läge.",
+   "varfor": "Det behandlas med reposition, inte träning.",
+   "las": "Hos små barn är ligamentet runt radiushuvudet slappt. Ett hastigt drag i armen kan få radiushuvudet att glida delvis ur sitt läge. Barnet slutar använda armen. Behandlingen är reposition av leden. Fallgrop: att misstänka fraktur och missa den vanligaste orsaken hos småbarn.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 6 Pigluxation"
+  },
+  {
+   "id": "counterforce",
+   "q": "Var sätter du ett counterforce-band?",
+   "a": "2 fingerbredder nedanför ömt område, vid aktivitet.",
+   "varfor": "Ett alternativ när lasten inte går att ta bort.",
+   "las": "Bandet sitter på underarmen strax nedanför den ömma epikondylen. Det används vid aktivitet som patienten inte kan undvika. Det ersätter inte träning utan avlastar under tiden. Kursen ger inte tydligt stöd för placeringen, så säg det med försiktighet. Fallgrop: att föreslå bandet som enda behandling.",
+   "kalla": "Pluggblad Armbåge och underarm, s. 2 (Lateral epikondylalgi, fråga 7)",
+   "osaker": true
+  }
+ ],
+ "fall": [
+  {
+   "id": "arm-1",
+   "text": "Kvinna, 44 år, frisör. Ont på utsidan av höger armbåge sedan 6 veckor. Började när hon tog fler kunder och klippte mycket med saxen. Smärtan strålar ibland ner på ovansidan av underarmen. Gör ont när hon greppar saxen, lyfter en kaffekopp och vrider om en nyckel. Lite stel på morgonen. Ingen nacksmärta, inga domningar i handen.",
+   "diagnos": "Lateral epikondylalgi",
+   "facit": {
+    "struktur": "Gemensamma extensorursprunget på laterala epikondylen, främst ECRB, eftersom smärtan sitter lateralt och kommer vid grepp och lyft",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid grepp/lyft och är lokal. Lätt inflammatoriskt inslag (morgonstelhet). Inte neuropatisk eftersom domningar saknas",
+    "patokin": "Kinesiopatologi eftersom ökad repetitiv belastning (fler kunder, sax) har gett besvären",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "fler kunder, klipper mycket med sax",
+      "varfor": "repetitivt grepp där extensorerna stabiliserar handleden"
+     },
+     {
+      "fynd_i_fallet": "44 år",
+      "varfor": "30–60 år är riskålder"
+     },
+     {
+      "fynd_i_fallet": "lyfter kaffekopp",
+      "varfor": "lyft med handflatan ned belastar extensorerna"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Refererad C5–C6",
+      "diffa_bort_med": "ingen nacksmärta i fallet, screena nacke + neurologi"
+     },
+     {
+      "diagnos": "Radialtunnelsyndrom",
+      "diffa_bort_med": "palpation över supinatorn, resisterad supination, RNT"
+     },
+     {
+      "diagnos": "HR-led",
+      "diffa_bort_med": "ledtest HR och diff-test"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Screening närliggande leder",
+      "test": "screena nacke och axel",
+      "varfor": "utesluta refererad smärta"
+     },
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "armbåge + handled",
+      "varfor": "ofta full, ont i palmarflex med pronation"
+     },
+     {
+      "steg": "Ledtester",
+      "test": "HR och PRU",
+      "varfor": "leden kan bidra"
+     },
+     {
+      "steg": "Neurologi",
+      "test": "RNT",
+      "varfor": "diffa n. radialis"
+     },
+     {
+      "steg": "Isometrisk kontraktion",
+      "test": "ECRL/ECRB mot brachioradialis, greppstyrka",
+      "varfor": "vilken muskel ska tränas, mått"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "3-stegstest",
+      "varfor": "2 av 3 → tendinopati"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information, belastningsstyrning, pauser",
+      "motivering": "överbelastning från saxen är orsaken",
+      "dos": "löpande",
+      "ki": "total vila"
+     },
+     {
+      "atgard": "Progressiv extensorträning",
+      "motivering": "positivt 3-stegstest",
+      "dos": "fas 1 3 × 10 → fas 2 3 × 15, 60 s vila",
+      "ki": "sämre dagen efter"
+     },
+     {
+      "atgard": "MWM",
+      "motivering": "om greppsmärtan försvinner med lateral glid",
+      "dos": "5 s × 6–10",
+      "ki": "ska vara smärtfri"
+     }
+    ],
+    "fallgropar": [
+     "kalla det inflammation",
+     "ledbehandling utan ledfynd",
+     "glömma att diffa nacke och n. radialis",
+     "hitta på nackfynd trots att fallet säger ingen nacksmärta"
+    ]
+   },
+   "kalla": "Jonatans tentaträning (egen konstruktion)"
+  },
+  {
+   "id": "arm-2",
+   "text": "Man, 52 år, spelar golf fyra gånger i veckan sedan han gick i pension från kontoret i våras. Ont på insidan av höger armbåge sedan 2 månader. Gör ont i svingen när klubban träffar marken och när han bär golfbagen. Inget pirr i fingrarna. Ingen nacksmärta.",
+   "diagnos": "Medial epikondylalgi",
+   "facit": {
+    "struktur": "Flexor/pronatorursprunget på mediala epikondylen (pronator teres, FCR) eftersom smärtan sitter medialt och kommer vid grepp och belastning",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan är lokal och belastningsberoende. Inte neuropatisk eftersom pirr saknas",
+    "patokin": "Kinesiopatologi eftersom ökad golfmängd har överbelastat flexorerna",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "golf fyra gånger i veckan sedan i våras",
+      "varfor": "snabb ökning av repetitiv belastning"
+     },
+     {
+      "fynd_i_fallet": "ont när klubban träffar marken",
+      "varfor": "stöten tas upp av flexorursprunget"
+     },
+     {
+      "fynd_i_fallet": "bär golfbagen",
+      "varfor": "grepp + last"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Cubitaltunnelsyndrom",
+      "diffa_bort_med": "inget pirr i fallet, Tinel och UNT"
+     },
+     {
+      "diagnos": "UCL-skada",
+      "diffa_bort_med": "valgusstress"
+     },
+     {
+      "diagnos": "Refererad från nacken",
+      "diffa_bort_med": "ingen nacksmärta, screena kort"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "carrying angle",
+      "varfor": "stor vinkel ökar medial last"
+     },
+     {
+      "steg": "Stabilitets-/vacklingstest",
+      "test": "3-stegstest medialt, valgusstress",
+      "varfor": "tendinopati eller ligament"
+     },
+     {
+      "steg": "Neurologi",
+      "test": "palpation n. ulnaris, UNT",
+      "varfor": "nerven ligger nära"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information, minska golfmängd, teknik",
+      "motivering": "överbelastning",
+      "dos": "löpande",
+      "ki": "total vila"
+     },
+     {
+      "atgard": "Progressiv flexor/pronatorträning",
+      "motivering": "positivt 3-stegstest",
+      "dos": "låg last många reps, öka successivt",
+      "ki": "sämre dagen efter"
+     },
+     {
+      "atgard": "Töjning flexorer",
+      "motivering": "om stramt vid töjtest",
+      "dos": "30 s × 3",
+      "ki": "aggressiv töjning"
+     }
+    ],
+    "fallgropar": [
+     "kalla det cubitaltunnel utan pirr",
+     "missa att det är ökningen av mängd som är orsaken"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  },
+  {
+   "id": "arm-3",
+   "text": "Man, 38 år, säljare som pratar i telefon flera timmar om dagen och kör mycket bil med armen på dörrkanten. Sedan en månad pirr i lillfingret och halva ringfingret, både i handflatan och på handryggen. Vaknar på natten med domningar. Ömt på insidan av armbågen. Ingen nacksmärta.",
+   "diagnos": "Cubitaltunnelsyndrom",
+   "facit": {
+    "struktur": "N. ulnaris i cubitaltunneln eftersom pirret följer n. ulnaris och även handryggen är med (proximalt om Guyon)",
+    "smarttyp": "Perifer neuropatisk eftersom parestesierna följer en perifer nerv",
+    "patokin": "Kinesiopatologi eftersom långvarig böjd armbåge och tryck har gett besvären",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "telefon flera timmar",
+      "varfor": "lång armbågsflex sträcker och klämmer nerven"
+     },
+     {
+      "fynd_i_fallet": "armen på dörrkanten",
+      "varfor": "direkt tryck medialt"
+     },
+     {
+      "fynd_i_fallet": "nattliga domningar",
+      "varfor": "sover kanske med böjda armar, fråga om det"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "C8-rot",
+      "diffa_bort_med": "ingen nacksmärta, neurologi följer nerv inte dermatom, nackscreening"
+     },
+     {
+      "diagnos": "Guyons kanal",
+      "diffa_bort_med": "handryggen är med i fallet → proximalt"
+     },
+     {
+      "diagnos": "Medial epikondylalgi",
+      "diffa_bort_med": "3-stegstest, pirr talar för nerv"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Neurologi",
+      "test": "känsel dig V volart + dorsalt, kraft FDP IV–V, interossei",
+      "varfor": "bortfall och nivå"
+     },
+     {
+      "steg": "Neurologi",
+      "test": "Tinel + kvarhållen flex 3–5 min",
+      "varfor": "provocera i cubitaltunneln"
+     },
+     {
+      "steg": "Neurologi",
+      "test": "UNT",
+      "varfor": "mekanosensitivitet"
+     },
+     {
+      "steg": "Palpation",
+      "test": "n. ulnaris i sulcus",
+      "varfor": "ömhet, hoppar nerven"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information: undvik lång böjd armbåge och tryck, headset",
+      "motivering": "flex + tryck klämmer nerven",
+      "dos": "löpande",
+      "ki": "-"
+     },
+     {
+      "atgard": "Slider n. ulnaris",
+      "motivering": "UNT +",
+      "dos": "låg, smärtfritt, prova på rummet",
+      "ki": "tensioners"
+     },
+     {
+      "atgard": "Remiss om svaghet/hypotrofi",
+      "motivering": "motoriskt bortfall",
+      "dos": "-",
+      "ki": "-"
+     }
+    ],
+    "fallgropar": [
+     "säga Guyon trots handryggen",
+     "säga C8 utan nackfynd"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  },
+  {
+   "id": "arm-4",
+   "text": "Man, 47 år, elektriker som skruvar mycket för hand. Värk på utsidan av underarmen sedan 5 månader, några centimeter nedanför armbågen. Fick diagnosen tennisarmbåge, har tränat enligt program och fått en kortisonspruta utan effekt. Värken ökar när han skruvar. Inga domningar. Kan sträcka handleden.",
+   "diagnos": "Radialtunnelsyndrom",
+   "facit": {
+    "struktur": "N. radialis djupa gren i supinatorn (Frohses arkad) eftersom värken sitter distalt om epikondylen och kommer vid vridning",
+    "smarttyp": "Perifer neuropatisk eftersom värken följer nervens förlopp och inte svarat på senbehandling. Inga parestesier stämmer med kursen",
+    "patokin": "Kinesiopatologi eftersom repetitiv pro/supination har gett besvären",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "skruvar mycket för hand",
+      "varfor": "repetitiv supination klämmer nerven"
+     },
+     {
+      "fynd_i_fallet": "ingen effekt av träning/kortison",
+      "varfor": "talar mot ren tendinopati"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Lateral epikondylalgi",
+      "diffa_bort_med": "ömt på epikondylen + 3-stegstest, RNT negativ"
+     },
+     {
+      "diagnos": "C6–C7-rot",
+      "diffa_bort_med": "screena nacke + neurologi"
+     },
+     {
+      "diagnos": "Dropphand-tillstånd",
+      "diffa_bort_med": "kan sträcka handleden"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Neurologi",
+      "test": "RNT, palpation n. radialis över supinatorn",
+      "varfor": "mekanosensitiv nerv"
+     },
+     {
+      "steg": "Isometrisk kontraktion",
+      "test": "resisterad supination, fingerext mot ECRL",
+      "varfor": "supinatorn/n. interosseus posterior"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "3-stegstest",
+      "varfor": "diffa LET"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Avlastning, verktyg",
+      "motivering": "skruvandet klämmer nerven",
+      "dos": "löpande",
+      "ki": "-"
+     },
+     {
+      "atgard": "Slider n. radialis",
+      "motivering": "RNT +",
+      "dos": "låg, smärtfritt",
+      "ki": "tensioners"
+     },
+     {
+      "atgard": "Interface: supinatorn",
+      "motivering": "ömt där nerven kläms",
+      "dos": "efter fynd",
+      "ki": "-"
+     }
+    ],
+    "fallgropar": [
+     "fastna i tennisarmbåge",
+     "säga dropphand",
+     "hitta på parestesier"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  },
+  {
+   "id": "arm-5",
+   "text": "Kvinna, 63 år. Föll på isen för 10 veckor sedan och bröt armbågen (radiushuvudet). Hade gips 4 veckor. Nu läkt enligt läkaren. Kan inte sträcka armen helt, når inte riktigt munnen med skeden och kan inte vända handflatan upp för att ta emot växelpengar. Ont när hon försöker tänja i ytterlägena.",
+   "diagnos": "Stel armbåge efter fraktur",
+   "facit": {
+    "struktur": "Förkortad kapsel och ligament i HU/HR och radioulnarlederna efter fraktur och gips, eftersom både flex/ext och supination är inskränkta",
+    "smarttyp": "Nociceptiv mekanisk eftersom det gör ont i ytterlägena",
+    "patokin": "Patokinesiologi eftersom skadan och immobiliseringen har gett nedsatt rörlighet",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "gips 4 veckor",
+      "varfor": "immobilisering förkortar kapseln"
+     },
+     {
+      "fynd_i_fallet": "63 år, fall",
+      "varfor": "ev. osteoporos påverkar dos"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Ej läkt fraktur",
+      "diffa_bort_med": "läkaren säger läkt"
+     },
+     {
+      "diagnos": "Muskulär begränsning",
+      "diffa_bort_med": "endfeel, mät i olika lägen"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "flex/ext/pro/sup",
+      "varfor": "vilka leder"
+     },
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "endfeel",
+      "varfor": "kapsel eller ben"
+     },
+     {
+      "steg": "Ledtester",
+      "test": "HU, HR, PRU, DRU",
+      "varfor": "ledfynd motiverar mobilisering"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Traktion HU/HR grad 1–2 → grad 3 + radialglid",
+      "motivering": "nedsatt ledspel HU/HR",
+      "dos": "10–15 s × 8–10, totalt 5–10 min",
+      "ki": "osteoporos → försiktig, ej läkt fraktur"
+     },
+     {
+      "atgard": "PRU/DRU-glid för supination (19c + 18c)",
+      "motivering": "nedsatt sup + nedsatt ledspel",
+      "dos": "grad 3, 10–15 s × 8–10",
+      "ki": "som ovan"
+     },
+     {
+      "atgard": "Hemträning aktiv rörlighet + belastad träning",
+      "motivering": "lika viktig som mobiliseringen",
+      "dos": "flera ggr/dag",
+      "ki": "-"
+     }
+    ],
+    "fallgropar": [
+     "mobilisera utan ledtest",
+     "glömma omkringliggande leder (axel, handled)"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  }
+ ]
+}

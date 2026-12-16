@@ -1,0 +1,1822 @@
+{
+ "id": "kna",
+ "namn": "Knä",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "6.-Knä.pdf, s. 1",
+   "punkter": [
+    {
+     "vad": "Ålder, yrke, aktivitetsnivå, dominerande ben",
+     "varfor": "ålder styr diagnos (unga trauma och apofysit, äldre artros och degenerativ menisk)"
+    },
+    {
+     "vad": "Debut: akut eller smygande, trauma eller överbelastning",
+     "varfor": "vridvåld talar för menisk eller korsband, smygande för artros eller tendinopati"
+    },
+    {
+     "vad": "Lokalisation: fram, bak, medialt, lateralt",
+     "varfor": "framtill PF eller sena, ledspringa menisk eller artros, lateralt löparknä"
+    },
+    {
+     "vad": "Mekaniska symtom: låsning, upphakning",
+     "varfor": "menisk, fri kropp, plica"
+    },
+    {
+     "vad": "Ger knät vika?",
+     "varfor": "instabilitet: korsband eller patella"
+    },
+    {
+     "vad": "Svullnad: direkt eller senare?",
+     "varfor": "snabb svullnad efter trauma (hämartros) talar för ACL"
+    },
+    {
+     "vad": "Vad provocerar: trappor, löpning, sitta länge, knäböj, huk",
+     "varfor": "nedför trappa och långt sittande talar för PF"
+    },
+    {
+     "vad": "Morgonstelhet, startsmärta, värk i vila",
+     "varfor": "kort morgonstelhet talar för artros"
+    },
+    {
+     "vad": "Tidigare skador, operationer, ledsjukdom",
+     "varfor": "tidigare menisk/ACL ökar risk för artros"
+    },
+    {
+     "vad": "Röda flaggor: feber, viktnedgång, helt låst knä",
+     "varfor": "septisk artrit och låst knä kräver akut bedömning"
+    },
+    {
+     "vad": "Mål",
+     "varfor": "viktigast för behandlingen"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "6.-Knä.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Fotposition: pronation, supination, toe in/out",
+     "varfor": "toe out kan bero på styva-starka abduktorer och svaga adduktorer eller svagt fotvalv"
+    },
+    {
+     "vad": "Inåt- eller utåtroterad femur och tibia",
+     "varfor": "påverkar knäts belastning"
+    },
+    {
+     "vad": "Knäposition: varus/valgus (Q-vinkel 10–15 grader normalt)",
+     "varfor": "varus talar för medial belastning (artros)"
+    },
+    {
+     "vad": "Hyperextenderat (genu recurvatum) eller flekterat knä",
+     "varfor": "ligament eller stelhet"
+    },
+    {
+     "vad": "Svullnad, blånad",
+     "varfor": "skada eller inflammation i leden"
+    },
+    {
+     "vad": "Patella alta (högt stående patella)",
+     "varfor": "påverkar patellas stabilitet"
+    },
+    {
+     "vad": "Muskulär hypo- eller hypertrofi",
+     "varfor": "nedsatt användning, till exempel quadriceps"
+    }
+   ]
+  },
+  {
+   "steg": "Funktionella test",
+   "kalla": "6.-Knä.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Gånganalys",
+     "varfor": "hälta och knäkontroll"
+    },
+    {
+     "vad": "Huksittande (med belastning och rotation över ett ben)",
+     "varfor": "kan provocera menisken"
+    },
+    {
+     "vad": "SKB på ett och två ben, benböj, enbensböj, utfallssteg",
+     "varfor": "knäkontroll och valgus"
+    },
+    {
+     "vad": "Hopp på ett ben, uppsteg och nedsteg (trappa eller pall)",
+     "varfor": "belastningstolerans"
+    },
+    {
+     "vad": "Trendelenburg och pricktest",
+     "varfor": "M gluteus medius/M gluteus minimus"
+    },
+    {
+     "vad": "Enbensstående och balanstest",
+     "varfor": "balans och proprioception"
+    },
+    {
+     "vad": "Thessaly's menisktest: belastad rotation i 5 och 20 graders flexion, friska benet först",
+     "varfor": "misstänkt meniskskada"
+    },
+    {
+     "vad": "Tåhävning: utförande, höjd och antal",
+     "varfor": "vadens funktion"
+    }
+   ]
+  },
+  {
+   "steg": "Provokation/avlastning (Gloeck)",
+   "kalla": "6.-Knä.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Belastning och avlastning i axiell riktning: lyft låret",
+     "varfor": "släpper smärtan är det ledrelaterat"
+    },
+    {
+     "vad": "Belastning och avlastning i rotation",
+     "varfor": "menisk"
+    },
+    {
+     "vad": "Avlastning patella: förskjut patella innan rörelsen",
+     "varfor": "smärtfritt med förskjuten patella talar för PF-leden"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv/passiv rörlighet",
+   "kalla": "6.-Knä.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Flexion (140–160) och extension (5–10) med kvalitet och endfeel",
+     "varfor": "kapsulärt mönster vid artros, stopp vid menisk"
+    },
+    {
+     "vad": "Utåtrotation (45) och inåtrotation (15) sittande",
+     "varfor": "rotationen påverkas först när flexion och extension är påverkade"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstest",
+   "kalla": "6.-Knä.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Traktion i viloposition ca 25 graders flexion i magliggande (fig 64a)",
+     "varfor": "lindrar det är det sannolikt leden"
+    },
+    {
+     "vad": "Glidrörelser (draglåda) i ca 90 graders flexion (fig 66a)",
+     "varfor": "ledspel och endfeel"
+    },
+    {
+     "vad": "Traktion i sittande, \"gaspedal\" (fig 65a)",
+     "varfor": "ledspel"
+    }
+   ]
+  },
+  {
+   "steg": "Neurologi vid behov",
+   "kalla": "6.-Knä.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Neurologi vid behov",
+     "varfor": "vid misstanke om nervpåverkan"
+    }
+   ]
+  },
+  {
+   "steg": "Stabilitetstester",
+   "kalla": "6.-Knä.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "Bakre korsband (PCL) först: bakre draglåda, titta på tuberositas tibiae i krokligg (\"hängmatta\")",
+     "varfor": "PCL ska uteslutas före ACL-test annars falskt positivt"
+    },
+    {
+     "vad": "Främre korsband (ACL): draglåda med lätt utåtroterad tibia, Lachmans test, Lelli's test",
+     "varfor": "ökat glid framåt med mjukt stopp"
+    },
+    {
+     "vad": "MCL: vacklingstest rakt och i ca 30 graders flexion",
+     "varfor": "30 grader isolerar MCL"
+    },
+    {
+     "vad": "LCL: vacklingstest rakt och i lätt flexion",
+     "varfor": "ligamentskada lateralt"
+    }
+   ]
+  },
+  {
+   "steg": "Menisktester",
+   "kalla": "6.-Knä.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "McMurray's test: inåtrotation och valgus sedan extension (lateral), utåtrotation och varus sedan extension (medial)",
+     "varfor": "smärta eller klick talar för menisk"
+    },
+    {
+     "vad": "Apley's test i magliggande: distraktion och kompression med rotation",
+     "varfor": "smärta vid kompression talar för menisk"
+    }
+   ]
+  },
+  {
+   "steg": "Patella",
+   "kalla": "6.-Knä.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "Patellas distala rörlighet (fig 71a)",
+     "varfor": "nedsatt rörlighet"
+    },
+    {
+     "vad": "Patellas rörlighet lateralt, medialt, superiort, inferiort och rotation",
+     "varfor": "stel eller rörlig patella"
+    },
+    {
+     "vad": "Apprehension test: glid patella lateralt",
+     "varfor": "patellainstabilitet"
+    },
+    {
+     "vad": "Patellardans",
+     "varfor": "svullnad i leden"
+    },
+    {
+     "vad": "Kompressionstest: grindtest och Clark's test (mycket försiktigt)",
+     "varfor": "PF-smärta"
+    },
+    {
+     "vad": "Palpera patellarranden och apex patella",
+     "varfor": "PF-leden och patellarsenans fäste (hopparknä)"
+    }
+   ]
+  },
+  {
+   "steg": "Plicatest",
+   "kalla": "6.-Knä.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "Hughston's plicatest (MMP-test): 90 graders höft- och knäflexion, tryck patella medialt och böj och sträck",
+     "varfor": "knäppande eller poppande = plica"
+    }
+   ]
+  },
+  {
+   "steg": "Muskulära tester",
+   "kalla": "6.-Knä.pdf, s. 5",
+   "punkter": [
+    {
+     "vad": "M quadriceps, M tensor fascia latae, hamstrings: styrka och längd",
+     "varfor": "kapacitet och balans"
+    },
+    {
+     "vad": "M popliteus: längd genom extension och utåtrotation",
+     "varfor": "smärta baktill i knät"
+    },
+    {
+     "vad": "Adduktorer, M gluteus medius/M piriformis, M gluteus medius/M gluteus minimus",
+     "varfor": "höftens kontroll av knät"
+    },
+    {
+     "vad": "M triceps surae och fotens muskler vid behov",
+     "varfor": "vadens och fotens kapacitet"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "6.-Knä.pdf, s. 5",
+   "punkter": [
+    {
+     "vad": "Tuberositas tibiae, ligamentum patellae",
+     "varfor": "senfästen"
+    },
+    {
+     "vad": "Tibiaplatån och coronary ligaments",
+     "varfor": "ömhet vid ledkanten"
+    },
+    {
+     "vad": "Ledspringan medialt och lateralt, över menisken",
+     "varfor": "ömhet talar för menisk eller artros"
+    },
+    {
+     "vad": "MCL och LCL",
+     "varfor": "ligamentskada"
+    },
+    {
+     "vad": "Pes anserinus",
+     "varfor": "M sartorius, M gracilis, M semitendinosus"
+    },
+    {
+     "vad": "Mediala hamstrings, M biceps femoris, M quadriceps",
+     "varfor": "muskelömhet"
+    },
+    {
+     "vad": "Triggerpunkter M vastus lateralis och M popliteus",
+     "varfor": "vastus lateralis misstas ibland för tractus iliotibialis"
+    },
+    {
+     "vad": "Baker's cysta",
+     "varfor": "svullnad i knävecket"
+    }
+   ]
+  },
+  {
+   "steg": "Undersökning närliggande led",
+   "kalla": "6.-Knä.pdf, s. 5",
+   "punkter": [
+    {
+     "vad": "Höft och fot vid behov",
+     "varfor": "smärtan kan komma från närliggande led"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Knäartros (medial)",
+   "kanns_igen_pa": [
+    "över 50 år",
+    "smygande debut",
+    "belastningssmärta medialt",
+    "stel och ont de första minuterna på morgonen och efter sittande",
+    "ibland svullnad",
+    "ont nedför trappor"
+   ],
+   "struktur": "Knäleden, oftast mediala kompartmentet: ledbrosk, subkondralt ben, kapsel",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning, inflammatorisk inslag om svullnad och värme",
+   "patokin": "Patokinesiologi eftersom ledförändringen ger kapsulär inskränkning, nedsatt extension och svaga lårmuskler",
+   "bidragande_leta_efter": [
+    "övervikt",
+    "ärftlighet",
+    "tidigare menisk- eller korsbandsskada",
+    "varusställning",
+    "svag quadriceps",
+    "låg aktivitet"
+   ],
+   "diff": [
+    {
+     "diagnos": "Meniskskada",
+     "skiljer_sig": "trauma eller låsning, ingen kapsulär inskränkning",
+     "diffa_bort_med": "McMurray, Apley, Thessaly, anamnes"
+    },
+    {
+     "diagnos": "Korsband och kollateraler",
+     "skiljer_sig": "trauma och instabilitet",
+     "diffa_bort_med": "draglådor, Lachman, vacklingstest"
+    },
+    {
+     "diagnos": "PFPS",
+     "skiljer_sig": "främre smärta, normal ROM",
+     "diffa_bort_med": "patellas rörlighet och kompression"
+    },
+    {
+     "diagnos": "Höftartros med refererad smärta",
+     "skiljer_sig": "ljumsksmärta, nedsatt höft-ROM",
+     "diffa_bort_med": "undersök höften"
+    },
+    {
+     "diagnos": "Septisk artrit eller RA",
+     "skiljer_sig": "feber, värme, flera leder, morgonstelhet över 60 min",
+     "diffa_bort_med": "anamnes, remiss"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "varus, svullnad, hypotrofi",
+     "positivt_betyder": "medial artros, nedsatt muskelfunktion"
+    },
+    {
+     "steg": "Aktiv/passiv rörlighet",
+     "test": "flexion och extension med endfeel",
+     "positivt_betyder": "kapsulärt mönster med stumt endfeel"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "traktion fig 64a",
+     "positivt_betyder": "lindrar = ledrelaterat"
+    },
+    {
+     "steg": "Palpation",
+     "test": "mediala ledspringan",
+     "positivt_betyder": "ömt"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information och artrosskola",
+     "motivering": "artros, oro för vad det är",
+     "dos": "smärta 3–4/10 under träning ok om inte värre dagen efter",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Smärtlindrande traktion i magliggande eller sittande (fig 64, 65)",
+     "motivering": "traktion lindrade i ledtestet",
+     "dos": "grad I–II, intermittent 30 s, ca 15 min",
+     "ki": "ledinflammation för grad III"
+    },
+    {
+     "atgard": "Glidmob för ökad flexion i sittande (fig 66c/d) eller extension (fig 68a)",
+     "motivering": "nedsatt flexion/extension med kapsulärt mönster",
+     "dos": "grad III, 30 s drag och 10 s vila, ca 10 min",
+     "ki": "hårt endfeel, osteoporos, ledinflammation"
+    },
+    {
+     "atgard": "Belastad träning: cykel, uppresningar, step-up, knäext/flex, höftabd",
+     "motivering": "svag quadriceps och höft, kort gångsträcka",
+     "dos": "8–12 rep, 2–3 ggr/vecka",
+     "ki": "backa om värre dagen efter"
+    },
+    {
+     "atgard": "Mulligan hemövning för extension eller flexion",
+     "motivering": "nedsatt och smärtsam rörelse",
+     "dos": "10 ggr, 3–5 ggr/dag",
+     "ki": "ska vara smärtfri"
+    }
+   ]
+  },
+  {
+   "namn": "Meniskskada (traumatisk)",
+   "kanns_igen_pa": [
+    "yngre idrottare",
+    "vridvåld med belastad fot",
+    "smärta i ledspringan",
+    "låsning eller upphakning",
+    "svullnad",
+    "svårt att sträcka och böja fullt"
+   ],
+   "struktur": "Mediala eller laterala menisken (medial fäster mot MCL)",
+   "smarttyp": "Nociceptiv inflammatorisk och mekanisk eftersom det är en färsk skada med svullnad och smärta vid rotation",
+   "patokin": "Kinesiopatologi eftersom rotationsvåld på belastat knä skadade menisken",
+   "bidragande_leta_efter": [
+    "kontaktidrott och riktningsförändringar",
+    "konstgräs, hög friktion",
+    "dålig uppvärmning",
+    "nedsatt neuromuskulär kontroll",
+    "snabb ökning av belastning"
+   ],
+   "diff": [
+    {
+     "diagnos": "ACL eller PCL",
+     "skiljer_sig": "instabilitet, snabb hämartros",
+     "diffa_bort_med": "bakre draglåda först, sedan främre draglåda, Lachman, Lelli"
+    },
+    {
+     "diagnos": "MCL eller LCL",
+     "skiljer_sig": "smärta över ligamentet, valgus- eller varusvåld",
+     "diffa_bort_med": "vacklingstest"
+    },
+    {
+     "diagnos": "Patellaluxation",
+     "skiljer_sig": "patella har hoppat ur",
+     "diffa_bort_med": "apprehension"
+    },
+    {
+     "diagnos": "Plica",
+     "skiljer_sig": "knäpp medialt om patella",
+     "diffa_bort_med": "Hughston's plicatest"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Funktionella test",
+     "test": "huksittande och Thessaly",
+     "positivt_betyder": "smärta i ledspringan"
+    },
+    {
+     "steg": "Menisktester",
+     "test": "McMurray",
+     "positivt_betyder": "utåtrotation + varus = medial, inåtrotation + valgus = lateral"
+    },
+    {
+     "steg": "Menisktester",
+     "test": "Apley",
+     "positivt_betyder": "smärta vid kompression = menisk"
+    },
+    {
+     "steg": "Palpation",
+     "test": "ledspringan",
+     "positivt_betyder": "ömt över menisken"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Avlastning initialt, högläge och kompression",
+     "motivering": "svullnad och belastningssmärta",
+     "dos": "första dagarna, kryckor vid behov",
+     "ki": "helt låst knä: akut till ortoped"
+    },
+    {
+     "atgard": "Rörelseträning: släpcykel, knäext med rulle, fottramp",
+     "motivering": "nedsatt flexion och extension",
+     "dos": "3 × 20, 3 ggr/dag, max 3–4/10",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Styrka och balans: gluteus medius, quadriceps, hamstrings",
+     "motivering": "nedsatt balans och styrka",
+     "dos": "låg belastning många rep, sedan tyngre",
+     "ki": "undvik hopp initialt"
+    }
+   ]
+  },
+  {
+   "namn": "Främre korsbandsskada (ACL)",
+   "kanns_igen_pa": [
+    "vridning eller riktningsförändring",
+    "knäpp",
+    "snabb svullnad (hämartros)",
+    "knät ger vika"
+   ],
+   "struktur": "Främre korsbandet, ofta med menisk eller MCL",
+   "smarttyp": "Nociceptiv inflammatorisk akut eftersom det är en färsk ligamentskada med hämartros",
+   "patokin": "Kinesiopatologi eftersom vridvåld (ofta valgus och rotation) skadade ligamentet, sedan instabilitet",
+   "bidragande_leta_efter": [
+    "nedsatt neuromuskulär kontroll",
+    "knävalgus vid landning",
+    "svaga hamstrings och höftabduktorer",
+    "tidigare knäskada"
+   ],
+   "diff": [
+    {
+     "diagnos": "PCL",
+     "skiljer_sig": "direkt våld mot böjt knä, tibia sjunker bakåt",
+     "diffa_bort_med": "bakre draglåda före ACL-test"
+    },
+    {
+     "diagnos": "Meniskskada",
+     "skiljer_sig": "låsning, ömhet i ledspringan",
+     "diffa_bort_med": "McMurray, Apley, Thessaly"
+    },
+    {
+     "diagnos": "Patellaluxation",
+     "skiljer_sig": "patella lateralt",
+     "diffa_bort_med": "apprehension"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Stabilitetstester",
+     "test": "bakre draglåda först",
+     "positivt_betyder": "utesluter PCL"
+    },
+    {
+     "steg": "Stabilitetstester",
+     "test": "Lachman",
+     "positivt_betyder": "ökat glid framåt med mjukt stopp"
+    },
+    {
+     "steg": "Stabilitetstester",
+     "test": "Lelli",
+     "positivt_betyder": "hälen stannar kvar"
+    },
+    {
+     "steg": "Patella",
+     "test": "patellardans",
+     "positivt_betyder": "svullnad"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Rörlighetsträning initialt",
+     "motivering": "svullnad och nedsatt rörlighet",
+     "dos": "dagligen",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Balans, koordination och motorisk kontroll",
+     "motivering": "instabilitet och skadade mekanoreceptorer",
+     "dos": "dagligen med progression",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Styrka för att behålla muskulaturen",
+     "motivering": "risk för atrofi",
+     "dos": "progressiv",
+     "ki": "inga"
+    }
+   ]
+  },
+  {
+   "namn": "Patellofemoralt smärtsyndrom (PFPS)",
+   "kanns_igen_pa": [
+    "smärta runt eller bakom patella",
+    "ont i trappor, knäböj och vid långt sittande",
+    "ofta unga och aktiva"
+   ],
+   "struktur": "Patellofemoralleden: brosket bakom patella och omgivande mjukdelar",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning av PF-leden",
+   "patokin": "Kinesiopatologi eftersom knät faller medialt (valgus) och patella belastas lateralt",
+   "bidragande_leta_efter": [
+    "svag gluteus medius",
+    "nedsatt VMO-kontroll",
+    "ökad Q-vinkel och valgus",
+    "fotpronation",
+    "ökad anteversion",
+    "stram TFL lateralt",
+    "ökad belastning"
+   ],
+   "diff": [
+    {
+     "diagnos": "Hopparknä",
+     "skiljer_sig": "smärta vid apex patella",
+     "diffa_bort_med": "palpation apex"
+    },
+    {
+     "diagnos": "Plica",
+     "skiljer_sig": "knäpp medialt",
+     "diffa_bort_med": "Hughston's test"
+    },
+    {
+     "diagnos": "Menisk",
+     "skiljer_sig": "ledspringa, låsning",
+     "diffa_bort_med": "menisktester"
+    },
+    {
+     "diagnos": "Höft med refererad smärta",
+     "skiljer_sig": "höft-ROM nedsatt",
+     "diffa_bort_med": "undersök höften"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Funktionella test",
+     "test": "SKB på ett ben",
+     "positivt_betyder": "valgus och smärta"
+    },
+    {
+     "steg": "Funktionella test",
+     "test": "Trendelenburg och pricktest",
+     "positivt_betyder": "svag gluteus medius"
+    },
+    {
+     "steg": "Provokation/avlastning (Gloeck)",
+     "test": "Gloeck patella",
+     "positivt_betyder": "smärtfritt när patella förskjuts = PF"
+    },
+    {
+     "steg": "Patella",
+     "test": "grindtest, Clark's, patellarranden",
+     "positivt_betyder": "smärta"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Styrka knä och höft, gluteus medius viktig",
+     "motivering": "valgus och svag abduktion",
+     "dos": "2–3 × 10–15",
+     "ki": "undvik djupa knäböj initialt"
+    },
+    {
+     "atgard": "VMO-aktivering och knäkontroll i funktionella övningar",
+     "motivering": "patella drar lateralt",
+     "dos": "benböj med boll mellan knäna, step-down",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Tejpning (Mulligan s406 eller patellatejp)",
+     "motivering": "Gloeck patella gav smärtfrihet",
+     "dos": "max några dagar",
+     "ki": "hudirritation"
+    },
+    {
+     "atgard": "Töjning av stram lateral muskulatur",
+     "motivering": "stram TFL i längdtest",
+     "dos": "efter test",
+     "ki": "töj bara det som är stramt"
+    }
+   ]
+  },
+  {
+   "namn": "Hopparknä (patellartendinopati)",
+   "kanns_igen_pa": [
+    "hopp och explosiv idrott",
+    "smärta under patella",
+    "värst i början av aktivitet eller efteråt"
+   ],
+   "struktur": "Patellarsenan vid apex patella",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning av senan",
+   "patokin": "Kinesiopatologi eftersom upprepad belastning överstiger senans kapacitet",
+   "bidragande_leta_efter": [
+    "snabb ökning av hopp",
+    "hårt underlag",
+    "svag quadriceps",
+    "fot och skor"
+   ],
+   "diff": [
+    {
+     "diagnos": "PFPS",
+     "skiljer_sig": "smärta runt patella, ej apex",
+     "diffa_bort_med": "palpation"
+    },
+    {
+     "diagnos": "Osgood-Schlatter eller Sinding-Larsen",
+     "skiljer_sig": "barn och ungdom, tuberositas eller nedre polen",
+     "diffa_bort_med": "ålder, palpation"
+    },
+    {
+     "diagnos": "Hoffas fettkudde",
+     "skiljer_sig": "ont vid full sträckning",
+     "diffa_bort_med": "palpation bredvid senan"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Funktionella test",
+     "test": "enbensknäböj och hopp",
+     "positivt_betyder": "smärta under patella"
+    },
+    {
+     "steg": "Patella",
+     "test": "apex patella",
+     "positivt_betyder": "ömt senfäste"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Isometrisk träning (J Cook), t.ex. Spanish squat",
+     "motivering": "smärtlindring",
+     "dos": "5 × 45 s, vila 2 min",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Excentrisk träning: upp på två ben, ned på skadat",
+     "motivering": "alternativt steg 2",
+     "dos": "3 × 15, 2 ggr/dag",
+     "ki": "smärta max VAS 5, inte värre dagen efter"
+    },
+    {
+     "atgard": "Progression: koncentrisk-excentrisk, funktionell, plyometri",
+     "motivering": "matcha det patienten ska tillbaka till",
+     "dos": "stegvis",
+     "ki": "inga"
+    }
+   ]
+  },
+  {
+   "namn": "MCL-skada",
+   "kanns_igen_pa": [
+    "valgusvåld mot knät",
+    "smärta på insidan",
+    "ibland instabilitet"
+   ],
+   "struktur": "Mediala kollateralligamentet (invävt i kapsel och mediala menisken)",
+   "smarttyp": "Nociceptiv inflammatorisk akut eftersom det är en färsk ligamentskada",
+   "patokin": "Kinesiopatologi eftersom valgusvåld sträckte ligamentet",
+   "bidragande_leta_efter": [
+    "kontaktidrott",
+    "nedsatt knäkontroll"
+   ],
+   "diff": [
+    {
+     "diagnos": "Medial menisk",
+     "skiljer_sig": "ömt i ledspringan, låsning",
+     "diffa_bort_med": "menisktester"
+    },
+    {
+     "diagnos": "ACL",
+     "skiljer_sig": "instabilitet framåt",
+     "diffa_bort_med": "Lachman, Lelli"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Stabilitetstester",
+     "test": "valgusstress i 30° flex",
+     "positivt_betyder": "smärta eller glapp medialt"
+    },
+    {
+     "steg": "Palpation",
+     "test": "MCL",
+     "positivt_betyder": "ömt"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Cirkulations- och rörlighetsträning",
+     "motivering": "stimulera läkning",
+     "dos": "låg belastning, många rep",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Balansträning och styrka för omkringliggande muskulatur",
+     "motivering": "neuromuskulär funktion",
+     "dos": "progressiv",
+     "ki": "inga"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "Meniskskada",
+   "b": "Knäartros",
+   "skiljer": [
+    "ålder och trauma",
+    "låsning och upphakning mot morgonstelhet",
+    "kapsulärt mönster med stumt endfeel vid artros",
+    "båda kan vara ömma i mediala ledspringan"
+   ]
+  },
+  {
+   "a": "Meniskskada",
+   "b": "ACL-skada",
+   "skiljer": [
+    "instabilitet och snabb hämartros vid ACL",
+    "låsning och ledspringeömhet vid menisk",
+    "draglådor och Lachman mot McMurray och Apley",
+    "ofta båda samtidigt"
+   ]
+  },
+  {
+   "a": "PFPS",
+   "b": "Hopparknä",
+   "skiljer": [
+    "runt eller bakom patella mot apex patella",
+    "trappor och sittande mot hopp",
+    "kompressionstest mot palpation av senan"
+   ]
+  },
+  {
+   "a": "Medial menisk",
+   "b": "Plica",
+   "skiljer": [
+    "ledspringa mot medialt om patella",
+    "Hughston's test",
+    "plica är ofta uteslutningsdiagnos"
+   ]
+  },
+  {
+   "a": "Knäartros",
+   "b": "Höftartros med refererad knäsmärta",
+   "skiljer": [
+    "knä-ROM mot höft-ROM i kapsulärt mönster",
+    "ljumsksmärta och morgonstelhet i höften",
+    "undersök alltid höften"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "kapselmonster",
+   "q": "Knät böjs bara till 90° och saknar 5° extension. Vad tyder det på?",
+   "a": "Kapsulärt mönster: flexion mer nedsatt än extension. Ledrelaterat, t.ex. artros.",
+   "varfor": "Kapsulärt mönster motiverar traktion och glidmob i behandlingen.",
+   "las": "I knät begränsar en stel kapsel flexion mer än extension, i proportionen ca 90° flexion mot 5° extension. Ser du det mönstret med stumt endfeel pekar det på leden, t.ex. artros eller artrit. Vid meniskskada är rörligheten i stället ofta låst åt ett håll utan det proportionerliga mönstret. Fallgrop: att bara säga nedsatt rörlighet utan att koppla till mönstret.",
+   "kalla": "Facit Quiz Knä.docx, fråga 30; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 3 Aktiv/passiv rörlighet"
+  },
+  {
+   "id": "vilolage",
+   "q": "I vilket läge ger du traktion för smärtlindring i knät?",
+   "a": "Viloläget, ca 25–40° flexion.",
+   "varfor": "Du ska kunna motivera läget när du beskriver traktionen.",
+   "las": "I viloläget är kapseln som slakast och ledspelet störst. Där ger grad I–II traktion smärtlindring utan att sträcka kapseln. Quizet anger ca 30° flexion, kursdokumentet 25–40°. Rörelseökande traktion ges i stället nära ytterläget.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Knäled; Facit Quiz Knä.docx, fråga 50"
+  },
+  {
+   "id": "closed-packed",
+   "q": "Vilket är knäts closed packed position och varför spelar det roll vid LCL-test?",
+   "a": "Max extension. LCL testas också i lätt flexion där leden inte är låst.",
+   "varfor": "I closed packed spänner allt, så ett ligamentglapp syns bättre i lätt flexion.",
+   "las": "I max extension är knät som mest stabilt och tibia har roterat utåt. Kapsel och korsband hjälper då till att hålla emot, vilket kan dölja en kollateralskada. Därför testas både MCL och LCL rakt och i lätt flexion. Quizet säger att knät är helt stabilt utan rotation i maximal extension.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 1 (ledtråd viloläge, CPP); S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Stabilitetstester; Facit Quiz Knä.docx, fråga 6"
+  },
+  {
+   "id": "rom-flex-ext",
+   "q": "Vad är normal flexion och extension i knät?",
+   "a": "Flexion 140–160°, extension 5–10°.",
+   "varfor": "Du behöver normalvärden för att kunna säga att ett fynd är nedsatt.",
+   "las": "Knäflexion är normalt 140–160° och extension 5–10°. När du testar extension håller du en stabil hand ovanför knät utan att trycka. Nedsatt extension är vanligt efter meniskskada och vid artros. Jämför alltid med friska sidan.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Aktiv/passiv rörlighet; Facit Quiz Knä.docx, fråga 22"
+  },
+  {
+   "id": "rom-rotation",
+   "q": "Vad är normal rotation i knät och var testar du den?",
+   "a": "Inåtrotation 15°, utåtrotation 45°. Sittande med 90° flexion.",
+   "varfor": "Rotation är störst vid 90° och påverkas först när flexion eller extension är påverkad.",
+   "las": "Rotation i knät går bara när knät är böjt och mest vid 90° flexion. Inåtrotation är ca 15° och utåtrotation ca 45°. Testa sittande, en hand i underbenet och den andra stabilt över knät. Rotationen påverkas först när flexion eller extension redan är nedsatt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Knäled och Aktiv/passiv rörlighet; Facit Quiz Knä.docx, fråga 44"
+  },
+  {
+   "id": "kopplad-rorelse",
+   "q": "Vilken rotation följer med knäflexion?",
+   "a": "Inåtrotation. Extension följs av utåtrotation.",
+   "varfor": "Därför lägger du till inåtrotation när du mobiliserar för flexion, t.ex. Mulligan.",
+   "las": "Knäts kopplade rörelse är flexion med inåtrotation och extension med utåtrotation. Det beror på ledytornas form och korsbandens förlopp. Mulligans hemövning för flexion inåtroterar därför tibia under böjningen. Glidmob för flexion görs med inåt- eller utåtrotation beroende på var det gör ont.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Knäled; Knä-kompendium.pdf, s. 1"
+  },
+  {
+   "id": "screw-home",
+   "q": "Vad är screw home i knät?",
+   "a": "Tibia roterar automatiskt utåt i slutet av extensionen.",
+   "varfor": "Saknas slutrotationen når knät inte full extension och popliteus kan vara orsaken.",
+   "las": "I slutet av extensionen roterar tibia ca 5° utåt och knät låses. Det kallas screw home och sker automatiskt i öppen kedja. Vid flexion låses knät upp genom inåtrotation, där popliteus hjälper till. Stram popliteus kan hindra extension och utåtrotation, testa den med längdtest.",
+   "kalla": "Knä-kompendium.pdf, s. 1; Jasmines lathund 6.-Knä.pdf, s. 3; Facit Quiz Knä.docx, fråga 24"
+  },
+  {
+   "id": "q-vinkel",
+   "q": "Vad är normal Q-vinkel och vad betyder en ökad?",
+   "a": "5–10° enligt quizet. Ökad Q-vinkel ger valgus och mer lateral stress på patella.",
+   "varfor": "Ökad Q-vinkel är ett bidragande fynd vid patellofemoral smärta.",
+   "las": "Q-vinkeln är vinkeln mellan femurs och tibias längdriktning över patella. Quizet anger 5–10° som normalt och säger uttryckligen inte 10–15°, medan Jasmines lathund skriver 10–15°. En ökad vinkel betyder valgus och att patella dras lateralt. Mulligans tejpning vid PFPS flyttar tuberositas medialt och minskar Q-vinkeln.",
+   "kalla": "Facit Quiz Knä.docx, fråga 46; Jasmines lathund 6.-Knä.pdf, s. 2; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 1 Inspektion"
+  },
+  {
+   "id": "konkav-ext",
+   "q": "Extensionen i knät är nedsatt. Åt vilket håll glider du tibia?",
+   "a": "Ventralt. Tibia är konkav och glider åt samma håll som rörelsen.",
+   "varfor": "Glidriktningen ska motiveras med konkavregeln på tentan.",
+   "las": "Tibias ledyta är konkav. När en konkav yta rör sig glider den åt samma håll som benet rör sig. Vid extension rör sig underbenet framåt, alltså glider tibia ventralt. Vid flexion glider tibia dorsalt. Rör du i stället femur (konvex, foten fixerad) glider den åt motsatt håll.",
+   "kalla": "Facit Quiz Knä.docx, fråga 2; Knä-kompendium.pdf, s. 5; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Manuell behandling"
+  },
+  {
+   "id": "patella-distalt",
+   "q": "Åt vilket håll glider du patella för att öka knäflexion?",
+   "a": "Distalt (fig 71a och b).",
+   "varfor": "Patella som inte glider ner kan begränsa flexion även när tibiofemoralleden är fri.",
+   "las": "Patella glider kranialt vid extension och distalt vid flexion. Är patellas distala glid nedsatt blir flexionen begränsad. Du glider patella distalt med kraften längs femur, enligt konkavregeln. Testa patellas rörlighet i alla riktningar innan du väljer behandling.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Glidmobilisering av patella; Knä-kompendium.pdf, s. 1"
+  },
+  {
+   "id": "pcl-forst",
+   "q": "Vilket ligament testar du först och varför?",
+   "a": "PCL före ACL. Annars kan ACL-testet bli falskt positivt.",
+   "varfor": "Ordningen är en klassisk tentafråga och visar att du tänker säkert.",
+   "las": "Vid PCL-skada sjunker tibia bakåt redan i vila. Drar du då tibia framåt i ett ACL-test rör den sig mycket, men bara tillbaka till sitt normala läge. Det ser ut som ett ACL-glapp fast ACL är hel. Därför utesluter du alltid PCL först med bakre draglåda.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Stabilitetstester; Jasmines lathund 6.-Knä.pdf, s. 4"
+  },
+  {
+   "id": "pcl-hangmatta",
+   "q": "Hur ser du en PCL-skada i krokliggande?",
+   "a": "Tuberositas tibiae sjunker bakåt (hängmatta).",
+   "varfor": "Du kan se PCL-skadan innan du testar, vilket skyddar mot falskt positivt ACL-test.",
+   "las": "Patienten ligger med båda knäna böjda ca 90° och fötterna i britsen. Du tittar från sidan på tuberositas tibiae på båda benen. Har PCL gått sjunker tibia bakåt och det bildas en svacka. En PCL-skada ger mer instabilitet än en ACL-skada.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Stabilitetstester; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 6 Stabilitet"
+  },
+  {
+   "id": "acl-test",
+   "q": "Vilka tre ACL-test tar kursen upp?",
+   "a": "Främre draglåda med lätt utåtroterad tibia, Lachman och Lelli.",
+   "varfor": "Flera test ger säkrare bedömning och Lelli går att göra även med svullet knä.",
+   "las": "Främre draglåda görs i 90° flexion med tibia lätt utåtroterad. Lachman görs gärna direkt efter skadan för bäst effekt. Lellis test anses lite säkrare. Finns inget stopp när du drar tibia framåt är ligamentet troligen av.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Stabilitetstester; Knä-kompendium.pdf, s. 4"
+  },
+  {
+   "id": "lelli",
+   "q": "Hur gör du Lellis test och vad är positivt?",
+   "a": "Knytnäve under övre vaden, tryck ned distala låret. Hälen lyfter inte = positivt.",
+   "varfor": "Lelli är ett säkert ACL-test som inte kräver att patienten slappnar av helt.",
+   "las": "Patienten ligger på rygg med raka ben. Du lägger knytnäven under övre delen av vaden som en hävstång. Sedan trycker du ned distala låret. Är ACL hel följer tibia med och hälen lyfter från britsen. Är ACL av glider femur bakåt på tibia och hälen stannar kvar.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 6 Stabilitet; Knä-kompendium.pdf, s. 4"
+  },
+  {
+   "id": "acl-kanns-igen",
+   "q": "Vridvåld, ett knäpp och knät sväller inom några timmar. Vad misstänker du?",
+   "a": "ACL-skada, ofta tillsammans med menisk eller MCL.",
+   "varfor": "Snabb svullnad tyder på blod i leden, vilket pekar mot ligamentskada.",
+   "las": "Typiskt för ACL-skada är vridning eller riktningsförändring, ett knäpp och att knät ger vika. Snabb svullnad (hämartros) kommer från blödning i leden. ACL hindrar tibia från att glida framåt och skadas ofta tillsammans med menisk eller MCL. Behandlingen börjar med rörlighet och sedan balans och motorisk kontroll.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd per diagnos; Knä-kompendium.pdf, s. 1"
+  },
+  {
+   "id": "acl-beh",
+   "q": "Vad prioriterar du i rehab efter ACL-skada?",
+   "a": "Rörlighet först, sedan balans, koordination och motorisk kontroll. Behåll styrkan.",
+   "varfor": "Skadade mekanoreceptorer ger sämre ledkontroll, så balans är kärnan.",
+   "las": "Initialt fokuserar du på att få tillbaka rörligheten och minska svullnaden. Sedan är balans och motorisk kontroll viktigast, eftersom ligamentet bidrar till ledens känsel. Styrketräning behåller muskulaturen och hamstrings hjälper ACL att hålla tibia bakåt. Progrediera efter vad patienten ska tillbaka till.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 10 (Korsbandsskada); Knä-kompendium.pdf, s. 2"
+  },
+  {
+   "id": "mcl-test",
+   "q": "Hur testar du MCL och varför i 30° flexion?",
+   "a": "Valgusstress rakt och i ca 30° flexion. I 30° isoleras MCL.",
+   "varfor": "MCL är invävt i kapseln och menisken, så du måste veta vad testet faktiskt provocerar.",
+   "las": "MCL skyddar mot valgusvåld. I rakt knä hjälper kapsel och korsband till att hålla emot, så testet blir mindre specifikt. I ca 30° flexion slappnar de andra strukturerna och MCL testas mer isolerat. Eftersom MCL är invävt i mediala menisken skadas de ofta tillsammans.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Stabilitetstester; Facit Quiz Knä.docx, fråga 10 och 11"
+  },
+  {
+   "id": "lcl-test",
+   "q": "Hur testar du LCL?",
+   "a": "Varusstress rakt och i lätt flexion, inte i closed packed.",
+   "varfor": "LCL skyddar mot varusvåld och testas på samma sätt som MCL fast åt andra hållet.",
+   "las": "LCL går från laterala epikondylen till fibulahuvudet. Det är inte invävt i kapseln, till skillnad från MCL. Du ger varusstress med rakt knä och i lätt flexion. Stå på utsidan och stabilisera foten eller vaden.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Stabilitetstester; Facit Quiz Knä.docx, fråga 12 och 39"
+  },
+  {
+   "id": "mcl-beh",
+   "q": "Hur behandlar du en MCL-skada?",
+   "a": "Cirkulation och rörlighet, låg belastning många rep, balans och styrka runt knät.",
+   "varfor": "Läkning stimuleras av rörelse, så du ska inte bara avlasta.",
+   "las": "Ett ligament läker bättre med kontrollerad belastning. Börja med cirkulations- och rörlighetsträning med låg belastning och många repetitioner. Lägg till balansträning för att förbättra neuromuskulär funktion. Styrketräning av omkringliggande muskler skyddar knät.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 10 (Ligamentskada)"
+  },
+  {
+   "id": "menisk-kanns-igen",
+   "q": "Ung fotbollsspelare vred knät med foten i marken. Nu hakar knät upp sig och han är öm i ledspringan. Vad tänker du?",
+   "a": "Traumatisk meniskskada.",
+   "varfor": "Rätt hypotes avgör att du väljer menisktester och letar efter låsning.",
+   "las": "Menisken skadas av rotation på belastat knä. Typiskt är smärta i ledspringan, låsning eller upphakning, svullnad och nedsatt extension. Ofta finns samtidig ACL- eller MCL-skada. Degenerativ meniskskada drabbar i stället äldre med litet eller inget trauma, ofta med artros.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd per diagnos; Knä-kompendium.pdf, s. 1"
+  },
+  {
+   "id": "mcmurray-medial",
+   "q": "Hur provocerar du mediala menisken med McMurray?",
+   "a": "Utåtrotation och varusstress, sedan knäextension.",
+   "varfor": "Rätt rotation för rätt menisk är något examinatorn kontrollerar.",
+   "las": "Patienten ligger på rygg med 90° höftflexion och full knäflexion. För mediala menisken utåtroterar du tibia, ger lätt varus och sträcker knät. Upprepa några gånger. Smärta eller klick medialt är positivt. Minnesregel: utåtrotation klämmer den mediala.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Menisktester; Jasmines lathund 6.-Knä.pdf, s. 4"
+  },
+  {
+   "id": "mcmurray-lateral",
+   "q": "Hur provocerar du laterala menisken med McMurray?",
+   "a": "Inåtrotation och valgusstress, sedan knäextension.",
+   "varfor": "Du ska kunna visa båda varianterna och veta vilken sida som testas.",
+   "las": "Utgångsläget är samma: 90° höftflexion och full knäflexion. För laterala menisken inåtroterar du tibia, ger lätt valgus och sträcker knät. Smärta eller klick lateralt är positivt. Samma logik gäller Gloeck i rotation: inåtrotation provocerar laterala menisken.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Menisktester; Jasmines lathund 6.-Knä.pdf, s. 2 och 4"
+  },
+  {
+   "id": "apley",
+   "q": "Apley: smärta vid kompression men inte vid distraktion. Vad tyder det på?",
+   "a": "Menisk. Smärta vid distraktion talar i stället för ligament.",
+   "varfor": "Apley hjälper dig skilja menisk från ligament i samma test.",
+   "las": "Patienten ligger på mage med 90° knäflexion. Först ger du distraktion och roterar inåt och utåt. Det sträcker ligamenten och avlastar menisken. Sedan ger du kompression och roterar. Det klämmer menisken. Smärta vid kompression pekar alltså på menisk.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Menisktester; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 7 Menisk"
+  },
+  {
+   "id": "thessaly",
+   "q": "Hur gör du Thessalys test?",
+   "a": "Stå på ett ben i 5° och 20° flexion och rotera kroppen tre gånger åt varje håll. Friska först.",
+   "varfor": "Thessaly är belastat och passar när McMurray och Apley är negativa men misstanken finns kvar.",
+   "las": "Patienten står på testbenet med handstöd. Först med knät i 5° flexion och sedan 20°, roterar patienten kroppen inåt och utåt tre gånger. Smärta eller obehag i ledspringan tyder på menisk. Testa alltid friska benet först så patienten vet vad som ska hända.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Funktionella tester; Jasmines lathund 6.-Knä.pdf, s. 2"
+  },
+  {
+   "id": "traktion-maglig",
+   "q": "Vad avlastar och vad provocerar traktion i magliggande?",
+   "a": "Avlastar ledytor och menisker, provocerar ligament.",
+   "varfor": "Det gör traktionen användbar både som test och som behandling.",
+   "las": "När du drar isär leden slutar ledytor och menisker att klämmas. Gör det mindre ont pekar det mot leden eller menisken. Samtidigt sträcks ligamenten, så smärta vid traktion kan tyda på ligamentskada. Samma princip finns i Apleys distraktionsdel.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Menisktester"
+  },
+  {
+   "id": "gloeck-rotation",
+   "q": "Gloeck i rotation: inåtrotation gör ont. Vilken menisk?",
+   "a": "Laterala menisken. Utåtrotation provocerar den mediala.",
+   "varfor": "Det ger dig en snabb hypotes om sida innan du gör McMurray.",
+   "las": "Du belastar och avlastar knät i rotation. Inåtrotation belastar laterala menisken, utåtrotation den mediala. Släpper smärtan när du avlastar är den troligen ledrelaterad. Bekräfta sedan med McMurray och palpation av ledspringan.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 2; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 2 Funktionella test"
+  },
+  {
+   "id": "menisk-blod",
+   "q": "Vilken del av menisken har blodförsörjning?",
+   "a": "Yttre tredjedelen.",
+   "varfor": "Det förklarar varför en sutur kan läka men kräver längre rehab.",
+   "las": "Bara yttre tredjedelen av menisken har blodkärl. Skador där kan sys och läka, medan skador längre in ofta tas bort. Efter partiell resektion går rehab snabbare än efter sutur. Det hjälper dig förklara för patienten varför tiderna skiljer sig.",
+   "kalla": "Facit Quiz Knä.docx, fråga 17 och 51"
+  },
+  {
+   "id": "menisk-rehabtid",
+   "q": "Ungefär hur lång är rehab efter partiell meniskresektion och efter sutur?",
+   "a": "Resektion ca 4 veckor, sutur 4–6 månader.",
+   "varfor": "Patienten frågar om tid och du ska kunna svara.",
+   "las": "Vid partiell resektion tas den skadade delen bort och patienten är ofta tillbaka inom ca 4 veckor. Vid sutur måste vävnaden läka, så rehab tar 4–6 månader. Vid degenerativ meniskskada gäller minst 3 månader aktiv rehab innan operation övervägs. Helt låst knä ska akut till ortoped.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Behandling efter diagnos, Menisk"
+  },
+  {
+   "id": "menisk-degenerativ",
+   "q": "Medelålders patient med degenerativ meniskskada. Vad är första behandling?",
+   "a": "Minst 3 månader aktiv rehab.",
+   "varfor": "Examinatorn vill höra att träning går före operation vid degenerativ skada.",
+   "las": "Degenerativ meniskskada kommer utan större trauma och finns ofta tillsammans med artros. MR är sällan till hjälp. Aktiv träning i minst 3 månader är förstahandsval. Hjälper det inte kan operation diskuteras.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd och Behandling efter diagnos"
+  },
+  {
+   "id": "last-kna",
+   "q": "Knät är helt låst och går inte att sträcka. Vad gör du?",
+   "a": "Skicka akut till ortoped.",
+   "varfor": "Ett låst knä kan betyda en inklämd meniskbit som behöver åtgärdas snabbt.",
+   "las": "En meniskbit eller fri kropp kan fastna mellan ledytorna. Då går knät inte att sträcka alls. Det ska inte tränas eller mobiliseras bort. Akut ortopedisk bedömning gäller.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Behandling efter diagnos, Menisk"
+  },
+  {
+   "id": "menisk-beh",
+   "q": "Hur lägger du upp träningen vid meniskskada?",
+   "a": "Låg belastning många rep mot tyngre, balans, styrka i knä och höft. Undvik hopp initialt.",
+   "varfor": "Behandlingen ska svara mot svullnad, nedsatt styrka och nedsatt balans.",
+   "las": "Börja med låg belastning och många repetitioner och gå mot tyngre när vävnaden tål det. Balansträning förbättrar kontrollen. Styrka runt knä och höft, med fokus på gluteus medius, quadriceps och hamstrings. Undvik hopp i början.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 10 (Menisk)"
+  },
+  {
+   "id": "gloeck-patella",
+   "q": "Smärtan försvinner när du skjuter patella distalt före böjningen. Vad betyder det?",
+   "a": "Problemet sitter i PF-leden.",
+   "varfor": "Ett positivt fynd här motiverar tejpning och PF-inriktad träning.",
+   "las": "Du förskjuter patella nedåt i lätt flexion innan patienten börjar rörelsen. Då ändras kontakten mellan patella och femur. Blir rörelsen smärtfri sitter felet mellan patella och femur. Du kan också skjuta patella medialt eller lateralt beroende på Q-vinkeln.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 2; S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Funktionella tester"
+  },
+  {
+   "id": "patellardans",
+   "q": "Vad testar patellardans?",
+   "a": "Svullnad i leden.",
+   "varfor": "Svullnad avgör smärttyp och om du ska avvakta med belastning.",
+   "las": "Du stryker ut vätskan ovanför patella och trycker sedan patella mot femur. Känns patella guppa finns det vätska i leden. Snabb svullnad efter trauma tyder på blod, t.ex. ACL. Svullnad med feber och värme är en röd flagga för septisk artrit.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Patella; Jasmines lathund 6.-Knä.pdf, s. 4"
+  },
+  {
+   "id": "clark",
+   "q": "Hur gör du Clarks test och vad betyder smärta?",
+   "a": "Patienten spänner quadriceps mot mothåll på proximala patella. Smärta = PF-leden.",
+   "varfor": "Testet bekräftar PF-smärta men ska göras försiktigt.",
+   "las": "Du håller patella proximalt medan patienten spänner lårmuskeln. Då pressas patella mot femur och brosket belastas. Gör det ont pekar det mot patellofemoral smärta. Testet kan göra mycket ont även hos friska, så gör det mycket försiktigt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Patella; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 8 Patella och plica"
+  },
+  {
+   "id": "apprehension",
+   "q": "Patienten spänner sig när du glider patella lateralt. Vad tyder det på?",
+   "a": "Instabil patella, tidigare luxation.",
+   "varfor": "Patellaluxation är en diff vid akut knäskada.",
+   "las": "Apprehension test testar patellas stabilitet. Du glider patella lateralt och ser om patienten blir rädd eller spänner sig. Det tyder på att patella har hoppat ur tidigare. Medial patellofemoral ligament hindrar normalt patella från att glida lateralt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Patella; Facit Quiz Knä.docx, fråga 27"
+  },
+  {
+   "id": "hopparkna",
+   "q": "Patienten är öm vid apex patella. Vad tänker du?",
+   "a": "Hopparknä (patellartendinopati).",
+   "varfor": "Palpationen skiljer hopparknä från PF-smärta och behandlingen skiljer sig helt.",
+   "las": "Patellarsenan fäster vid apex, den nedre spetsen av patella. Hopparknä uppstår av upprepad belastning i hopp och explosiv idrott. Smärtan sitter under knäskålen och kommer vid belastning av senan. Hos unga ska du tänka Sinding-Larsen-Johansson på samma ställe.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Patella; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 8 och 10; Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 5"
+  },
+  {
+   "id": "plica",
+   "q": "Hur gör du Hughstons plicatest?",
+   "a": "90° höft och knä med inåtroterat underben. Tryck patella medialt och palpera vid böj och sträck. Knäpp = plica.",
+   "varfor": "Plica är en diff vid medial knäsmärta som annars förväxlas med menisk.",
+   "las": "En plica är ett veck i ledhinnan som kan klämmas medialt om patella. Patienten ligger på rygg och du trycker patella medialt med tummen. När du böjer och sträcker knät känns eller hörs ett knäpp. Plica är ofta en uteslutningsdiagnos, så testa menisk också.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Plicatest; Jasmines lathund 6.-Knä.pdf, s. 4"
+  },
+  {
+   "id": "myotom-knaext",
+   "q": "Vilket myotom testar knäextension?",
+   "a": "L3–L4.",
+   "varfor": "Svag quadriceps kan vara rotpåverkan eller inaktivitet och du måste kunna skilja dem.",
+   "las": "Knäextension testas med grov kraft i ca 90° och 5° flexion. Den representerar L3–L4. Quadriceps är ofta svag och hypotrof vid artros och efter skada, utan rotpåverkan. Följer svagheten ett myotom med reflex- och känselbortfall är det troligen en rot.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 5 Neurologi"
+  },
+  {
+   "id": "myotom-knaflex",
+   "q": "Vilket myotom testar knäflexion?",
+   "a": "S1–S2.",
+   "varfor": "Du ska kunna testa rötterna L3–S1 när fallet har knäsmärta med utstrålning.",
+   "las": "Knäflexion testas med grov kraft i magliggande. Myotomet är S1–S2. Komplettera med tågång (S1–S2) och akillesreflex (S1). Normal neurologi gör en rotorsak mindre sannolik.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 5 Neurologi"
+  },
+  {
+   "id": "patellarreflex",
+   "q": "Vilken rot testar patellarreflexen?",
+   "a": "L4.",
+   "varfor": "Nedsatt reflex pekar på rotpåverkan, inte på knät.",
+   "las": "Patellarreflexen slås på patellarsenan med lätt böjt knä. Den representerar L4. Tibialis posterior-reflexen är L5 och akillesreflexen S1. Jämför alltid sidorna.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 5 Neurologi"
+  },
+  {
+   "id": "dermatom-lar",
+   "q": "Vilken rot ger känsel på framsidan av låret och på insidan av foten?",
+   "a": "Framsida lår L3, insida fot och stortå L4.",
+   "varfor": "Dermatom visar om knäsmärtan kan komma från ländryggen.",
+   "las": "Sensibilitet testas utan att patienten ser var du rör. Framsidan av låret är L3 och insidan av foten upp till stortån är L4. Mellan tå 1 och 2 är L5 och utsidan av foten är S1. Bortfall i ett dermatom tillsammans med myotom och reflex talar för rot.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 5 Neurologi"
+  },
+  {
+   "id": "dermatom-fot",
+   "q": "Vilken rot ger känsel mellan tå 1 och 2 respektive på utsidan av foten?",
+   "a": "Mellan tå 1 och 2 L5, utsida fot S1.",
+   "varfor": "Rötterna behövs för att diffa knäsmärta från ländrygg.",
+   "las": "Mellan första och andra tån är L5:s område. Utsidan av foten och lilltån är S1. Stortåextension är myotom L5 och eversion S1. Testa sensibilitet längs eller tvärs över området och jämför sidorna.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 5 Neurologi"
+  },
+  {
+   "id": "pes-anserinus",
+   "q": "Vilka senor fäster i pes anserinus?",
+   "a": "Sartorius, gracilis och semitendinosus.",
+   "varfor": "Ömhet där är bursit eller tendinopati, inte ledspringan.",
+   "las": "Pes anserinus ligger medialt strax nedanför ledspringan. Där fäster sartorius, gracilis och semitendinosus. Ömhet här kan förväxlas med medial menisk om du inte palperar noga. Kursen nämner att semitendinosus även fäster i mediala menisken.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Palpation; Jasmines lathund 6.-Knä.pdf, s. 5"
+  },
+  {
+   "id": "trp-vastus",
+   "q": "Lateral knäsmärta. Vilken triggerpunkt kan misstas för tractus iliotibialis?",
+   "a": "Vastus lateralis.",
+   "varfor": "Det är en diff vid löparknä och styr om du behandlar muskel eller tractus.",
+   "las": "Vastus lateralis ligger under tractus iliotibialis. Triggerpunkter där kan ge smärta på utsidan av knät. Smärtan liknar löparknä men kommer från muskeln. Palpera båda och se vilken som återskapar patientens smärta.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Palpation; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd"
+  },
+  {
+   "id": "bakercysta",
+   "q": "Svullnad i knävecket. Vad är diagnosen och vad måste du utesluta?",
+   "a": "Bakercysta. Uteslut DVT.",
+   "varfor": "En missad DVT kan bli farlig, så den är röd flagga i knävecket.",
+   "las": "En bakercysta är en vätskefylld utbuktning i knävecket, ofta vid artros eller meniskskada. Den ger tryckkänsla och svullnad i knävecket. En djup ventrombos kan också ge svullnad och smärta i vaden och knävecket. Misstänker du DVT, t.ex. svullen varm vad, skickar du till läkare.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 10 Palpation; Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 6"
+  },
+  {
+   "id": "artros-kanns-igen",
+   "q": "Kvinna, 60 år, smygande medial knäsmärta, stel en stund på morgonen och ont nedför trappor. Vad tänker du?",
+   "a": "Medial knäartros.",
+   "varfor": "Rätt diagnos ger dig rätt följdsvar om struktur, smärttyp och behandling.",
+   "las": "Knäartros debuterar smygande, oftast efter 50 år och i mediala kompartmentet. Typiskt är kort morgonstelhet, startsmärta efter sittande och ont i trappor. I undersökningen ser du varus, kapsulärt mönster, stumt endfeel och ömhet i mediala ledspringan. Traktion som lindrar talar för ledrelaterad smärta.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd per diagnos"
+  },
+  {
+   "id": "artros-vs-menisk",
+   "q": "Båda är ömma i mediala ledspringan. Hur skiljer du artros från meniskskada?",
+   "a": "Artros: äldre, smygande, kapsulärt mönster. Menisk: trauma, låsning, positiva menisktester.",
+   "varfor": "Ledspringeömhet ensam räcker inte och det är en vanlig fallgrop.",
+   "las": "Båda tillstånden kan ge ömhet över mediala ledspringan. Artros kommer smygande hos äldre och ger morgonstelhet och kapsulär inskränkning med stumt endfeel. Traumatisk meniskskada kommer efter vridvåld och ger låsning eller upphakning. McMurray, Apley och Thessaly hjälper dig skilja dem.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd per diagnos"
+  },
+  {
+   "id": "artros-hoft",
+   "q": "Knäsmärta men knät är utan anmärkning vid undersökning. Vad gör du?",
+   "a": "Undersök höften. Höftartros refererar ofta till knät.",
+   "varfor": "Kursen säger att närliggande leder ska undersökas, särskilt höft och fot.",
+   "las": "Höftleden innerveras främst av L3, som också når framsidan av låret och knät. Därför kan höftartros kännas som knäsmärta. Ser du nedsatt höft-ROM i kapsulärt mönster och ljumsksmärta är höften trolig. Knäsmärta kan också komma från ländrygg, SIL och fot.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Undersökning närliggande led; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt 11 Närliggande led"
+  },
+  {
+   "id": "artros-dos",
+   "q": "Hur doserar du styrketräning vid knäartros?",
+   "a": "8–12 rep, 2–3 ggr per vecka. Smärta 3–4/10 ok om inte värre dagen efter.",
+   "varfor": "Dos och smärtgräns ska alltid finnas med i behandlingssvaret.",
+   "las": "Belastad träning motverkar försämring och avlastar leden genom bättre styrka. I patientfallet användes cykel som uppvärmning, uppresningar, knäextension och flexion och höftabduktion. Dosen var 8–12 repetitioner 2–3 gånger per vecka. Måttlig smärta under träning är ok om den inte är värre nästa dag.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Behandling efter diagnos, Artros"
+  },
+  {
+   "id": "septisk",
+   "q": "Varmt, kraftigt svullet knä och feber. Vad gör du?",
+   "a": "Misstänk septisk artrit. Akut bedömning.",
+   "varfor": "Infektion i leden förstör brosket snabbt, så den ska aldrig tränas bort.",
+   "las": "Septisk artrit är en bakteriell infektion i leden, ofta stafylokocker. Den ger kraftig smärta, svullnad, värme och ofta feber i en enda led. Förloppet är snabbt. Skicka till akut ortopedisk eller medicinsk bedömning direkt.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 5 och 6; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd"
+  },
+  {
+   "id": "osgood-sinding",
+   "q": "Ung idrottare med smärta. Var sitter Osgood-Schlatter och var sitter Sinding-Larsen?",
+   "a": "Osgood vid tuberositas tibiae, Sinding-Larsen vid nedre polen av patella.",
+   "varfor": "Hos unga ska du tänka på tillväxtzonerna innan du säger hopparknä.",
+   "las": "Båda är överbelastningsbesvär i tillväxtzoner hos barn och ungdomar. Osgood-Schlatter sitter där patellarsenan fäster i tuberositas tibiae. Sinding-Larsen-Johansson sitter vid nedre polen av patella, samma ställe som hopparknä hos vuxna. Ålder och palpation skiljer dem åt.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 5; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd"
+  },
+  {
+   "id": "pfps-kanns-igen",
+   "q": "Ung löpare med smärta runt patella i trappor, knäböj och vid långt sittande. Vad tänker du?",
+   "a": "Patellofemoralt smärtsyndrom (PFPS).",
+   "varfor": "Diagnosen leder dig till höftens och knäkontrollens roll i behandlingen.",
+   "las": "PFPS ger smärta runt eller bakom patella när PF-leden belastas. Typiskt är trappor nedför, djup knäböj och långt sittande. Grindtest och Clarks test är ofta positiva och patellarranden öm. Ofta ser du valgus och svag gluteus medius.",
+   "kalla": "Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Typiska fynd per diagnos"
+  },
+  {
+   "id": "pfps-skb",
+   "q": "Knät faller inåt i small knee bend på ett ben. Vad betyder det för PFPS?",
+   "a": "Valgus belastar patella lateralt. Ofta svag gluteus medius.",
+   "varfor": "Det är ett bidragande fynd som motiverar höftträning.",
+   "las": "När knät faller medialt ökar Q-vinkeln och patella dras lateralt. Gluteus medius ska hålla låret i linje och är ofta svag vid PFPS. Kontrollera med Trendelenburg och pricktest. Knävalgus kan också bero på fotpronation eller ökad anteversion, så det är inte alltid svaga muskler.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Funktionella tester; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Knävalgus i huk/knäböj"
+  },
+  {
+   "id": "pfps-beh",
+   "q": "Hur behandlar du PFPS enligt kursen?",
+   "a": "Styrka knä och höft (gluteus medius), knäkontroll, undvik djupa knäböj. Ev. tejp.",
+   "varfor": "Behandlingen ska svara mot valgus, svag gluteus medius och PF-belastning.",
+   "las": "Styrketräning runt knä och höft är grunden och gluteus medius är viktig. Knät får inte falla medialt i knäböj. Undvik initialt djupa knäböj som belastar brosket bakom patella. Tejpning eller ortos kan användas och stram lateral muskulatur töjs vid behov.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 10 (Femuropatellära besvär)"
+  },
+  {
+   "id": "mulligan-tejp",
+   "q": "Vad gör Mulligans tejpning vid PFPS (s406)?",
+   "a": "Inåtroterar tibia, flyttar tuberositas medialt och minskar Q-vinkeln.",
+   "varfor": "Tejpen ska göra rörelsen smärtfri direkt, annars är den fel.",
+   "las": "Tejpen startar lateralt på proximala fibula och dras i en spiral över mediala tibiakondylen till distala femur. Mest drag ges över knäts mitt för att inåtrotera underbenet. Då linjeras femur och tibia bättre och Q-vinkeln minskar. Målet är att den smärtande rörelsen ska bli smärtfri.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Mulligan tejpning (s406)"
+  },
+  {
+   "id": "tejp-tid",
+   "q": "Hur länge får tejpen sitta och vad informerar du om?",
+   "a": "Max några dagar. Informera om att den kan irritera huden.",
+   "varfor": "Kontraindikation och information hör till behandlingssvaret.",
+   "las": "Tejp kan vara kraftigt irriterande mot huden. Därför ska patienten informeras om det innan du tejpar. Tejpen får sitta max några dagar. Har patienten en hudåkomma ska du inte tejpa.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Tejpning"
+  },
+  {
+   "id": "vmo",
+   "q": "Hur aktiverar du vastus medialis (VMO)?",
+   "a": "Inte isolerat. Palpera som feedback, t.ex. höftlyft med boll mellan knäna.",
+   "varfor": "VMO stabiliserar patella medialt och behövs vid PFPS.",
+   "las": "VMO kan inte aktiveras ensam utan arbetar ihop med andra muskler. Du kan förstärka aktiveringen genom att palpera muskeln som feedback. Exempel är rulle under knät, höftlyft med boll mellan knäna och benböj med boll. Gå sedan över till funktionella övningar som step-down med fokus på knäposition.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Aktivering/träning av vastus medialis; Facit Quiz Knä.docx, fråga 18"
+  },
+  {
+   "id": "utfall",
+   "q": "Vilket utfall belastar PF-leden minst?",
+   "a": "Utfall bakåt.",
+   "varfor": "Övningsvalet visar att du anpassar träningen efter PF-smärtan.",
+   "las": "Utfallssteg bakåt belastar patellofemorala leden mindre än framåt. Knäböjens djup påverkar också belastningen på PF-leden. Börja därför med grundare knäböj och utfall bakåt vid PFPS. Öka djupet när smärtan tillåter.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Övningar"
+  },
+  {
+   "id": "tendinopati-isometri",
+   "q": "Hur doserar du isometrisk träning vid hopparknä enligt J Cook?",
+   "a": "5 × 45 s, vila 2 min mellan set.",
+   "varfor": "Isometri ger smärtlindring och är kursens första steg vid tendinopati.",
+   "las": "Isometrisk träning, t.ex. Spanish squat, minskar smärtan i senan. Dosen är 5 set om 45 sekunder med 2 minuters vila. Alternativt startar du med excentrisk träning. Sedan bygger du vidare till koncentrisk-excentrisk, funktionell träning och plyometri.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Behandling av tendinopathi; Jasmines lathund 6.-Knä.pdf, s. 7"
+  },
+  {
+   "id": "tendinopati-excentrisk",
+   "q": "Hur doserar du excentrisk träning vid tendinopati?",
+   "a": "3 × 15, 2 ggr per dag. Upp på två ben, ned på skadat ben.",
+   "varfor": "Exakt dos är något examinatorn frågar efter.",
+   "las": "I excentrisk träning arbetar muskeln medan den förlängs. Den koncentriska fasen görs med båda benen och den excentriska bara med det skadade. Dosen är 3 set om 15 två gånger per dag. Matcha sedan träningen mot det patienten ska tillbaka till.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Behandling av tendinopathi; Jasmines lathund 6.-Knä.pdf, s. 7"
+  },
+  {
+   "id": "tendinopati-smarta",
+   "q": "Hur mycket får det göra ont vid träning för tendinopati i knät?",
+   "a": "Upp till VAS 5 under träning, inte värre dagen efter (helst max 2–3).",
+   "varfor": "Tendinopati är undantaget där träning får provocera smärta och det ska du kunna säga.",
+   "las": "Vid de flesta knäbesvär tränar du utan att provocera smärta. Vid tendinopati får träningen göra ont upp till VAS 5. Smärtan får inte vara ökad dagen efter och helst inte över VAS 2–3. Kolla även fotställning och skor vid överbelastning.",
+   "kalla": "Jasmines lathund 6.-Knä.pdf, s. 10 (Tendinopati)"
+  },
+  {
+   "id": "glidmob-medialt-huk",
+   "q": "Ont medialt i knät vid huksittande. Vilken glidmob ger du?",
+   "a": "Sittande för ökad flexion och inåtrotation (fig 66c).",
+   "varfor": "Du ska koppla fyndet i funktionstestet till rätt teknik.",
+   "las": "Huksittande kräver full flexion med rotation. Gör det ont medialt mobiliserar du för ökad flexion och inåtrotation i sittande. Gör det ont lateralt väljer du flexion och utåtrotation (fig 66d). Teknikerna kan kombineras med traktionsslynga om fotleden.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Rörelseökande glidmobilisering, Flexion; Jasmines lathund 6.-Knä.pdf, s. 6"
+  },
+  {
+   "id": "glidmob-ext",
+   "q": "Vilken glidmob ger du för ökad knäextension?",
+   "a": "Magliggande med inåt- eller utåtrotation (fig 68a).",
+   "varfor": "Nedsatt extension stör gången och är vanligt vid artros och efter skada.",
+   "las": "Patienten ligger på mage så att du kan glida tibia ventralt. Tibia är konkav och glider därför åt samma håll som extensionen. Du lägger till inåt- eller utåtrotation efter vad som är begränsat. Dosen är grad III nära ytterläget, 30 s drag och 10 s vila, ca 10 min.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Extension; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Manuell behandling"
+  },
+  {
+   "id": "traktion-dos",
+   "q": "Hur doserar du smärtlindrande traktion i knät?",
+   "a": "Viloläge, grad I–II, intermittent 30 s, ca 15 min (fig 64 eller 65).",
+   "varfor": "Traktion motiveras av att traktion lindrade i ledtestet.",
+   "las": "Smärtlindrande traktion görs i viloläget, magliggande (fig 64) eller sittande med slynga (fig 65). Grad I–II lossar leden utan att tänja kapseln. Ge 30 s åt gången, totalt ca 15 min. Vid ledinflammation stannar du på grad I–II och ger inte grad III.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Smärtlindrande och rörelseökande traktion; Jonatans lathund Knä.docx (OMT\\Lathundar), avsnitt Manuell behandling"
+  },
+  {
+   "id": "mulligan-flex",
+   "q": "Hur gör patienten Mulligans hemövning för ökad knäflexion?",
+   "a": "Foten på stol, inåtrotera tibia med händerna och böj vidare. 10 ggr, 3–5 ggr per dag.",
+   "varfor": "Hemövning med dos visar att behandlingen fortsätter utanför kliniken.",
+   "las": "Patienten står med foten på en stol och delvis belastning. Hen tar tag runt underbenet med tummarna bak och inåtroterar tibia. Med rotationen kvar böjer hen knät vidare och går sedan tillbaka. Inåtrotation följer med flexion, därför hjälper greppet rörelsen. Rörelsen ska vara smärtfri.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Mulligan hemövning för ökad flexion (s404)"
+  },
+  {
+   "id": "mulligan-ext",
+   "q": "Hur gör patienten Mulligans hemövning för ökad knäextension?",
+   "a": "Stående, stabilisera distala femur medialt, tryck tibia medialt och sträck. 10 ggr, 3–5 ggr per dag.",
+   "varfor": "Du ska kunna beskriva utförande och dos utan att tveka.",
+   "las": "Patienten står med delvis belastning och lätt böjt knä. Ena handen stabiliserar distala femur från insidan. Andra handen trycker tibia medialt samtidigt som knät sträcks. Upprepa 10 gånger 3–5 gånger per dag och rörelsen ska vara smärtfri.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Mulligan hemövning för ökad extension (s408)"
+  }
+ ],
+ "fall": [
+  {
+   "id": "kna-1",
+   "text": "Man 18 år som spelar fotboll 3–5 gånger i veckan. För två dagar sedan i slutet av en träning fick han ont i vänster knä, som är hans ståben. Det gör ont att gå och belasta fullt, ont att rotera och han har svårt att sträcka och böja fullt. Trappor gör ont, värre nedför. Han sover ca 6 timmar per natt och har inga tidigare skador.",
+   "diagnos": "Medial meniskskada vänster knä",
+   "facit": {
+    "struktur": "Mediala menisken vänster knä",
+    "smarttyp": "Nociceptiv inflammatorisk och mekanisk eftersom skadan är färsk och smärtan kommer vid rotation och belastning",
+    "patokin": "Kinesiopatologi eftersom rotation på belastat ståben skadade menisken",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "fotboll 3–5 ggr/vecka",
+      "varfor": "mycket riktningsförändringar och vridvåld"
+     },
+     {
+      "fynd_i_fallet": "i slutet av träningen",
+      "varfor": "trötthet ger sämre neuromuskulär kontroll"
+     },
+     {
+      "fynd_i_fallet": "vänster är ståben",
+      "varfor": "ståbenet tar rotationen under belastning"
+     },
+     {
+      "fynd_i_fallet": "sover 6 timmar",
+      "varfor": "för lite återhämtning för en ung idrottare"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "ACL/PCL",
+      "diffa_bort_med": "bakre draglåda först, sedan främre draglåda och Lachman"
+     },
+     {
+      "diagnos": "MCL/LCL",
+      "diffa_bort_med": "vacklingstest rakt och 30°"
+     },
+     {
+      "diagnos": "Patellaluxation",
+      "diffa_bort_med": "apprehension"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "svullnad, flekterat knä",
+      "varfor": "skadetecken"
+     },
+     {
+      "steg": "Funktionella test",
+      "test": "huksittande och Thessaly",
+      "varfor": "provocera menisk"
+     },
+     {
+      "steg": "Aktiv/passiv rörlighet",
+      "test": "flexion, extension, rotation",
+      "varfor": "nedsatt och smärtsam"
+     },
+     {
+      "steg": "Stabilitetstester",
+      "test": "draglådor och vacklingstest, sedan McMurray och Apley",
+      "varfor": "diffa ligament, bekräfta menisk"
+     },
+     {
+      "steg": "Palpation",
+      "test": "mediala ledspringan",
+      "varfor": "ömhet över menisken"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Högläge, kompression, avlastning med kryckor initialt",
+      "motivering": "svullnad och belastningssmärta",
+      "dos": "första dagarna",
+      "ki": "helt låst knä: akut ortoped"
+     },
+     {
+      "atgard": "Rörelseträning: släpcykel, knäext med rulle, fottramp",
+      "motivering": "nedsatt flex och ext",
+      "dos": "3 × 20, 3 ggr/dag, max 3–4/10",
+      "ki": "inte värre dagen efter"
+     },
+     {
+      "atgard": "Styrka och balans, sedan plyometri",
+      "motivering": "nedsatt balans och styrka",
+      "dos": "3 × 6–10 efter några veckor",
+      "ki": "inga hopp initialt"
+     }
+    ],
+    "fallgropar": [
+     "Hoppa över PCL före ACL",
+     "Säga att det kräver operation",
+     "Ge manuell ledbehandling utan ledfynd"
+    ]
+   },
+   "kalla": "Kursens patientfall grupp 3 medial meniskskada (omskrivet)"
+  },
+  {
+   "id": "kna-2",
+   "text": "Kvinna 62 år, förskollärare. Har sedan över en månad smärta i vänster knä som kommer och går, mest på insidan. Besvären kom smygande. Det gör ont de första minuterna på morgonen och efter att hon suttit en stund. Det gör ont att gå nedför trappor och att sätta sig på en stol. Ibland svullnar knät efter längre aktivitet. Hon orkar bara gå 15 minuter med stavar och vill klara 30 minuter. Hennes mamma har artros.",
+   "diagnos": "Medial knäartros vänster",
+   "facit": {
+    "struktur": "Vänster knäled, mediala kompartmentet",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning, med inflammatoriskt inslag eftersom knät svullnar",
+    "patokin": "Patokinesiologi eftersom ledförändringen ger stelhet och smärta som minskar gångsträckan",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "62 år",
+      "varfor": "artros ökar med åldern"
+     },
+     {
+      "fynd_i_fallet": "mamman har artros",
+      "varfor": "ärftlighet"
+     },
+     {
+      "fynd_i_fallet": "förskollärare",
+      "varfor": "låga stolar, huksittande och golvarbete belastar knät"
+     },
+     {
+      "fynd_i_fallet": "orkar bara 15 min",
+      "varfor": "nedsatt kondition och styrka förstärker besvären"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Meniskskada",
+      "diffa_bort_med": "inget trauma, menisktester"
+     },
+     {
+      "diagnos": "Korsband och kollateraler",
+      "diffa_bort_med": "draglådor, Lachman, vacklingstest"
+     },
+     {
+      "diagnos": "PFPS",
+      "diffa_bort_med": "patellas rörlighet och kompressionstest"
+     },
+     {
+      "diagnos": "Höft",
+      "diffa_bort_med": "höft-ROM"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "varus, svullnad, Bakercysta, hypotrofi",
+      "varfor": "artrostecken"
+     },
+     {
+      "steg": "Aktiv/passiv rörlighet",
+      "test": "flexion och extension med endfeel",
+      "varfor": "kapsulärt mönster, stumt endfeel"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "traktion i magliggande",
+      "varfor": "lindrar = led, motiverar traktion"
+     },
+     {
+      "steg": "Palpation",
+      "test": "mediala ledspringan",
+      "varfor": "ömhet"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information och artrosskola",
+      "motivering": "vill veta vad det är",
+      "dos": "smärta 3–4/10 under träning ok om inte värre dagen efter",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Traktion i magliggande",
+      "motivering": "traktion lindrade",
+      "dos": "grad I–II, 30 s, ca 15 min",
+      "ki": "ledinflammation för grad III"
+     },
+     {
+      "atgard": "Glidmob ökad flexion i sittande",
+      "motivering": "nedsatt flexion och smärta i huk",
+      "dos": "grad III, 30 s, ca 5–10 min",
+      "ki": "hårt endfeel"
+     },
+     {
+      "atgard": "Cykel, uppresningar, step-up, höftabduktion",
+      "motivering": "svag quadriceps och höft",
+      "dos": "8–12 rep, 2–3 ggr/vecka",
+      "ki": "backa vid ökad svullnad"
+     }
+    ],
+    "fallgropar": [
+     "Säga menisk för att McMurray smärtar: väg ihop med ålder och mönster",
+     "Glömma mål på 30 min stavgång i behandlingen"
+    ]
+   },
+   "kalla": "Kursens patientfall grupp 6 knäartros (omskrivet)"
+  },
+  {
+   "id": "kna-3",
+   "text": "Man 38 år som spelar fotboll i division 5. För tre veckor sedan blev han tacklad på en träningsmatch så att höger ben vek sig. Knät svullnade och har känts ostadigt sedan dess. Han hade en meniskskada i 20-årsåldern och fick tidig medial artros i höger knä för fem år sedan. Han cyklar till jobbet och går 2 km med hunden i skogen varje dag.",
+   "diagnos": "Främre korsbandsskada höger",
+   "facit": {
+    "struktur": "Främre korsbandet höger knä",
+    "smarttyp": "Nociceptiv inflammatorisk eftersom skadan är färsk med svullnad",
+    "patokin": "Kinesiopatologi eftersom tacklingen gav vridvåld som skadade ligamentet, sedan instabilitet",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "tidigare meniskskada",
+      "varfor": "påverkar proprioception och stabilitet"
+     },
+     {
+      "fynd_i_fallet": "tidig medial artros",
+      "varfor": "sämre ledfunktion och muskelkontroll"
+     },
+     {
+      "fynd_i_fallet": "38 år och kontaktidrott",
+      "varfor": "tacklingar och riktningsförändringar"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "PCL",
+      "diffa_bort_med": "bakre draglåda först"
+     },
+     {
+      "diagnos": "Ny meniskskada",
+      "diffa_bort_med": "McMurray, Apley, ledspringa"
+     },
+     {
+      "diagnos": "MCL",
+      "diffa_bort_med": "vacklingstest i 30°"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Funktionella test",
+      "test": "enbensstående, balans",
+      "varfor": "nedsatt proprioception"
+     },
+     {
+      "steg": "Stabilitetstester",
+      "test": "bakre draglåda, främre draglåda, Lachman, Lelli",
+      "varfor": "ökad translation framåt = ACL"
+     },
+     {
+      "steg": "Menisktester",
+      "test": "McMurray och Apley",
+      "varfor": "meniskskada följer ofta med"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Rörlighetsträning",
+      "motivering": "svullnad och nedsatt rörlighet",
+      "dos": "dagligen",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Balans och motorisk kontroll",
+      "motivering": "instabilitet",
+      "dos": "dagligen, ögon öppna till slutna",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Styrka knä och höft",
+      "motivering": "behålla muskulatur",
+      "dos": "progressiv",
+      "ki": "inga"
+     }
+    ],
+    "fallgropar": [
+     "Göra ACL-test före PCL",
+     "Missa att meniskskada ofta följer med"
+    ]
+   },
+   "kalla": "Kursens patientfall meniskskada i 20-årsåldern (omskrivet)"
+  },
+  {
+   "id": "kna-4",
+   "text": "Kvinna 24 år som har börjat springa 4 gånger i veckan inför ett lopp. Sedan två månader har hon ont runt och bakom höger knäskål. Det gör ont att gå nedför trappor, att göra knäböj och när hon suttit länge på bio. Inga låsningar och inget trauma.",
+   "diagnos": "Patellofemoralt smärtsyndrom höger",
+   "facit": {
+    "struktur": "Patellofemoralleden höger",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning av PF-leden",
+    "patokin": "Kinesiopatologi om knät faller medialt vid belastning och patella belastas fel (bekräftas i undersökning)",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "började springa 4 ggr/vecka",
+      "varfor": "snabb ökning av belastning"
+     },
+     {
+      "fynd_i_fallet": "nedför trappor och knäböj",
+      "varfor": "hög PF-belastning"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Hopparknä",
+      "diffa_bort_med": "palpation apex patella"
+     },
+     {
+      "diagnos": "Menisk",
+      "diffa_bort_med": "inga låsningar, menisktester"
+     },
+     {
+      "diagnos": "Plica",
+      "diffa_bort_med": "Hughston's test"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Q-vinkel, fotpronation",
+      "varfor": "bidragande ställning"
+     },
+     {
+      "steg": "Funktionella test",
+      "test": "SKB på ett ben, Gloeck patella",
+      "varfor": "valgus och PF-smärta"
+     },
+     {
+      "steg": "Funktionella test",
+      "test": "Trendelenburg och pricktest",
+      "varfor": "gluteus medius"
+     },
+     {
+      "steg": "Patella",
+      "test": "grindtest, Clark's, patellarranden",
+      "varfor": "PF-leden"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Styrka höft och knä med knäkontroll",
+      "motivering": "svag gluteus medius och valgus",
+      "dos": "2–3 × 10–15",
+      "ki": "undvik djup knäböj initialt"
+     },
+     {
+      "atgard": "Tejpning",
+      "motivering": "om Gloeck patella gav smärtfrihet",
+      "dos": "max några dagar",
+      "ki": "hudirritation"
+     },
+     {
+      "atgard": "Anpassa löpmängden",
+      "motivering": "snabb belastningsökning",
+      "dos": "tillfälligt mindre volym",
+      "ki": "inga"
+     }
+    ],
+    "fallgropar": [
+     "Hitta på valgus eller svag glut med innan det testats",
+     "Ge glidmob utan nedsatt ledspel"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån US-beh knä HT26"
+  },
+  {
+   "id": "kna-5",
+   "text": "Man 21 år som spelar volleyboll 5 gånger i veckan. Sedan säsongsstarten har han ont strax nedanför vänster knäskål. Det gör ont i början av träningen, släpper när han blir varm och är värre dagen efter matcher med mycket hopp.",
+   "diagnos": "Patellartendinopati (hopparknä) vänster",
+   "facit": {
+    "struktur": "Patellarsenan vid apex patella",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan är kopplad till belastning av senan",
+    "patokin": "Kinesiopatologi eftersom upprepad hoppbelastning översteg senans kapacitet",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "volleyboll 5 ggr/vecka",
+      "varfor": "mycket hopp"
+     },
+     {
+      "fynd_i_fallet": "sedan säsongsstarten",
+      "varfor": "snabb ökning av belastning"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "PFPS",
+      "diffa_bort_med": "palpation patellarranden mot apex"
+     },
+     {
+      "diagnos": "Hoffas fettkudde",
+      "diffa_bort_med": "ont vid full sträckning, palpation"
+     },
+     {
+      "diagnos": "Sinding-Larsen",
+      "diffa_bort_med": "ålder: vuxen"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Funktionella test",
+      "test": "enbensknäböj, hopp",
+      "varfor": "reproducera"
+     },
+     {
+      "steg": "Patella",
+      "test": "apex patella",
+      "varfor": "ömt senfäste"
+     },
+     {
+      "steg": "Muskulära tester",
+      "test": "quadriceps styrka och längd",
+      "varfor": "kapacitet"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Isometrisk träning, Spanish squat",
+      "motivering": "smärtlindring",
+      "dos": "5 × 45 s, vila 2 min",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Excentrisk eller tung långsam träning, sedan plyometri",
+      "motivering": "öka senans kapacitet mot hopp",
+      "dos": "3 × 15, 2 ggr/dag",
+      "ki": "max VAS 5, inte värre dagen efter"
+     },
+     {
+      "atgard": "Anpassa hoppmängden",
+      "motivering": "överbelastning",
+      "dos": "tillfälligt",
+      "ki": "inga"
+     }
+    ],
+    "fallgropar": [
+     "Ge vila i stället för belastning",
+     "Blanda ihop med PFPS"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån US-beh knä HT26"
+  }
+ ]
+}

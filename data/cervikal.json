@@ -1,0 +1,1908 @@
+{
+ "id": "cervikal",
+ "namn": "Nacke (cervikal) inkl. käke och huvudvärk",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "1.-Cervikal.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Debut och orsak: när, plötsligt eller smygande, trauma (bil, idrott, fall)?",
+     "varfor": "Plötsligt efter trauma → akut skada. Smygande → överbelastning eller degeneration"
+    },
+    {
+     "vad": "Symtom: yrsel, koncentration, syn, motorik eller känsel, sväljning",
+     "varfor": "Kan tala för annan genes eller neurologisk påverkan"
+    },
+    {
+     "vad": "Smärta: var, utstrålning mot arm, skuldra eller huvud, karaktär, vänster arm, NRS",
+     "varfor": "Armsmärta → nervrot. Vänster arm utan rörelsekoppling → tänk hjärta"
+    },
+    {
+     "vad": "Förlopp: bättre eller sämre, vad förvärrar och lindrar",
+     "varfor": "Rörelse- och belastningsberoende talar för mekaniskt"
+    },
+    {
+     "vad": "Funktion och vardag: arbete, träning, relationer",
+     "varfor": "Konsekvenser och faktorer som ökar smärtan"
+    },
+    {
+     "vad": "Bakgrund: tidigare nackbesvär, andra sjukdomar, tidigare behandling",
+     "varfor": "Återfallsrisk och vägledning"
+    },
+    {
+     "vad": "Person och mål: vad vill patienten uppnå, förväntningar",
+     "varfor": "Styr behandlingen"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "1.-Cervikal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Framifrån: fötter, knän, bäcken, bål, pectoralis, clavicula, trapezius, skuldror och huvud",
+     "varfor": "Asymmetri och skyddshållning"
+    },
+    {
+     "vad": "Från sidan: kurvaturer och örats position relativt axeln",
+     "varfor": "Örat framför axeln = protraktion"
+    },
+    {
+     "vad": "Bakifrån: skolios, scapula och vingning, skulderhöjd, muskler, nacke och huvud",
+     "varfor": "Sidoskillnad"
+    },
+    {
+     "vad": "Sittande hållning vid behov",
+     "varfor": "Hållningen patienten har i vardagen"
+    }
+   ]
+  },
+  {
+   "steg": "Säkerhetstest",
+   "kalla": "1.-Cervikal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Lig. alare: håll på C2 och gör passiv lateralflexion åt båda hållen",
+     "varfor": "Spinalutskottet ska rotera. Görs vid trauma, instabilitet, RA eller Downs syndrom"
+    },
+    {
+     "vad": "Lig. transversum: flexion, illamående? Stabilisera C2, tryck, flexion",
+     "varfor": "Symtomen ska minska. Positivt test → remiss direkt"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i rörelse, funktionella tester",
+   "kalla": "1.-Cervikal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Humeroskapulära rytmen: abduktion, hand motsatt axel, hand i nacke, hand bakom rygg, lucia",
+     "varfor": "Utesluter axel och AC-led. Luta huvudet för att diffa nerv mot led"
+    },
+    {
+     "vad": "Karpaltunnel och handledsrörlighet",
+     "varfor": "Utesluter distal nervpåverkan"
+    },
+    {
+     "vad": "Käkled: rakt gap (3 fingrar), lateral förskjutning och protrusion",
+     "varfor": "Utesluter käken"
+    },
+    {
+     "vad": "Gång med sidotitt (vid balansproblem)",
+     "varfor": "Balans och yrsel"
+    },
+    {
+     "vad": "Screening bröstrygg: aktiv rörlighet i bröstrygg, diffa med nacke i smärtande riktning",
+     "varfor": "Positivt → gå till thorakal undersökning"
+    },
+    {
+     "vad": "Patientens smärtande rörelse",
+     "varfor": "Återskapar besväret"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv rörelse sittande",
+   "kalla": "1.-Cervikal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Hela cervikalen: flexion, extension, rotation och lateral flexion med lätt overpressure",
+     "varfor": "Omfång, end feel och smärta"
+    },
+    {
+     "vad": "Rotation: ögonen ska vara i samma höjd. Lateral flexion: näsan ska peka rakt fram",
+     "varfor": "Avvikelse visar om det sitter i övre eller nedre cervikal"
+    },
+    {
+     "vad": "Övre cervikal: hög nick (C0) och rotation i maxflexion (C1)",
+     "varfor": "Ofta stelt hos huvudvärkspatienter"
+    },
+    {
+     "vad": "Nedre cervikal: retraktion och extension",
+     "varfor": "Smärta eller minskad extension → nedsatt rörlighet C2–Th7"
+    },
+    {
+     "vad": "Passiv rörlighet i ryggliggande vid behov",
+     "varfor": "Aktiv = passiv → led. Passiv mer → muskel. Liggande bättre → muskel (ibland disk)"
+    }
+   ]
+  },
+  {
+   "steg": "Screening tester sittande",
+   "kalla": "1.-Cervikal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Diffa led/disk–nerv–muskel: lateral flexion eller rotation, lyft motsatt axel",
+     "varfor": "Mindre smärta eller mer rörelse = muskel eller nerv. Ingen skillnad = led eller disk"
+    },
+    {
+     "vad": "Nervscreening: armbågen på knät, handleden i medianusposition, rotera, slacka handen",
+     "varfor": "Kommer längre = nerv"
+    },
+    {
+     "vad": "Flexion smärtar: dra upp axlarna, sedan SLUMP och ändra benen",
+     "varfor": "Påverkar = muskel eller nerv. Inget påverkar = led"
+    },
+    {
+     "vad": "Kompression ovanifrån på huvudet",
+     "varfor": "Disk"
+    },
+    {
+     "vad": "Traktion: lyft under mastoiderna",
+     "varfor": "Disk eller led"
+    },
+    {
+     "vad": "Foramenförsnävning, vid positivt lätt traktion",
+     "varfor": "Nervrotspåverkan"
+    }
+   ]
+  },
+  {
+   "steg": "Nervsträcktest",
+   "kalla": "1.-Cervikal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Generellt nervsträcktest enligt n. medianus C5–Th1",
+     "varfor": "Nervens mekanosensitivitet"
+    },
+    {
+     "vad": "Specifika: n. medianus 1 och 2 (C5–Th1), n. radialis (C5–Th1) och n. ulnaris (C8–Th1)",
+     "varfor": "Vilken nerv som är påverkad"
+    }
+   ]
+  },
+  {
+   "steg": "Generell styrka isometriskt",
+   "kalla": "1.-Cervikal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Håll emot i flexion, extension, rotation och lateral flexion",
+     "varfor": "Smärta eller svaghet visar muskel och neuromuskulär funktion"
+    }
+   ]
+  },
+  {
+   "steg": "Neurologisk undersökning",
+   "kalla": "1.-Cervikal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Sensibilitet",
+     "varfor": "Dermatom visar nivå"
+    },
+    {
+     "vad": "Reflexer: biceps (C5), brachioradialis (C6) och triceps (C7)",
+     "varfor": "Nedsatt reflex visar nivå"
+    },
+    {
+     "vad": "Grov kraft: deltoideus/biceps (C5), biceps/ext. carpi radialis (C6), triceps/fingerextensorer (C7), fingerflexorer (C8), interosseer (Th1)",
+     "varfor": "Myotom visar nivå"
+    }
+   ]
+  },
+  {
+   "steg": "Övre cervikal: rörlighet och ledspel",
+   "kalla": "1.-Cervikal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "C0-segmentet i flexion och extension, palpera C1-transversalutskottet",
+     "varfor": "Stelhet C0–C1"
+    },
+    {
+     "vad": "C1-segmentet i rotation (max flexion, ca 45 grader normalt)",
+     "varfor": "Stelhet C1–C2"
+    },
+    {
+     "vad": "C1-segmentet i lateralflexion",
+     "varfor": "Stelhet i övre cervikal"
+    },
+    {
+     "vad": "Ledspelstest C0–1 med traktion",
+     "varfor": "Ledspel och smärta"
+    }
+   ]
+  },
+  {
+   "steg": "Nedre cervikal: rörlighet och ledspel",
+   "kalla": "1.-Cervikal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "C2–Th1: lipstick i sidliggande eller sittande, flexion och extension interspinalt",
+     "varfor": "Hittar stelt segment"
+    },
+    {
+     "vad": "C7–Th4: rotation (tumtest) i sittande",
+     "varfor": "Rörlighet i CTÖ"
+    },
+    {
+     "vad": "Kopplad rörelse i flexion och extension, palpera facettlederna",
+     "varfor": "Riktning och nivå"
+    },
+    {
+     "vad": "Ledspelstest C2–C7/Th1: translation diagonalt uppåt",
+     "varfor": "Ledspel per segment"
+    },
+    {
+     "vad": "Rotation med Mulligan",
+     "varfor": "Mindre smärta eller mer rörlighet → led"
+    }
+   ]
+  },
+  {
+   "steg": "Costa 1 och lateralglid C1",
+   "kalla": "1.-Cervikal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Ledspel costa 1: lateral flexion mot costans sida, tryck i costans riktning",
+     "varfor": "Stel eller öm costa 1"
+    },
+    {
+     "vad": "Stabilitetstest: lateralglid C1 (fixera C2)",
+     "varfor": "Glapp talar för instabilitet"
+    }
+   ]
+  },
+  {
+   "steg": "Neuromuskulär kontroll",
+   "kalla": "1.-Cervikal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Skulderstabilisering i magliggande (främst nedre trapezius)",
+     "varfor": "Alltid relevant oavsett led, disk eller muskel"
+    },
+    {
+     "vad": "Craniocervikalt flexionstest (CCFT), 5 steg i ryggliggande",
+     "varfor": "Djupa flexorer och samspel djupa–ytliga"
+    },
+    {
+     "vad": "Övre extensorer och rotatorer (C0–2) i knäfyrfota",
+     "varfor": "Nackrosetten och obliquus inferior"
+    },
+    {
+     "vad": "Nedre extensorer (C2–Th1) i knäfyrfota (sköldpaddan)",
+     "varfor": "Multifider och semispinalis cervicis"
+    }
+   ]
+  },
+  {
+   "steg": "Styrka, uthållighet och töjbarhet",
+   "kalla": "1.-Cervikal.pdf s. 6",
+   "punkter": [
+    {
+     "vad": "Muskulär längd: nackrosett, prevertebrala, trapezius, levator scapulae, scaleni, SCM, pectoralis, latissimus dorsi och serratus posterior superior",
+     "varfor": "Strama muskler begränsar och provocerar"
+    },
+    {
+     "vad": "Muskelkontroll i knäfyrfota och uthållighet (ca 10 mm lyft, håll 30 s–2 min)",
+     "varfor": "Excentrisk och koncentrisk extensorfunktion"
+    },
+    {
+     "vad": "Specifika styrketest: SCM, scalenus anterior, övre trapezius och cervikala extensorer",
+     "varfor": "Svaghet per muskel"
+    },
+    {
+     "vad": "Töjbarhet: levator scapulae, trapezius pars descendens, pectoralis, SCM, scalenus anterior och nackrosetten",
+     "varfor": "Styvhet per muskel"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation och triggerpunkter",
+   "kalla": "1.-Cervikal.pdf s. 7",
+   "punkter": [
+    {
+     "vad": "Utifrån och in: linea nuchae, semispinalis capitis, trapezius, splenius, nackrosetten, proc. mastoideus och SCM",
+     "varfor": "Öm struktur som ger patientens smärta"
+    },
+    {
+     "vad": "Spinalutskott C2–C7, transversospinalis och facettleder",
+     "varfor": "Öm nivå"
+    },
+    {
+     "vad": "Plexus brachialis via scalenusluckan, n. medianus, n. ulnaris och n. radialis",
+     "varfor": "Öm nerv"
+    },
+    {
+     "vad": "Triggerpunkter: semispinalis capitis, nackrosett, scaleni, SCM, trapezius, levator scapulae, masseter och temporalis",
+     "varfor": "Myofasciell smärta"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Cervikalt diskbråck med rotpåverkan (radikulopati), t.ex. C5–C6 → C6-roten",
+   "kanns_igen_pa": [
+    "40–50 år",
+    "Ensidig nacksmärta som strålar ut i armen i ett dermatom (C6: tumme, radiala underarmen)",
+    "Domningar, stickningar, svaghet i en myotom",
+    "Host/nys eller belastning ökar",
+    "Antalgisk hållning: huvudet devierat bort från smärtsidan, avlastar armen",
+    "Ofta akut eller några veckor till månader"
+   ],
+   "struktur": "Disken (nucleus genom annulus) som trycker på eller irriterar nervroten. C5–C6 → C6-roten",
+   "smarttyp": "Perifer neuropatisk (nervrot: avgränsad utstrålning, domning, bortfall) + nociceptiv mekanisk och ev. inflammatorisk (disken)",
+   "patokin": "Oftast kinesiopatologi: långvarig statisk belastning, framåtböjt huvud, arbete ovan huvudet belastar disken över tid. Sedan patokinesiologi: smärtan ger skyddshållning och avlastning av armen",
+   "bidragande_leta_efter": [
+    "Statiskt arbete eller arbete ovan huvudet",
+    "Protraherat huvud, ihopsjunken hållning",
+    "Tunga lyft",
+    "Låg fysisk aktivitet, svag djup nackmuskulatur"
+   ],
+   "diff": [
+    {
+     "diagnos": "Foraminal stenos / spondylos",
+     "skiljer_sig": "Äldre (50–60+), smygande, oftare bilateralt, stel med mindre smärta",
+     "diffa_bort_med": "Ålder och debut i anamnesen. Disk: kompression ökar, traktion lättar, centraliseras med retraktion, host/nys ont"
+    },
+    {
+     "diagnos": "Facettledsdysfunktion nedre cervikal",
+     "skiljer_sig": "Lokal ensidig smärta i 1–2 riktningar, ingen neurologi",
+     "diffa_bort_med": "Normal neurologi och negativt nervsträcktest talar för facett. Här är neurologin positiv"
+    },
+    {
+     "diagnos": "Karpaltunnelsyndrom",
+     "skiljer_sig": "Bara medianusområdet i handen, ingen nacksmärta",
+     "diffa_bort_med": "Phalen och Tinel negativa, nacktest (foramen, traktion) påverkar symtomen"
+    },
+    {
+     "diagnos": "TOS / costa 1",
+     "skiljer_sig": "Diffus armdomning, värre med armarna över axelhöjd, inget dermatom",
+     "diffa_bort_med": "Svikt costa 1, TOS-tester (Adson, Wright, costoclavicular). Dermatom + myotom + reflex på samma nivå talar för rot"
+    },
+    {
+     "diagnos": "RA och andra inflammatoriska",
+     "skiljer_sig": "Lång morgonstelhet, sjukdomskänsla, fler leder",
+     "diffa_bort_med": "Anamnesen. Disk påverkas av läge, host och belastning"
+    },
+    {
+     "diagnos": "Hjärta (vänster arm)",
+     "skiljer_sig": "Ansträngningsutlöst, inte rörelserelaterad",
+     "diffa_bort_med": "Anamnesen: symtomen ändras med nackens läge"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Huvudets läge, skulderhöjd",
+     "positivt_betyder": "Devierat bort och avlastad arm = skyddshållning för nerven"
+    },
+    {
+     "steg": "Aktiv rörelse sittande",
+     "test": "Ext, rot och lat.flex mot smärtsidan",
+     "positivt_betyder": "Smärta och utstrålning när foramen trängs"
+    },
+    {
+     "steg": "Aktiv rörelse sittande",
+     "test": "Ryggliggande",
+     "positivt_betyder": "Mindre ont och bättre rörlighet avlastat → disk snarare än led"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "Kompression",
+     "positivt_betyder": "Ökad smärta → disk"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "Traktion",
+     "positivt_betyder": "Lättar → disk, traktion som behandling"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "Foramenförsnävning",
+     "positivt_betyder": "Utstrålning i armen → nervrot, lättar med traktion"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "McKenzie retraktion 10 × 1–2",
+     "positivt_betyder": "Centraliseras eller mer rörlighet → disk"
+    },
+    {
+     "steg": "Nervsträcktest",
+     "test": "ULTT medianus (radialis)",
+     "positivt_betyder": "Återskapar armsymtomen → nervpåverkan"
+    },
+    {
+     "steg": "Neurologisk undersökning",
+     "test": "Sensibilitet, reflexer, grov kraft",
+     "positivt_betyder": "C6: nedsatt känsel tumme/radial underarm, svag handledsextension och biceps, nedsatt brachioradialis-/bicepsreflex"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion (sittande eller ryggliggande, neutralläge, grad 1–2)",
+     "motivering": "Traktion lättade → minskar tryck på nervroten",
+     "dos": "20–30 s × 3, ca 10 min på mottagningen",
+     "ki": "Positivt säkerhetstest, misstänkt dissektion eller röda flaggor → ingen manuell behandling, remiss. Manipulation i nacken: stor återhållsamhet"
+    },
+    {
+     "atgard": "McKenzie retraktion",
+     "motivering": "Retraktion centraliserade smärtan → minskar diskbelastning",
+     "dos": "10 × 2, ca 5 ggr/dag",
+     "ki": "Avbryt om smärtan sprider sig ut i armen (perifieras)"
+    },
+    {
+     "atgard": "Öppnande läge (flex + lat.flex bort + rot bort) och avlastande lägen, stöd under armen",
+     "motivering": "Foramenförsnävning gav utstrålning → ge roten utrymme",
+     "dos": "Vid behov under dagen",
+     "ki": "Undvik långa statiska lägen och tunga lyft på smärtsidan"
+    },
+    {
+     "atgard": "Sliders (nervmobilisering)",
+     "motivering": "Positivt ULTT medianus → förbättra nervens glid",
+     "dos": "Låg dos, 10 rep, ska inte göra ont",
+     "ki": "Irriterad nerv: börja lågt, inga tensioners först"
+    },
+    {
+     "atgard": "DCF-träning och hållning (lilla nicken)",
+     "motivering": "Svag CCFT, protraherat huvud → avlastar disken",
+     "dos": "10 s × 10, 2 ggr/dag",
+     "ki": "Avbryt vid utstrålning"
+    },
+    {
+     "atgard": "Styrka i svaga myotom (biceps, handledsextensorer) och senare rodd",
+     "motivering": "Nedsatt grov kraft C6 → återfå styrka. Testa kraften varje besök",
+     "dos": "2 × 10 lätt vikt 2–3 ggr/v, öka till 3 × 10",
+     "ki": "Tilltagande svaghet → läkare"
+    }
+   ]
+  },
+  {
+   "namn": "Foraminal stenos / spondylos med facett- och uncovertebralledsartros",
+   "kanns_igen_pa": [
+    "Äldre (oftast 50–60+)",
+    "Smygande debut över lång tid",
+    "Stel, ibland mer stelhet än smärta",
+    "Kort morgonstelhet (under 30 min), igångsättning",
+    "Armsymtom vid extension och rotation, ibland bilaterala",
+    "Ingen tydlig host/nys-koppling"
+   ],
+   "struktur": "Förträngt foramen av osteofyter, förtjockade facett- och uncovertebralleder och lägre disk → trycker på nervroten",
+   "smarttyp": "Nociceptiv mekanisk (leden) ± perifer neuropatisk om roten påverkas",
+   "patokin": "Kinesiopatologi: åldersrelaterad belastning och långvarig hållning ger degeneration. Patokinesiologi: stelheten och smärtan ger nedsatt extension och rotation",
+   "bidragande_leta_efter": [
+    "Ålder",
+    "Protraherat huvud, ökad kyfos",
+    "Låg aktivitet",
+    "Tidigare nackskador"
+   ],
+   "diff": [
+    {
+     "diagnos": "Diskbråck med rotpåverkan",
+     "skiljer_sig": "Yngre (40–50), mer akut, ensidigt, host/nys, mer smärta",
+     "diffa_bort_med": "Ålder, debut, centralisering med retraktion, kompression ger smärta"
+    },
+    {
+     "diagnos": "Myelopati (central stenos)",
+     "skiljer_sig": "Bilaterala symtom, klumpiga händer, gångpåverkan",
+     "diffa_bort_med": "Neurologi i båda armar/ben, gång → remiss läkare"
+    },
+    {
+     "diagnos": "RA",
+     "skiljer_sig": "Lång morgonstelhet, svullna leder",
+     "diffa_bort_med": "Anamnesen, säkerhetstest om RA finns"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv rörelse sittande",
+     "test": "Ext och rot",
+     "positivt_betyder": "Nedsatt och stelt, hårt endfeel → led"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "Foramenförsnävning",
+     "positivt_betyder": "Armsymtom → rotpåverkan i foramen"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "Traktion",
+     "positivt_betyder": "Lättar → traktion som behandling"
+    },
+    {
+     "steg": "Neurologisk undersökning",
+     "test": "Sensibilitet, reflexer, kraft båda sidor",
+     "positivt_betyder": "Bortfall, ibland bilateralt"
+    },
+    {
+     "steg": "Nedre cervikal: rörlighet och ledspel",
+     "test": "Lipstick, kopplad rörelse",
+     "positivt_betyder": "Hypomobila segment flera nivåer"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion i neutral (smärtlindring) eller nära ytterläget (rörlighet)",
+     "motivering": "Traktion lättade → öppnar foramen",
+     "dos": "Grad 1–2 för smärta, grad 3 för rörlighet",
+     "ki": "Positivt säkerhetstest, misstänkt dissektion eller röda flaggor → ingen manuell behandling, remiss. Manipulation i nacken: stor återhållsamhet"
+    },
+    {
+     "atgard": "Segmentell glid/lipstick i flexion",
+     "motivering": "Hypomobilt segment",
+     "dos": "Grad 3, ca 10–15 s × 8–10, retesta",
+     "ki": "Inte mot smärtsam extension när roten är irriterad"
+    },
+    {
+     "atgard": "Rörlighets- och styrketräning, hållning",
+     "motivering": "Stelhet och svag muskulatur",
+     "dos": "Dagligen, 2–3 × 10",
+     "ki": "Undvik ytterlägen i extension som ger armsymtom"
+    }
+   ],
+   "osaker": true
+  },
+  {
+   "namn": "Segmentell hypomobilitet / facettledsdysfunktion nedre cervikal (t.ex. C7–Th1)",
+   "kanns_igen_pa": [
+    "Lokal ensidig smärta",
+    "Ont i 1–2 riktningar, ofta extension och rotation åt samma håll",
+    "Efter ovan arbete eller statisk belastning",
+    "Ingen utstrålning eller neurologi"
+   ],
+   "struktur": "Facettleden i ett nedre cervikalt segment (ledkapsel)",
+   "smarttyp": "Nociceptiv mekanisk (led) + ischemisk (spända muskler)",
+   "patokin": "Kinesiopatologi: upprepad extension och rotation eller statisk hållning (t.ex. fönsterputs) ger överbelastning. Patokinesiologi: stelt segment gör att grannsegment och muskler tar över",
+   "bidragande_leta_efter": [
+    "Ökad thorakal kyfos",
+    "Protraherat huvud",
+    "Statiskt arbete",
+    "Spända trapezius och levator"
+   ],
+   "diff": [
+    {
+     "diagnos": "Diskbråck",
+     "skiljer_sig": "Utstrålning och neurologi",
+     "diffa_bort_med": "Negativ foramenförsnävning och nervsträcktest, normal neurologi"
+    },
+    {
+     "diagnos": "Muskulärt",
+     "skiljer_sig": "Ont vid isometri och töjning",
+     "diffa_bort_med": "Lyft axlarna: ingen skillnad → led. Ledspel smärtsamt och nedsatt"
+    },
+    {
+     "diagnos": "Thorakalt",
+     "skiljer_sig": "Smärta från bröstryggen",
+     "diffa_bort_med": "Diff-test cervikal–thorakal"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv rörelse sittande",
+     "test": "Lokalisationstest i extension",
+     "positivt_betyder": "Nedre cervikal, nivå"
+    },
+    {
+     "steg": "Screening tester sittande",
+     "test": "Kompression/traktion",
+     "positivt_betyder": "Kompression lokal smärta, traktion lättar"
+    },
+    {
+     "steg": "Nedre cervikal: rörlighet och ledspel",
+     "test": "Lipstick, tumtest C7–Th4, Mulligan",
+     "positivt_betyder": "Nedsatt ledspel på nivån, MWM ger mer rörlighet"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Segmentell glid/lipstick i extension",
+     "motivering": "Nedsatt ledspel och extension på nivån",
+     "dos": "Grad 2–3, retesta",
+     "ki": "Positivt säkerhetstest, misstänkt dissektion eller röda flaggor → ingen manuell behandling, remiss. Manipulation i nacken: stor återhållsamhet"
+    },
+    {
+     "atgard": "Mulligan MWM i rotation / Jull-mobilisering CTÖ",
+     "motivering": "MWM gav mer rotation och mindre smärta",
+     "dos": "10 ggr lugnt",
+     "ki": "Ska vara smärtfritt"
+    },
+    {
+     "atgard": "McKenzie retraktion + extension",
+     "motivering": "Behåller rörligheten",
+     "dos": "10 × 2 flera ggr/dag",
+     "ki": "Avbryt vid utstrålning"
+    },
+    {
+     "atgard": "TrP och töjning trapezius, levator",
+     "motivering": "Spända, ömma muskler",
+     "dos": "KAT 3 ggr, hemtöjning",
+     "ki": "Töj inte trapezius desc. om den är förlängd"
+    },
+    {
+     "atgard": "DCF och hållningsträning",
+     "motivering": "Nedsatt CCFT, kyfos",
+     "dos": "10 s × 10, 2 ggr/dag",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Cervikogen huvudvärk (övre cervikal dysfunktion C0–C2)",
+   "kanns_igen_pa": [
+    "Huvudvärk som hänger ihop med nacken, ensidig",
+    "Över bakhuvudet, temporalt",
+    "Värre av långt sittande vid dator, stress",
+    "Protraherat huvud"
+   ],
+   "struktur": "Övre nackleder C0–C1/C1–C2 och nackrosetten (suboccipitala muskler)",
+   "smarttyp": "Nociceptiv mekanisk (leder) + ischemisk (spända muskler). Refererad smärta till huvudet",
+   "patokin": "Kinesiopatologi: protraherat huvud ger extension i övre nacken, stel nackrosett och svaga djupa flexorer",
+   "bidragande_leta_efter": [
+    "Datorarbete, statiskt sittande",
+    "Stress",
+    "Svaga djupa nackflexorer",
+    "Strama pectoralis, levator",
+    "Lite träning"
+   ],
+   "diff": [
+    {
+     "diagnos": "Spänningshuvudvärk",
+     "skiljer_sig": "Bilateral, pannband, inte kopplad till nackrörelse",
+     "diffa_bort_med": "Nedsatt övre cervikal rörlighet och ledspel talar för cervikogen"
+    },
+    {
+     "diagnos": "Migrän",
+     "skiljer_sig": "Attacker, illamående, ljuskänslighet, aura",
+     "diffa_bort_med": "Anamnesen"
+    },
+    {
+     "diagnos": "Käkledsdysfunktion (TMD)",
+     "skiljer_sig": "Knäppningar, gapinskränkning, tuggsmärta",
+     "diffa_bort_med": "Käkundersökning: gap 3 fingrar, lateral och protrusion 10 mm"
+    },
+    {
+     "diagnos": "Instabilitet / dissektion",
+     "skiljer_sig": "Trauma, illamående, yrsel, neurologi",
+     "diffa_bort_med": "Säkerhetstester, röda flaggor"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Säkerhetstest",
+     "test": "Säkerhetstest (lig. alare, transversum) vid trauma eller RA",
+     "positivt_betyder": "Positivt → remiss"
+    },
+    {
+     "steg": "Aktiv rörelse sittande",
+     "test": "Hög nick, rotation i max flexion",
+     "positivt_betyder": "Nedsatt C0-flexion eller C1-rotation"
+    },
+    {
+     "steg": "Övre cervikal: rörlighet och ledspel",
+     "test": "C0 flex/ext, C1 rot, traktion C0–C1",
+     "positivt_betyder": "Stelt segment, traktion lättar"
+    },
+    {
+     "steg": "Neuromuskulär kontroll",
+     "test": "CCFT, längd nackrosett",
+     "positivt_betyder": "Svaga DCF, stram nackrosett"
+    },
+    {
+     "steg": "Palpation och triggerpunkter",
+     "test": "Nackrosett, linea nuchae, C1",
+     "positivt_betyder": "Öm, spänd, ger huvudvärken"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Glid C0 i flexion (kondylerna dorsalt, konvexregeln) / traktion C0 och C1",
+     "motivering": "Nedsatt C0-flexion, traktion lättade",
+     "dos": "Grad 1–2 smärta, grad 3 rörlighet, retesta",
+     "ki": "Positivt säkerhetstest, misstänkt dissektion eller röda flaggor → ingen manuell behandling, remiss. Manipulation i nacken: stor återhållsamhet"
+    },
+    {
+     "atgard": "CCFT/DCF-träning",
+     "motivering": "Nedsatt CCFT",
+     "dos": "10 s × 10, 2 ggr/dag, höj steg",
+     "ki": "Avbryt om SCM tar över eller smärta"
+    },
+    {
+     "atgard": "Töjning nackrosett, levator, pectoralis",
+     "motivering": "Strama vid längdtest",
+     "dos": "KAT 3 ggr + hemtöjning",
+     "ki": ""
+    },
+    {
+     "atgard": "Hållningsträning sittande (bäcken → bröstrygg → lilla nicken)",
+     "motivering": "Protraherat huvud, framdragna skuldror",
+     "dos": "10 s varje kvart vid dator",
+     "ki": ""
+    },
+    {
+     "atgard": "Rodd/scapulakontroll",
+     "motivering": "Nedsatt skulderstabilisering",
+     "dos": "2–3 × 10",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "WAD (whiplash) / tillstånd efter trauma",
+   "kanns_igen_pa": [
+    "Acceleration/deceleration: bilolycka, fall, krasch i backen",
+    "Nacksmärta, stelhet, huvudvärk",
+    "Ibland yrsel, koncentrationssvårigheter"
+   ],
+   "struktur": "Muskler, ligament och leder i nacken. Övre nacken och ligament kan vara skadade",
+   "smarttyp": "Nociceptiv mekanisk + inflammatorisk akut. Vid långvarigt: risk för nociplastisk",
+   "patokin": "Patokinesiologi: skadan ger skyddsspänning, nedsatt rörlighet och sämre motorisk kontroll",
+   "bidragande_leta_efter": [
+    "Rörelserädsla, oro (gula flaggor)",
+    "Svaga djupa nackmuskler",
+    "Stress"
+   ],
+   "diff": [
+    {
+     "diagnos": "Fraktur / instabilitet",
+     "skiljer_sig": "Kraftigt trauma, neurologi, kan inte hålla upp huvudet",
+     "diffa_bort_med": "Säkerhetstester, röda flaggor → remiss, efter trauma remiss även om testerna är negativa"
+    },
+    {
+     "diagnos": "Hjärnskakning / vestibulärt",
+     "skiljer_sig": "Illamående, kräkningar, yrsel",
+     "diffa_bort_med": "Anamnes, gång med huvudvridning, kranialnerver"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Säkerhetstest",
+     "test": "Lig. alare, lig. transversum, lateralglid C1",
+     "positivt_betyder": "Instabilitet → remiss"
+    },
+    {
+     "steg": "Neuromuskulär kontroll",
+     "test": "CCFT, rörelsekontroll",
+     "positivt_betyder": "Nedsatt kontroll → träna"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Successiv rörelse- och styrketräning, återgång till aktivitet",
+     "motivering": "Nedsatt rörlighet och kontroll",
+     "dos": "Dagligen, gradvis",
+     "ki": "Ingen manipulation. Positivt säkerhetstest → remiss"
+    },
+    {
+     "atgard": "Information (Jull self-management)",
+     "motivering": "Rädsla och oro",
+     "dos": "",
+     "ki": "Töj inte strama muskler som skyddar"
+    }
+   ]
+  },
+  {
+   "namn": "Käkledsdysfunktion (TMD)",
+   "kanns_igen_pa": [
+    "Smärta vid käken/örat, tuggsmärta",
+    "Knäppningar, hakar upp sig",
+    "Kan inte gapa eller stänga helt",
+    "Ofta med huvudvärk och nackbesvär"
+   ],
+   "struktur": "Käkleden (disken i förhållande till caput mandibulae) och tuggmuskulaturen (masseter, temporalis, pterygoideus)",
+   "smarttyp": "Nociceptiv mekanisk (led) + ischemisk (tuggmuskler)",
+   "patokin": "Kinesiopatologi: pressande, gnissel, stress. Patokinesiologi: diskförskjutning stör rull-glid",
+   "bidragande_leta_efter": [
+    "Stress",
+    "Protraherat huvud (käken hör ihop med C0–C1)",
+    "Stram pterygoideus lateralis"
+   ],
+   "diff": [
+    {
+     "diagnos": "Cervikogen huvudvärk",
+     "skiljer_sig": "Nackrörelser provocerar",
+     "diffa_bort_med": "Övre cervikal undersökning"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i rörelse, funktionella tester",
+     "test": "Gap (3 fingrar), lateral förskjutning och protrusion (10 mm), palpation under gap",
+     "positivt_betyder": "Nedsatt, asymmetri eller klick → TMD"
+    },
+    {
+     "steg": "Palpation och triggerpunkter",
+     "test": "Masseter, temporalis",
+     "positivt_betyder": "TrP"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion käkleden",
+     "motivering": "Smärta eller nedsatt gap",
+     "dos": "Grad 0–1 smärtlindring, 2–3 rörlighet",
+     "ki": ""
+    },
+    {
+     "atgard": "Kan inte gapa (disk framför caput): traktion + ventralglid. Kan inte stänga (disk bakom): traktion, ventralglid, sedan dorsalglid",
+     "motivering": "Diskens läge",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "Käkövningar, avslappning, TrP masseter/temporalis",
+     "motivering": "Spänd tuggmuskulatur",
+     "dos": "Dagligen",
+     "ki": ""
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "Diskbråck med rotpåverkan",
+   "b": "Foraminal stenos / degenererade facetter",
+   "skiljer": [
+    "Ålder: diskbråck oftast 40–50 år, stenos 50–60+",
+    "Debut: diskbråck akut eller veckor–månader, ofta tydlig start. Stenos smygande över år",
+    "Sida: diskbråck oftast ensidigt. Stenos oftare bilateralt",
+    "Host/nys och belastning ökar vid disk",
+    "Extension provocerar BÅDA (foramen trängs). Säger inget ensamt",
+    "Kompression ökar och traktion lättar vid disk. Retraktion (McKenzie) centraliserar vid disk",
+    "Passivt i ryggliggande bättre → disk snarare än led",
+    "Stenos: mer stelhet än smärta, kort morgonstelhet, hårt endfeel",
+    "Neurologi på EN nivå (dermatom + myotom + reflex stämmer) hos 40–50-åring → tänk diskbråck"
+   ]
+  },
+  {
+   "a": "Diskbråck med rotpåverkan",
+   "b": "Facettledsdysfunktion",
+   "skiljer": [
+    "Facett: lokal, ensidig, 1–2 riktningar, ingen utstrålning eller neurologi",
+    "Disk: ont i många riktningar, utstrålning, bortfall",
+    "Facett: foramen ger lokal smärta, inte armsymtom",
+    "Facett: ledspel och Mulligan ger tydlig förändring"
+   ]
+  },
+  {
+   "a": "C6-rot",
+   "b": "C7-rot",
+   "skiljer": [
+    "C6: tumme (radial underarm), svag handledsextension och biceps, nedsatt brachioradialis (biceps)",
+    "C7: långfinger, svag triceps och fingerextensorer, nedsatt tricepsreflex",
+    "Diskbråck C5–C6 → C6, C6–C7 → C7"
+   ]
+  },
+  {
+   "a": "Nervrot (cervikal radikulopati)",
+   "b": "TOS / costa 1 / perifer entrapment",
+   "skiljer": [
+    "Rot: dermatom, myotom och reflex på samma nivå, foramen och traktion påverkar",
+    "TOS: diffust, armar över axelhöjd, spända scalener, uppdrivet costa 1, Adson/Wright",
+    "Karpaltunnel: bara handen, Phalen/Tinel positiva, nacktest negativa"
+   ]
+  },
+  {
+   "a": "Cervikogen huvudvärk",
+   "b": "Spänningshuvudvärk / migrän",
+   "skiljer": [
+    "Cervikogen: ensidig, kopplad till nackrörelse och hållning, nedsatt övre cervikal",
+    "Spänningshuvudvärk: bilateral, pannband",
+    "Migrän: attacker, illamående, ljuskänslighet"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "c6-myotom",
+   "q": "Patienten är svag i handledsextension. Vilken rot?",
+   "a": "C6",
+   "varfor": "Myotomet ska stämma med dermatom och reflex på samma nivå innan du säger rot.",
+   "las": "Handledsextensorerna (ext carpi radialis) får sin nervförsörjning främst från C6. Du testar grov kraft genom att patienten håller emot mitt i rörelsen medan du långsamt ökar motståndet. Positivt är nedsatt mothåll eller skillnad mot friska sidan. Ett enda svagt myotom räcker inte för att säga rot: kolla också tummens känsel och brachioradialisreflexen. Vid diskbråck C5–C6 är just svag handledsextension ett typiskt fynd.",
+   "kalla": "Jasmines lathund 1.-Cervikal.pdf, s. 4 (Grov kraft) och Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3"
+  },
+  {
+   "id": "c7-myotom",
+   "q": "Patienten är svag i armbågsextension (triceps). Vilken rot?",
+   "a": "C7",
+   "varfor": "Myotomet ska stämma med dermatom och reflex på samma nivå innan du säger rot.",
+   "las": "Triceps brachii testas för C7, alternativt fingerextensorerna. Kraften testas isometriskt mitt i rörelsen och jämförs med andra sidan. Svag triceps tillsammans med domning i långfingret och nedsatt tricepsreflex pekar mot C7. Det är så du skiljer C7 från C6, där biceps och handledsextension är svaga i stället.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Grov kraft för besvär på rotnivå (Petty s. 97)"
+  },
+  {
+   "id": "c5-myotom",
+   "q": "Patienten är svag i axelabduktion. Vilken rot?",
+   "a": "C5",
+   "varfor": "Myotomet ska stämma med dermatom och reflex på samma nivå innan du säger rot.",
+   "las": "Deltoideus testas för C5 genom isometrisk abduktion i axeln. Svag abduktion kan också bero på ett axelproblem, så du behöver se om känseln lateralt på överarmen och bicepsreflexen också är påverkade. Smärta vid testet pekar mer mot axeln, svaghet utan smärta mer mot roten. I fall 6 var C5 utan anmärkning vilket hjälpte att avgränsa till C6.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Grov kraft för besvär på rotnivå (Petty s. 97) och Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3"
+  },
+  {
+   "id": "c8-myotom",
+   "q": "Patienten är svag i fingerflexorerna (greppet). Vilken rot?",
+   "a": "C8",
+   "varfor": "Myotomet ska stämma med dermatom och reflex på samma nivå innan du säger rot.",
+   "las": "Fingerflexorerna testas för C8, alternativt interossei. Svagt grepp kan också komma från n. medianus eller n. ulnaris längre ut i armen. Därför jämför du med dermatomet (lillfingret för C8) och gör nervsträcktest. Stämmer flera fynd med samma rot talar det för nacken.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Grov kraft för besvär på rotnivå (Petty s. 97)"
+  },
+  {
+   "id": "th1-myotom",
+   "q": "Patienten har svårt att spreta fingrarna. Vilken rot?",
+   "a": "Th1 (även C8)",
+   "varfor": "Interossei är det myotom du använder för att nå Th1.",
+   "las": "Interossei testas för Th1 och delvis C8. Patienten spretar med fingrarna och du försöker trycka ihop dem. Th1 är sista roten i plexus brachialis och testas för att neurologin ska vara komplett från C3 till Th1. Känseln för Th1 sitter medialt på underarmen.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Grov kraft för besvär på rotnivå (Petty s. 97)"
+  },
+  {
+   "id": "biceps-kraft",
+   "q": "Patienten är svag i armbågsflexion. Vilken rot?",
+   "a": "C6 (även C5)",
+   "varfor": "Svag biceps och svag handledsextension tillsammans pekar mot C6.",
+   "las": "Kursens neurologidokument anger biceps för C6 och Jasmines lathund lägger till C5. Därför säger du C6 med C5 som möjlig. I fall 6 med diskbråck på C6-nivå var både biceps och handledsextension svaga. Två svaga C6-muskler stärker diagnosen mer än en.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Grov kraft för besvär på rotnivå (Petty s. 97), Jasmines lathund 1.-Cervikal.pdf, s. 4 och Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3"
+  },
+  {
+   "id": "bicepsreflex",
+   "q": "Bicepsreflexen är nedsatt. Vilken rot?",
+   "a": "C5 (C6)",
+   "varfor": "Reflexen är det objektiva fyndet som stärker en rotdiagnos.",
+   "las": "Bicepsreflexen går främst via C5 med bidrag från C6. Du slår på ditt finger som ligger på bicepssenan med armbågen lätt böjd, eftersom muskeln inte ska vara maximalt förkortad. Jämför alltid med andra sidan. I fall 6 var bicepsreflexen nedsatt vid C6-påverkan, vilket visar att den kan påverkas av båda rötterna.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Reflexer för besvär på rotnivå (Petty s. 96) och Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3"
+  },
+  {
+   "id": "brachioradialisreflex",
+   "q": "Brachioradialisreflexen är nedsatt. Vilken rot?",
+   "a": "C6",
+   "varfor": "Är C6-rotens tydligaste reflex, viktig vid diskbråck C5–C6.",
+   "las": "Brachioradialisreflexen testar C6. Du slår på senan strax ovanför handleden på radialsidan med underarmen i mittläge. Den hör ihop med tummens dermatom och svag handledsextension. Är alla tre påverkade har du ett starkt fynd för C6-roten.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Reflexer för besvär på rotnivå (Petty s. 96) och S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Neurologisk undersökning"
+  },
+  {
+   "id": "tricepsreflex",
+   "q": "Tricepsreflexen är nedsatt. Vilken rot?",
+   "a": "C7",
+   "varfor": "Skiljer C7 från C6 när armsmärtan är svår att placera.",
+   "las": "Tricepsreflexen testar C7. Du slår på tricepssenan ovanför olecranon med armbågen böjd. Nedsatt tricepsreflex med svag triceps och domning i långfingret pekar mot C7. Normal tricepsreflex hos en patient med tumdomning stärker i stället C6.",
+   "kalla": "Neurologisk undersökning HT24 .docx, avsnitt Reflexer för besvär på rotnivå (Petty s. 96)"
+  },
+  {
+   "id": "dermatom-tumme",
+   "q": "Patienten har domning i tummen. Vilken rot?",
+   "a": "C6. Pekfingret kan vara C6 eller C7.",
+   "varfor": "Tummen är C6-rotens kännetecken i anamnesen.",
+   "las": "C6-dermatomet går längs radiala underarmen ut i tummen. Pekfingret ligger i gränsen mellan C6 och C7. Testa känseln med bomull, stick och kyla och jämför med andra sidan, patienten ska inte se var du testar. Domning i tumme och pekfinger kan också vara karpaltunnel, så gör Phalen och Tinel om nacktesterna inte påverkar.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Neurologi: dermatom (kartan i Neurologisk undersökning HT24 .docx, Dermatomkarta för rotnivå) och Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3"
+  },
+  {
+   "id": "dermatom-langfinger",
+   "q": "Patienten har domning i långfingret. Vilken rot?",
+   "a": "C7",
+   "varfor": "Skiljer C7 från C6 redan i anamnesen.",
+   "las": "Långfingret ligger i C7-dermatomet. Fråga alltid exakt vilka fingrar som domnar, det styr vilken nivå du misstänker. Följ upp med triceps (kraft och reflex). Stämmer de tre talar det för C7.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Neurologi: dermatom (kartan i Neurologisk undersökning HT24 .docx, Dermatomkarta för rotnivå)"
+  },
+  {
+   "id": "dermatom-lillfinger",
+   "q": "Patienten har domning i lillfingret. Vilken rot?",
+   "a": "C8",
+   "varfor": "Lillfingret kan också komma från ulnaris eller TOS, så kolla myotom och reflex.",
+   "las": "Lillfingret ligger i C8-dermatomet. Men lillfingret är också n. ulnaris område och kan påverkas vid TOS och av TrP i serratus posterior superior. Därför räcker inte dermatomet ensamt. Testa fingerflexorer, ULTT ulnaris och nackens foramentest för att skilja rot från perifer nerv.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Neurologi: dermatom (kartan i Neurologisk undersökning HT24 .docx, Dermatomkarta för rotnivå) och ULTT och palpation nerver vt 2026.docx, avsnitt N.Ulnaris"
+  },
+  {
+   "id": "dermatom-overarm",
+   "q": "Patienten har domning lateralt på överarmen. Vilken rot?",
+   "a": "C5",
+   "varfor": "Kan förväxlas med axelproblem, neurologin avgör.",
+   "las": "Laterala överarmen ligger i C5-dermatomet. Smärta på samma ställe kan också vara refererad från axeln. Domning eller ändrad känsel talar mer för nerv än smärta gör. Följ upp med deltoideus och bicepsreflex.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Neurologi: dermatom (kartan i Neurologisk undersökning HT24 .docx, Dermatomkarta för rotnivå)"
+  },
+  {
+   "id": "c6-tre-fynd",
+   "q": "Vilka tre fynd tillsammans pekar på C6-roten?",
+   "a": "Domning i tummen, svag handledsextension, nedsatt brachioradialisreflex.",
+   "varfor": "Tre fynd på samma nivå gör rotdiagnosen trovärdig på tentan.",
+   "las": "En rotdiagnos bygger på att dermatom, myotom och reflex stämmer med samma nivå. För C6 är det tumme och radiala underarmen, handledsextension och biceps samt brachioradialisreflexen. I fall 6 fanns dessutom positivt foramentest och positivt ULTT medianus. Säg på tentan att fynden stämmer på samma nivå, det är det som övertygar.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3 och Neurologisk undersökning HT24 .docx, avsnitt Reflexer för besvär på rotnivå (Petty s. 96)"
+  },
+  {
+   "id": "disk-c5c6",
+   "q": "Diskbråck C5–C6. Vilken rot drabbas?",
+   "a": "C6, cervikala rötter går ut ovanför kotan med samma nummer.",
+   "varfor": "Nivån på bråcket ska stämma med fynden i neurologin.",
+   "las": "I nacken går nervroten ut ovanför kotan med samma nummer, så C6-roten går ut mellan C5 och C6. Ett bråck i disken C5–C6 träffar därför C6. Fall 6 är just ett diskbråck på C6-nivå med C6-fynd i känsel, kraft och reflex. På tentan säger du nivå, rot och vilka fynd som stöder det.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 1 och 3"
+  },
+  {
+   "id": "disk-c6c7",
+   "q": "Diskbråck C6–C7. Vilken rot drabbas?",
+   "a": "C7",
+   "varfor": "Samma regel som C5–C6: roten under disken.",
+   "las": "Med samma regel går C7-roten ut mellan C6 och C7. Ett bråck där påverkar därför C7. Kursmaterialet visar bara C6-fallet, så den här nivån är standardkunskap. Kontrollera alltid med neurologin i stället för att bara lita på nivån.",
+   "kalla": "Standardkunskap (regeln syns i Fall 6 – Cervikalt diskbråck på C6-nivå.pdf)",
+   "osaker": true
+  },
+  {
+   "id": "alder-disk",
+   "q": "45-åring med akut ensidig armsmärta. Diskbråck eller stenos mest troligt?",
+   "a": "Diskbråck (ca 40–50 år). Stenos oftare 50–60 år och smygande.",
+   "varfor": "Ålder och debut är det första du diffar på mellan disk och stenos.",
+   "las": "Fall 6 anger att diskbråck är vanligare kring 40–50 år och stenos kring 50–60 år. Stenos ger också oftare symtom på båda sidor medan diskbråck oftast är ensidigt. Debuten skiljer också: diskbråck kommer ofta tydligare, stenos smyger fram. Det var här Jonatan tänkte stenos på förra tentan, så börja med ålder och sida.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 4 (Differentialdiagnostik, Cervikalstenos)"
+  },
+  {
+   "id": "extension-bada",
+   "q": "Extension provocerar armsmärtan. Skiljer det disk från stenos?",
+   "a": "Nej, extension trängar foramen vid båda.",
+   "varfor": "Ett fynd som passar båda diagnoserna ska inte styra diagnosen.",
+   "las": "Extension tillsammans med lateralflexion och rotation åt samma sida minskar utrymmet i foramen. Därför gör det ont både vid diskbråck och vid foraminal stenos. I fall 6 var extensionen nedsatt på grund av foraminal trängsel trots att det var ett diskbråck. Diffa i stället med ålder, debut, sida, host och nys samt om traktion och retraktion lättar.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 2 (Aktiva rörelser) och Jonatans lathund Nacke (cervikal).docx, Förväxlingar"
+  },
+  {
+   "id": "disk-anamnes",
+   "q": "Nacksmärta som ökar när han sitter länge, vid host och nys och i flera rörelseriktningar. Bättre när han ligger. Vilken struktur?",
+   "a": "Disken. Belastningsberoende, tryckökning provocerar, ont i många riktningar, avlastning lindrar.",
+   "varfor": "Hjälper dig välja disk före facett innan undersökningen börjar.",
+   "las": "Disken tål sämre belastning, så den gör mer ont sittande och vid kompression och ofta mindre i liggande. Ökat tryck vid host och nys går in i disken. Disken påverkas av rörelser i många riktningar, medan en facettled oftast gör ont i en eller två. Vanlig fallgrop: att tro att extension ensamt pekar på facett.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Disk, led, nerv och Jasmines lathund 1.-Cervikal.pdf, s. 3 (tabellen Position/Struktur)"
+  },
+  {
+   "id": "facett-anamnes",
+   "q": "Ensidig nacksmärta utan armsmärta. Ont i ytterläget av extension och rotation åt samma sida, både aktivt och passivt. Stel när hon börjar röra sig. Vilken struktur?",
+   "a": "Facettled. Lokal ensidig smärta i ytterläge, igångsättningssmärta, ingen neurologi.",
+   "varfor": "Utan armsmärta och neurologi pekar det bort från roten. Då är facettleden huvudspåret och du letar ledfynd för ledbehandling.",
+   "las": "En facettled gör ont när den trycks ihop eller sträcks i ytterläget, både aktivt och passivt. Smärtan är oftast ensidig och dov och patienten är stel i starten men bättre efter en stund. Det finns ingen utstrålning med neurologiska fynd. Ledspel och Mulligan ger tydlig skillnad vid led.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Disk, led, nerv och Jasmines lathund 1.-Cervikal.pdf, s. 3 (Aktiv samma som passiv = led)"
+  },
+  {
+   "id": "passiv-storre",
+   "q": "Passiv rörlighet är större än aktiv. Tolkning?",
+   "a": "Muskel",
+   "varfor": "Leden rör sig fritt så begränsningen sitter i muskeln.",
+   "las": "När du rör leden passivt arbetar inte musklerna. Kommer patienten längre passivt är leden fri och problemet sitter i muskelns förmåga eller smärta vid kontraktion. Är aktiv och passiv lika nedsatta tyder det i stället på led eller kapsel. Det är ett enkelt sätt att skilja vävnad i undersökningen.",
+   "kalla": "Jasmines lathund 1.-Cervikal.pdf, s. 3 (tabellen Position/Struktur)"
+  },
+  {
+   "id": "lyft-axel",
+   "q": "Lat.flex gör ont. Lyfter du motsatt axel blir det bättre. Tolkning?",
+   "a": "Muskel eller nerv. Ingen skillnad pekar mot led eller disk.",
+   "varfor": "Ett snabbt sätt att skilja mjukdel från led.",
+   "las": "När du lyfter axeln slackar du muskler som trapezius och levator och även plexus brachialis. Blir det bättre sitter problemet i muskel eller nerv. För att skilja nerv böjer du armbågen eller slackar handen i medianusläge och ser om rörligheten ökar. Ändras ingenting tänker du led eller disk och går vidare till kompression, traktion och ledspel.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Diffa mellan led- nerv-muskel och Jasmines lathund 1.-Cervikal.pdf, s. 4"
+  },
+  {
+   "id": "kompression-traktion",
+   "q": "Kompression gör ont och traktion lättar. Tolkning?",
+   "a": "Disk. Led är också möjligt eftersom traktion lättar.",
+   "varfor": "Traktion som lättar blir också din behandling.",
+   "las": "Kompression ovanifrån ökar trycket i disken och pekar därför mot disk. Traktion avlastar både disk och leder, så lättnad vid traktion kan vara båda. Kursen skriver kompression = disk och traktion = disk eller led. Lättar traktion kan du använda den som behandling direkt och retesta.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Screening disk – led och Jasmines lathund 1.-Cervikal.pdf, s. 4 (Övrigt)"
+  },
+  {
+   "id": "foramen-hur",
+   "q": "Hur gör du foramenförsnävning?",
+   "a": "Extension, lat.flex och rotation åt samma håll.",
+   "varfor": "Testet trängar foramen och provocerar en irriterad nervrot.",
+   "las": "Patienten extenderar, lateralflekterar och roterar åt samma sida, det räcker ofta att titta bak mot skulderbladet. Då minskar utrymmet där nervroten går ut. Ger det smärta eller utstrålning i armen gör du lätt traktion och ser om det lättar. Testet görs även passivt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Screening disk – led (Figur 11) och Jasmines lathund 1.-Cervikal.pdf, s. 4"
+  },
+  {
+   "id": "foramen-positiv",
+   "q": "Foramenförsnävning åt höger ger utstrålning i armen. Vad tyder det på?",
+   "a": "Nervrotspåverkan. Ge traktion och se om det lättar.",
+   "varfor": "Skiljer rotsmärta från lokal nacksmärta.",
+   "las": "Utstrålning i armen vid foramenförsnävning betyder att nervroten är irriterad i foramen. Lokal nacksmärta vid samma test pekar mer mot facettleden. I fall 6 gav testet utstrålning och domning mot tumme och pekfinger och traktion minskade symtomen. Följ upp med full neurologi för att hitta vilken rot.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3 (Screening) och Jasmines lathund 1.-Cervikal.pdf, s. 4"
+  },
+  {
+   "id": "mckenzie-test",
+   "q": "Efter 10 retraktioner roterar patienten några grader längre. Vad gör du med det?",
+   "a": "Använd retraktion i behandlingen.",
+   "varfor": "Ett test som förbättrar rörligheten blir en motiverad hemövning.",
+   "las": "I McKenzie-testet gör patienten tio retraktioner (drar in hakan) och testar sedan om en rörelse blivit bättre. I fall 6 kom patienten några grader längre i rotation efteråt. Det talar för disk och motiverar retraktion som behandling. Retraktionen ska inte få smärtan att sprida sig längre ut i armen.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3 (McKenzie-test)"
+  },
+  {
+   "id": "sakerhet-nar",
+   "q": "När gör du säkerhetstester i nacken?",
+   "a": "Trauma, misstänkt instabilitet, vävnadsförändring, RA, Downs syndrom.",
+   "varfor": "Säkerhetstester görs först under specifika test innan du behandlar.",
+   "las": "Säkerhetstesterna kontrollerar ligamenten i övre nacken (lig. alare och lig. transversum). De görs bara vid behov, när något i anamnesen ger misstanke om instabilitet. Vid RA och Downs syndrom kan ligamenten vara försvagade och efter trauma kan de vara skadade. Positivt test betyder remiss direkt och ingen manuell behandling.",
+   "kalla": "Undersökningsschema Cervikal-vt 25.pdf, s. 2 (Säkerhetstester) och Jasmines lathund 1.-Cervikal.pdf, s. 2"
+  },
+  {
+   "id": "alare",
+   "q": "Lig. alare-testet: vad är positivt?",
+   "a": "C2-spinosus roterar inte direkt vid passiv lat.flex.",
+   "varfor": "Positivt betyder instabilitet och remiss, ingen manuell behandling.",
+   "las": "Lig. alare går från dens på C2 till occiput. Vid lateralflexion åt höger spänns vänster ligament och drar direkt med C2 i rotation åt höger, så spinosus går åt vänster. Du palperar C2 och gör passiv lateralflexion åt båda håll. Rör sig inte C2 direkt är ligamentet troligen skadat.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Stabilitetstester (vid behov!) Figur 10"
+  },
+  {
+   "id": "sharp-purser",
+   "q": "Sharp-Purser: vad är positivt?",
+   "a": "Illamående i lätt flexion som släpper när C2 trycks ventralt.",
+   "varfor": "Testar lig. transversum, positivt ger remiss.",
+   "las": "Lig. transversum håller dens mot atlasbågen när nacken flekteras. Om ligamentet är svagt kan dens glida bakåt och ge obehag som illamående i lätt flexion. När du trycker C2-spinosus ventralt flyttas dens tillbaka och obehaget släpper. Du ska inte heller känna något glapp och kursen säger att testets tillförlitlighet kan diskuteras.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Stabilitetstester (vid behov!)"
+  },
+  {
+   "id": "kopplad-ovre",
+   "q": "Lat.flex höger: åt vilket håll roterar övre nacken?",
+   "a": "Vänster. Övre cervikal kopplar åt motsatt håll.",
+   "varfor": "Behövs för att tolka näsan och ögonen vid aktiv rörlighet.",
+   "las": "I övre nacken (C0–C2) är lateralflexion och rotation kopplade åt motsatt håll. Det betyder att en normal lateralflexion kräver att övre nacken kan rotera åt andra hållet. Saknas den rotationen syns det som att näsan pekar nedåt. Kopplingen används också för att ställa in rätt läge vid mobilisering.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Repetition funktionell anatomi"
+  },
+  {
+   "id": "kopplad-nedre",
+   "q": "Lat.flex höger: åt vilket håll roterar nedre nacken (C2–Th3)?",
+   "a": "Höger. Nedre cervikal kopplar åt samma håll.",
+   "varfor": "Avgör om felet sitter i övre eller nedre nacken.",
+   "las": "Från C2 ner till Th3 är lateralflexion och rotation kopplade åt samma håll. Icke kopplat läge (åt motsatt håll) låser segmentet, vilket används vid till exempel costa 1-mobilisering. Kopplad rörelse används när du testar facettlederna segment för segment. Blanda inte ihop övre och nedre, de kopplar tvärtom.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Repetition funktionell anatomi"
+  },
+  {
+   "id": "nasan-ned",
+   "q": "Vid lat.flex höger pekar näsan nedåt. Vad betyder det?",
+   "a": "Nedsatt rotation åt motsatt håll i övre cervikal (C1 på C2).",
+   "varfor": "Visar nivån redan vid aktiv rörlighet.",
+   "las": "Normalt ska näsan peka rakt fram när patienten lateralflekterar. Eftersom övre nacken kopplar åt motsatt håll behövs rotation åt motsatt sida i C1–C2. Saknas den syns det som att näsan pekar nedåt. Testet görs i slutet av rörelsen och du jämför sidorna.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Rotation övre-nedre cervikal"
+  },
+  {
+   "id": "oga-lagre",
+   "q": "Vid rotation höger hamnar höger öga lägre. Vad betyder det?",
+   "a": "Nedsatt lat.flex i övre cervikal.",
+   "varfor": "Pekar mot övre nacken som orsak.",
+   "las": "Vid rotation ska ögonen stanna i samma horisontalplan. Hamnar ögat på rotationssidan lägre saknas lateralflexion i övre nacken. Enligt Jasmines lathund betyder det motsatta (vänster öga lägre vid rotation höger) nedsatt lateralflexion i nedre nacken. Kursen använder kopplad glidmobilisering av C0 när högcervikal lateralflexion är nedsatt.",
+   "kalla": "Jasmines lathund 1.-Cervikal.pdf, s. 3 (Aktiv rörelse, Rotation) och s. 8 (Glidmobilisering C0-segment kopplat)"
+  },
+  {
+   "id": "rotation-flexion",
+   "q": "Hur testar du rotation i övre nacken?",
+   "a": "I max flexion. Normalt ca hälften av max rotation.",
+   "varfor": "Flexionen låser nedre nacken så du ser C1–C2.",
+   "las": "När nacken är helt flekterad är nedre nacken låst. Rotationen som återstår sker då nästan bara i övre nacken. Den ska vara ungefär hälften av total rotation. Nedsatt rotation här pekar mot C1-segmentet och ses ofta hos stela huvudvärkspatienter.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Rotation övre-nedre cervikal och Jasmines lathund 1.-Cervikal.pdf, s. 3"
+  },
+  {
+   "id": "nick-c0c1",
+   "q": "Hög nick är nedsatt. Vilken led?",
+   "a": "C0–C1, där övre nackens flexion och extension sker (ca 30°).",
+   "varfor": "Styr var du lägger glid vid cervikogen huvudvärk.",
+   "las": "Mellan occiput och atlas sker främst flexion och extension, ca 30 grader. En liten nickrörelse med hakan ner och bakhuvudet upp testar därför C0-segmentet. Nedsatt nick ses ofta vid huvudvärk från övre nacken. Behandlingen blir glidmobilisering av C0 där konvexregeln styr riktningen.",
+   "kalla": "Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 7 och Jasmines lathund 1.-Cervikal.pdf, s. 3"
+  },
+  {
+   "id": "normal-flex-ext",
+   "q": "Normalt omfång cervikal flexion och extension?",
+   "a": "Flexion 70–90°, extension 60–90°.",
+   "varfor": "Du behöver normalvärdet för att kunna säga att rörligheten är nedsatt.",
+   "las": "Flexion är ca 70–90 grader (hakan mot bröstbenet) och extension ca 60–90 grader. Mät vid behov med Myrinmätare. I fall 6 var extensionen 50 grader, alltså nedsatt. Ange alltid både omfång och om det gör ont.",
+   "kalla": "Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 5 och S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Aktiv rörlighet- passiv rörlighet"
+  },
+  {
+   "id": "normal-rot-latflex",
+   "q": "Normalt omfång cervikal rotation och lat.flex?",
+   "a": "Rotation 70–90°, lat.flex 40–45°.",
+   "varfor": "Du behöver normalvärdet för att kunna säga att rörligheten är nedsatt.",
+   "las": "Rotation är ca 70–90 grader åt varje håll och hälften av den sker i övre nacken. Lateralflexion är ca 40–45 grader. I fall 6 var rotation höger 55 grader och lateralflexion höger 35 grader, båda nedsatta mot smärtsidan. Jämför också med andra sidan.",
+   "kalla": "Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 5 och S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Aktiv rörlighet- passiv rörlighet"
+  },
+  {
+   "id": "c0-glid-flex",
+   "q": "Du vill öka flexion i C0–C1. Åt vilket håll glider du kondylerna?",
+   "a": "Dorsalt (konvexregeln).",
+   "varfor": "Glidriktningen ska motiveras med konvex/konkav när du beskriver behandlingen.",
+   "las": "Occiputs kondyler är konvexa och glider på atlas konkava ytor. Enligt konvexregeln glider en konvex yta åt motsatt håll mot rörelsen. Vid flexion rör sig huvudet framåt så kondylerna glider dorsalt. Du fixerar atlas och glider kondylerna dorsalt för att öka flexion.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Behandling, Övre Cervikal Sittande (Figur 10) och Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 8"
+  },
+  {
+   "id": "c0-glid-ext",
+   "q": "Du vill öka extension i C0–C1. Åt vilket håll glider du?",
+   "a": "Ventralt.",
+   "varfor": "Konvexa kondyler glider motsatt rörelsen.",
+   "las": "Vid extension rör sig huvudet bakåt så de konvexa kondylerna glider ventralt. Du fixerar atlas och glider kondylerna ventralt. Ryggliggande kan du göra det på en sida genom att glida den andra kondylen dorsalt. Säg på tentan vilket fynd som motiverar det, till exempel nedsatt hög extension.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Behandling, Övre Cervikal Sittande (Figur 11)"
+  },
+  {
+   "id": "ultt-medianus",
+   "q": "ULTT medianus 1: normal respons?",
+   "a": "Stopp ca 60° från full armbågsextension, drag volart mot tummen.",
+   "varfor": "Du måste känna till normalt för att kunna kalla testet positivt.",
+   "las": "I MNT1 ställs axeln i 90 grader abduktion och utåtrotation, handen supineras och handled och fingrar extenderas. Sist extenderas armbågen. Normalt tar det stopp ca 60 grader från full extension med obehag volart i underarmen mot tummen. Testet är positivt först när det återskapar patientens egna symtom och ändras vid differentiering, till exempel lateralflexion från.",
+   "kalla": "ULTT och palpation nerver vt 2026.docx, avsnitt N.Medianus MNT1"
+  },
+  {
+   "id": "ultt-ulnaris",
+   "q": "ULTT ulnaris: normal respons?",
+   "a": "Obehag mot lillfingret vid 20–55° abduktion (C8–Th1).",
+   "varfor": "Du måste känna till normalt för att kunna kalla testet positivt.",
+   "las": "I UNT deprimeras skuldran, fingrar och handled extenderas med pronation, armbågen böjs fullt och axeln utåtroteras. Sist abduceras axeln. Normalt kommer obehag i underarmen mot lillfingret vid 20–55 grader abduktion. Ulnaris kommer från C8–Th1 och kan också klämmas i armbågen och Guyons kanal.",
+   "kalla": "ULTT och palpation nerver vt 2026.docx, avsnitt N.Ulnaris UNT och Jasmines lathund 1.-Cervikal.pdf, s. 4"
+  },
+  {
+   "id": "ultt-radialis",
+   "q": "ULTT radialis: normal respons?",
+   "a": "Obehag dorsalt i underarmen mot handleden vid 0–45° abduktion.",
+   "varfor": "Du måste känna till normalt för att kunna kalla testet positivt.",
+   "las": "I RNT deprimeras skuldran, armbågen extenderas, armen inåtroteras och underarmen proneras. Handled och fingrar flekteras och sist abduceras axeln. Normalt kommer obehag dorsalt i underarmen mot handleden vid 0–45 grader. Jämför med andra sidan och med patientens symtom.",
+   "kalla": "ULTT och palpation nerver vt 2026.docx, avsnitt N. Radialis RNT"
+  },
+  {
+   "id": "ultt-positiv",
+   "q": "ULTT medianus återskapar patientens armsymtom. Vad betyder det?",
+   "a": "Nervpåverkan. Kan behandlas med sliders.",
+   "varfor": "Ett positivt nervtest motiverar nervmobilisering.",
+   "las": "Ett nervtest är positivt när det ger patientens egna symtom och ändras vid differentiering, till exempel när du släpper axeln. Släpper det bara som vanligt drag är det normal nervrespons. I fall 6 var ULTT medianus positivt vid C6-påverkan. Fyndet motiverar sliders och att behandla det som trycker på nerven.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 3 och Jonatans lathund Nacke (cervikal).docx, Neurodynamik"
+  },
+  {
+   "id": "ccft-vad",
+   "q": "Vad testar CCFT?",
+   "a": "Djupa nackflexorer (longus capitis och colli).",
+   "varfor": "Svaga DCF hör till nästan alla nackdiagnoser och motiverar träningen.",
+   "las": "CCFT testar aktivering av de djupa nackflexorerna och samspelet med ytliga muskler. Patienten ligger på rygg och gör en liten nick så att bakhuvudet glider uppåt mot underlaget. Du tittar på om rörelsen styrs till övre nacken utan att SCM tar över. Kursen säger att bristande motorisk kontroll är en av de vanligaste orsakerna till nackbesvär och huvudvärk.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Craniocervicalt flexionstest (CCFT) och avsnitt Träning"
+  },
+  {
+   "id": "ccft-scm",
+   "q": "Under CCFT tar SCM över. Vad betyder det?",
+   "a": "Svaga djupa nackflexorer (longus capitis och longus colli). SCM och scalener tar över.",
+   "varfor": "Fyndet motiverar DCF-träning som behandling.",
+   "las": "När de djupa flexorerna inte orkar kompenserar de ytliga, främst SCM och scalener. Andra fel är retraktion av huvudet och skakig rörelse. Då ska patienten träna på steget före där kontrollen är god. Fyndet ger dig motiveringen till DCF-träning på tentan.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Craniocervicalt flexionstest (CCFT)"
+  },
+  {
+   "id": "dcf-normal",
+   "q": "Uthållighet djupa nackflexorer ryggliggande: normalvärde?",
+   "a": "Män ca 39 s, kvinnor ca 29 s.",
+   "varfor": "Du behöver normalvärdet för att kunna säga svag.",
+   "las": "Patienten ligger med böjda knän, drar in hakan och lyfter huvudet ca 2 cm. Testet pågår tills hakan tappas mot taket eller huvudet sjunker närmare än 1 cm. Kursen säger att det inte finns riktiga normvärden men att friska män klarar 39 s och kvinnor 29 s i snitt. Använd det som jämförelse, inte som gräns.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Styrka och uthållighet"
+  },
+  {
+   "id": "extensor-test",
+   "q": "Magliggande extensortest: hakan tappas. Tolkning?",
+   "a": "Ytliga extensorer dominerar: semispinalis capitis, splenius capitis, övre trapezius. Normalt minst 20 s.",
+   "varfor": "Då tränar du de djupa: nackrosetten (rectus capitis posterior major och minor) och multifider med semispinalis cervicis.",
+   "las": "Patienten ligger på mage med huvudet utanför britsen, drar in hakan och håller i minst 20 s. Tappas hakan tar de ytliga extensorerna över: semispinalis capitis, splenius capitis och övre trapezius. Tappas hela huvudet är både ytliga och djupa svaga. De djupa är nackrosetten (rectus capitis posterior major och minor) för övre nacken C0–C2 och multifider plus semispinalis cervicis för nedre nacken C2–Th1. Dem tränar du i knäfyrfota: nick i övre nacken med nedre i neutral, eller rulla ner nedre nacken med övre i neutral.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Styrka och uthållighet samt Övre/Nedre extensorer. Kursen namnger de djupa; de ytliga är standardkunskap (kursen listar dem under palpation)."
+  },
+  {
+   "id": "dcf-dos",
+   "q": "DCF-träning: dos?",
+   "a": "Start 22–24 mmHg, 10 s × 10, 2 ggr/dag, mot 30 mmHg.",
+   "varfor": "Dos ska alltid finnas med när du föreslår behandling.",
+   "las": "Träningen börjar på den nivå patienten klarar med god kontroll, oftast lägsta nivån. Patienten håller 10 s och upprepar 10 gånger två gånger per dag. Klarar hen det höjs nivån mot 30 mmHg. Utan tryckkudde gör du samma nick och progredierar till sittande mot vägg.",
+   "kalla": "Jasmines lathund 1.-Cervikal.pdf, s. 11 (Motorisk kontroll träning)"
+  },
+  {
+   "id": "trapezius",
+   "q": "Varför töjer du sällan trapezius pars descendens?",
+   "a": "Den är ofta förlängd och insufficient. Träna den hellre.",
+   "varfor": "Fel behandling om du töjer en muskel som redan är lång.",
+   "las": "Övre trapezius känns ofta spänd men är oftast förlängd hos nackpatienter. Att töja en lång muskel gör den sämre. Den kan också vara styv för att skydda nervplexa. Testa längden först och träna den om den är svag.",
+   "kalla": "Jasmines lathund 1.-Cervikal.pdf, s. 6 (Töjbarhet/styvhet)"
+  },
+  {
+   "id": "serratus-post-sup",
+   "q": "Vad ger en styv serratus posterior superior?",
+   "a": "Svårt att vrida huvudet åt samma håll.",
+   "varfor": "En muskulär orsak till nedsatt rotation att palpera.",
+   "las": "Serratus posterior superior går från spinalutskotten C7–T3 till costa 2–5. Är den styv håller den emot spinalutskotten så kotan inte kan rotera. Patienten får då svårt att vrida huvudet åt samma håll. Den töjs i sittande med rotation av bål och huvud.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Muskulär längd, töjbarhet och styrka och Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 22"
+  },
+  {
+   "id": "traktion-c1",
+   "q": "Vilken är säkraste mobiliseringen i övre nacken?",
+   "a": "Traktion C1: fixera C2 och lyft rakt upp.",
+   "varfor": "Bra förstaval när övre nacken är stel.",
+   "las": "Vid traktion C1 vilar patientens huvud mot dig, du fixerar C2 och lyfter rakt upp. Kursen kallar den den säkraste mobiliseringen på den nivån. Jasmine tipsar om att ta ut full rotation innan traktionen. Säkerhetstester ska vara gjorda vid misstanke om instabilitet.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Behandling, Övre Cervikal Sittande och Jasmines lathund 1.-Cervikal.pdf, s. 8"
+  },
+  {
+   "id": "traktion-lage",
+   "q": "Traktion i nedre nacken: neutralläge eller ytterläge?",
+   "a": "Neutral för smärtlindring, ytterläge för ökad rörlighet.",
+   "varfor": "Läget ska matcha syftet du motiverar med.",
+   "las": "I neutralläge är leden avslappnad och traktionen lindrar smärta. Nära ytterläget sträcker du kapseln och ökar rörligheten. I ryggliggande lyfter du ca 20 procent och drar ca 80 procent. Säg på tentan om målet är smärta eller rörlighet och välj läge därefter.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Behandling Nedre Cervikal (Figur 7a, 7b) och ryggliggande traktion (Figur 17a–c)"
+  },
+  {
+   "id": "kaltenborn",
+   "q": "Kaltenborn grad 1, 2 och 3: syfte?",
+   "a": "1 smärtlindring, 2 tar upp slacket, 3 ökad rörlighet nära ytterläget.",
+   "varfor": "Graden ska motiveras av om målet är smärta eller rörlighet.",
+   "las": "Grad 1 är en mycket liten traktion som lindrar smärta. Grad 2 tar upp slacket i leden och används också för smärta. Grad 3 sträcker vävnaden nära ytterläget och ökar rörligheten. Retesta alltid efteråt så du ser om behandlingen gav effekt.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Behandling: Kaltenborn"
+  },
+  {
+   "id": "traktion-dos",
+   "q": "Traktion lättade vid diskbråck. Dos?",
+   "a": "20–30 s × 3, ca 10 min.",
+   "varfor": "Dosen ska alltid sägas med behandlingen.",
+   "las": "I fall 6 var traktion förstahandsbehandling vecka 1–4 eftersom traktion minskade symtomen i undersökningen. Dosen var 20–30 s tre gånger, ca 10 minuter. Traktionen minskar trycket på nervroten. Från vecka 5 används manuell behandling bara som komplement.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 5 (behandlingstabell)"
+  },
+  {
+   "id": "mckenzie-avbryt",
+   "q": "När avbryter du McKenzie retraktion?",
+   "a": "När smärtan sprider sig längre ut i armen.",
+   "varfor": "Perifierande smärta betyder att nervroten belastas mer.",
+   "las": "Bra svar på upprepade rörelser är att smärtan minskar eller centraliseras och att rörligheten ökar. Sprider sig smärtan längre ut i arm eller hand blir det värre för roten. Då avbryter du. Fall 6 använder samma kriterium för att stegra behandlingen.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Specifika test (McKenzie) och Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 5"
+  },
+  {
+   "id": "sliders",
+   "q": "Irriterad nerv med positivt ULTT. Sliders eller tensioners?",
+   "a": "Sliders, låg dos, ska inte göra ont.",
+   "varfor": "Tensioners kan irritera nerven mer i början.",
+   "las": "Vid sliders rör du lederna så att nerven glider utan att sträckas mycket, till exempel nacke åt ett håll och armbåge åt andra. Det ökar cirkulationen och minskar irritation. Tensioners sträcker nerven och är mer potenta, så de kommer senare. Motivera med ett positivt nervtest som återskapar symtomen.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Behandling: Sliders och Tensioners"
+  },
+  {
+   "id": "ki-nacke",
+   "q": "När gör du ingen manuell behandling av nacken?",
+   "a": "Positivt säkerhetstest, misstänkt dissektion, röda flaggor. Då remiss.",
+   "varfor": "Kontraindikationen ska alltid sägas med behandlingen.",
+   "las": "Positivt säkerhetstest betyder instabilitet i övre nacken. Dissektion av halskärlen kan förvärras av manuell behandling. Röda flaggor som cancer, infektion och fraktur ska utredas av läkare. Manipulation i nacken görs med stor återhållsamhet.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Behandling: Kontraindikation/försiktighet"
+  },
+  {
+   "id": "dissektion",
+   "q": "Nack- och huvudsmärta med Horners syndrom efter lindrigt trauma. Vad gör du?",
+   "a": "Misstänk dissektion. Läkare direkt.",
+   "varfor": "Det är en röd flagga där manuell behandling kan vara farlig.",
+   "las": "En dissektion är en skada i kärlväggen i a. carotis eller a. vertebralis. Hos över hälften i Nybergs studie fanns ett lindrigt trauma före, till exempel nackmanipulation. Horners syndrom (hängande ögonlock och liten pupill) är vanligt. Nacksmärta med Horner eller neurologiska bortfall ska till läkare direkt.",
+   "kalla": "Nyberg et al (2007)_Carotis och vertebralisdissektion vanlig orsak till stroke hos yngre.pdf, s. 1–2 och Jonatans lathund Nacke (cervikal).docx, Anamnes: röda flaggor"
+  },
+  {
+   "id": "roda-flaggor-1",
+   "q": "Vilka röda flaggor frågar du om i nacken?",
+   "a": "Tidigare cancer, viktförlust, nattsmärta, våldsamt trauma.",
+   "varfor": "Röda flaggor måste vara uteslutna innan du behandlar.",
+   "las": "Cancer kan ge ihållande och nattlig nacksmärta. Viktförlust och allmänt nedgången stärker misstanken. Efter våldsamt trauma kan det finnas fraktur eller ligamentskada. Kursens anamnes frågar särskilt efter RA och genomgången cancer.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Anamnes: röda flaggor och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 2 (Cancer)"
+  },
+  {
+   "id": "roda-flaggor-2",
+   "q": "Vilka fler röda flaggor finns i nacken?",
+   "a": "Långvarig kortison, tilltagande svaghet, gångstörning, svårt att svälja.",
+   "varfor": "Röda flaggor måste vara uteslutna innan du behandlar.",
+   "las": "Långvarig kortison ger skörare skelett och ökad frakturrisk. Tilltagande svaghet och gångstörning kan betyda tryck på nervrot eller ryggmärg. Svårt att svälja testas med kranialnerverna och leder till läkare. Kursens anamnes tar upp sväljning och yrsel som egna frågor.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Anamnes: röda flaggor och S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Anamnes (generella frågor)"
+  },
+  {
+   "id": "tilltagande-svaghet",
+   "q": "Handledsextensionen är svagare än förra besöket. Vad gör du?",
+   "a": "Läkare. Testa grov kraft varje besök.",
+   "varfor": "Tilltagande bortfall är en röd flagga vid diskbråck.",
+   "las": "Vid diskbråck med nedsatt kraft ska du testa grov kraft på 0–5-skala vid varje besök. Om kraften minskar trycker bråcket mer på roten. Progressiv svaghet betyder att patienten måste undersökas av läkare. Stabil eller bättre kraft är ett av kriterierna för att stegra träningen.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 4 (Behandling)"
+  },
+  {
+   "id": "myelopati",
+   "q": "Klumpiga händer, symtom i båda armarna och påverkad gång. Vad misstänker du?",
+   "a": "Myelopati (ryggmärgen). Remiss.",
+   "varfor": "Radikulopati är en rot och ensidig, myelopati är bilateral och allvarligare.",
+   "las": "Diagnoskoderna skiljer diskbråck med myelopati (M50.0) från diskbråck med radikulopati (M50.1). Vid myelopati trycker något på själva ryggmärgen, så symtom kan komma i båda armarna och benen. Det är ett allvarligt tillstånd som ska till läkare. Kursen ger bara diagnoskoderna, symtombilden är standardkunskap.",
+   "kalla": "Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 2 (Diagnoskoder)",
+   "osaker": true
+  },
+  {
+   "id": "spondylos",
+   "q": "Röntgen visar spondylos hos en 60-åring. Förklarar det smärtan?",
+   "a": "Inte säkert. Ca 80 % över 50 har det, dålig korrelation.",
+   "varfor": "Utgå från fynden i fallet, inte bara röntgen.",
+   "las": "Spondylos är förslitning med benbildning runt leder och kotkroppskanter. Ca 80 procent av alla över 50 år har det. Sambandet mellan röntgen och besvär är dåligt. Grunda diagnosen på anamnes och undersökning, inte på röntgensvaret.",
+   "kalla": "Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 25"
+  },
+  {
+   "id": "karpaltunnel",
+   "q": "Domning i tummen men nacktesterna påverkar inte. Vad testar du?",
+   "a": "Karpaltunnel: Phalen och Tinel.",
+   "varfor": "Så diffar du bort perifer entrapment mot nervrot.",
+   "las": "Karpaltunnelsyndrom ger domning i medianus område i handen och kan likna C6. Vid karpaltunnel påverkas symtomen inte av foramentest, kompression eller traktion i nacken. Phalen och Tinel blir däremot positiva. I fall 6 var Phalen negativt vilket stärkte att problemet satt i nacken.",
+   "kalla": "Fall 6 – Cervikalt diskbråck på C6-nivå.pdf, s. 2 och 4 (Karpaltunnelsyndrom)"
+  },
+  {
+   "id": "tos",
+   "q": "Diffus armdomning som blir värre med armarna över axelhöjd. Vad tänker du?",
+   "a": "TOS eller costa 1. Testa costa 1-svikt och TOS-test.",
+   "varfor": "TOS följer inget dermatom, det skiljer den från rot.",
+   "las": "Vid TOS kläms plexus brachialis mellan scalener, costa 1 och nyckelben. Symtomen blir diffusa och följer inte ett dermatom och de ökar med armarna upp. Testa svikt på costa 1, palpera scalenusluckan och gör TOS-test med armarna i 90 grader och pumpa med fingrarna. Positivt TOS-test följs upp med nervundersökningen från nacken.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Ledspel: Costa 1 och Undersökningsschema Thoracal vt20.pdf, s. 2 (TOS)"
+  },
+  {
+   "id": "hjarta-arm",
+   "q": "Smärta i vänster arm vid ansträngning, oberoende av nackens läge. Vad gör du?",
+   "a": "Misstänk hjärta. Remiss.",
+   "varfor": "Smärta som inte ändras med nackens läge är inte mekanisk.",
+   "las": "Jasmines lathund säger att smärta i vänster arm alltid ska värderas med tanke på hjärtat, särskilt om den inte är rörelserelaterad. Mekanisk smärta från nacken ändras med rörelse och läge. Smärta vid ansträngning som inte går att återskapa i undersökningen pekar bort från nacken. Då ska patienten till läkare.",
+   "kalla": "Jasmines lathund 1.-Cervikal.pdf, s. 1 (Smärta)"
+  },
+  {
+   "id": "huvudvark-temporal",
+   "q": "Huvudvärk temporalt. Vilken del av nacken misstänker du?",
+   "a": "Övre nacklederna och nackrosetten. Nedre facettled ger mer lokal smärta.",
+   "varfor": "Styr att du undersöker övre nacken först.",
+   "las": "Problem i övre nacklederna ger ofta huvudvärk över tinningen, samma område som nackrosetten. En facettled i nedre nacken beskrivs oftare som lokal smärta. Därför undersöker du övre nacken med hög nick, rotation i flexion och palpation av nackrosetten. Fynd där motiverar C0- och C1-behandling och DCF-träning.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Rotation övre-nedre cervikal (sista stycket)"
+  },
+  {
+   "id": "cervikogen-spanning",
+   "q": "Ensidig huvudvärk som ökar med nackrörelse. Cervikogen eller spänningshuvudvärk?",
+   "a": "Cervikogen. Spänningshuvudvärk är bilateral som ett pannband.",
+   "varfor": "Så diffar du bort spänningshuvudvärk.",
+   "las": "Cervikogen huvudvärk är refererad smärta från nackens strukturer och hänger ihop med nackrörelser och hållning. Spänningshuvudvärk sitter oftast på båda sidor som ett band och är inte kopplad till nackens rörelse. Migrän kommer i attacker med illamående och ljuskänslighet. Fynd i övre nacken som nedsatt rörlighet och öm nackrosett stärker cervikogen.",
+   "kalla": "Jonatans lathund Nacke (cervikal).docx, Diagnoser: huvudvärk och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 2 (Refererad smärta (huvudvärk))"
+  },
+  {
+   "id": "kake-gap",
+   "q": "Käke: normalt gap?",
+   "a": "3 egna fingrar.",
+   "varfor": "Mindre gap pekar mot käkledsdysfunktion.",
+   "las": "Käken undersöks som närliggande led vid nackbesvär. Patienten ska kunna få in tre av sina egna fingrar i gapet. Palpera käkleden under gapningen och känn efter klick. Mindre gap eller asymmetri pekar mot TMD.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling cervikal VT24.docx, avsnitt Inspektion i rörelse/ funktionella test (sittande)"
+  },
+  {
+   "id": "kake-gapa",
+   "q": "Patienten kan inte gapa, disken ligger framför caput. Behandling?",
+   "a": "Traktion och ventralglid.",
+   "varfor": "Behandlingen följer diskens läge.",
+   "las": "När disken hamnat framför caput mandibulae blockerar den gapningen. Traktion ger utrymme och ventralglid för caput fram så disken kommer på plats. Klickljud tidigt i gapet kan betyda att disken hoppar på plats. Säg vilket fynd du utgår från innan du säger behandlingen.",
+   "kalla": "Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 37–38"
+  }
+ ],
+ "fall": [
+  {
+   "id": "cerv-1",
+   "text": "Man 47 år, elektriker. Tränar inte. Nackstelhet sedan några månader, inget trauma. Ensidig nacksmärta som börjat stråla ut mot höger axel och överarm och vidare i underarmen mot tummen. Extension av nacken provocerar och flexion lindrar. Besvären kommer vid arbete ovanför huvudet och statiskt arbete, han jobbar nu 50 %. Inga sjukdomar. Vid inspektion är huvudet lätt sidoböjt åt vänster och höger skuldra står lägre.",
+   "diagnos": "Cervikalt diskbråck C5–C6 med påverkan på C6-roten höger",
+   "facit": {
+    "struktur": "Disken C5–C6 som irriterar C6-roten höger. Eftersom smärtan strålar mot tummen (C6-dermatom) och han håller huvudet bort från smärtsidan",
+    "smarttyp": "Perifer neuropatisk (utstrålning till tummen i ett dermatom) + nociceptiv mekanisk (disken, ändras med läge)",
+    "patokin": "Kinesiopatologi: arbete ovan huvudet och statiskt arbete har belastat disken över tid. Sedan patokinesiologi: skyddshållning med sidoböjt huvud och sänkt skuldra",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Arbete ovanför huvudet",
+      "varfor": "Extension trånger foramen och belastar disken"
+     },
+     {
+      "fynd_i_fallet": "Statiskt arbete",
+      "varfor": "Långvarig belastning utan variation"
+     },
+     {
+      "fynd_i_fallet": "Tränar inte",
+      "varfor": "Sämre uthållighet i nackmuskulaturen"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Foraminal stenos / facettartros",
+      "diffa_bort_med": "47 år och ensidig rotbild på en nivå talar för disk. Testa kompression (ökar), traktion (lättar), retraktion (centraliserar)"
+     },
+     {
+      "diagnos": "Karpaltunnelsyndrom",
+      "diffa_bort_med": "Phalen, Tinel. Nacksmärta och nacktest som ändrar armsymtomen talar för nacken"
+     },
+     {
+      "diagnos": "RA",
+      "diffa_bort_med": "Ingen lång morgonstelhet eller sjukdomskänsla, besvären ändras med läge"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv rörelse sittande",
+      "test": "Ext, rot och lat.flex hö",
+      "varfor": "Ser om foramen-trängsel provocerar armen"
+     },
+     {
+      "steg": "Screening tester sittande",
+      "test": "Kompression, traktion, foramenförsnävning hö",
+      "varfor": "Diffar disk och nervrot"
+     },
+     {
+      "steg": "Screening tester sittande",
+      "test": "McKenzie retraktion × 10",
+      "varfor": "Centraliseras eller mer rörlighet → disk och behandling"
+     },
+     {
+      "steg": "Nervsträcktest",
+      "test": "ULTT medianus",
+      "varfor": "Nervens mekanosensitivitet"
+     },
+     {
+      "steg": "Neurologisk undersökning",
+      "test": "Sensibilitet C6, bicepsreflex och brachioradialisreflex, grov kraft biceps och handledsextension",
+      "varfor": "Bekräftar nivån C6"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Traktion",
+      "motivering": "Om traktion lättar → avlastar roten",
+      "dos": "20–30 s × 3",
+      "ki": "Röda flaggor, positivt säkerhetstest"
+     },
+     {
+      "atgard": "McKenzie retraktion",
+      "motivering": "Om den centraliserar",
+      "dos": "10 × 2, 5 ggr/dag",
+      "ki": "Avbryt om det strålar längre ut"
+     },
+     {
+      "atgard": "Styrka biceps och handledsextension, senare rodd och arbete över huvudet",
+      "motivering": "Om grov kraft C6 är nedsatt. Testa varje besök",
+      "dos": "2 × 10 lätt vikt 2–3 ggr/v → 3 × 10",
+      "ki": "Tilltagande svaghet → läkare"
+     },
+     {
+      "atgard": "Råd: variera, undvik långa statiska lägen och arbete ovan huvudet en period",
+      "motivering": "Provocerande faktorer i fallet",
+      "dos": "",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Extension provocerar och han är 47 år: lätt att säga stenos eller facett. Extension trånger foramen även vid diskbråck. Utstrålning till tummen på en sida = rotbild",
+     "Säg inte att neurologin är nedsatt: fallet säger bara utstrålning. Säg vad du testar och vad du förväntar dig",
+     "Prata kort: struktur, varför, gå vidare. Räkna inte upp alla diagnoser"
+    ]
+   },
+   "kalla": "Kursens patientfall: Fall 6 cervikalt diskbråck C6 (omskrivet)"
+  },
+  {
+   "id": "cerv-2",
+   "text": "Man 40 år, långtradarchaufför. Har sedan en månad besvär från nacken med smärta som strålar ut i vänster arm. Värre efter långa pass bakom ratten. Inget trauma. Inga andra sjukdomar.",
+   "diagnos": "Cervikalt diskbråck med rotpåverkan vänster (nivå avgörs av neurologin, t.ex. C6–C7 → C7)",
+   "facit": {
+    "struktur": "Disk med påverkan på en nervrot vänster. Nivån bestäms med dermatom, myotom och reflex (C7: långfinger, triceps, tricepsreflex)",
+    "smarttyp": "Perifer neuropatisk (utstrålning i arm) + nociceptiv mekanisk (disk)",
+    "patokin": "Kinesiopatologi: långvarigt statiskt sittande med vibrationer och framskjutet huvud belastar disken",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Långa pass bakom ratten",
+      "varfor": "Statiskt sittande, ofta protraherat huvud"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Facettled",
+      "diffa_bort_med": "Ingen neurologi vid facett. Foramen ger bara lokal smärta"
+     },
+     {
+      "diagnos": "TOS",
+      "diffa_bort_med": "Svikt costa 1, TOS-tester, inget dermatom"
+     },
+     {
+      "diagnos": "Hjärta (vänster arm)",
+      "diffa_bort_med": "Fråga om ansträngning. Symtomen ska ändras med nackens läge"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Screening tester sittande",
+      "test": "Kompression, traktion, foramenförsnävning",
+      "varfor": "Disk och rot"
+     },
+     {
+      "steg": "Screening tester sittande",
+      "test": "Retraktion × 10",
+      "varfor": "Centralisering"
+     },
+     {
+      "steg": "Nervsträcktest",
+      "test": "ULTT medianus och radialis",
+      "varfor": "Nervpåverkan"
+     },
+     {
+      "steg": "Neurologisk undersökning",
+      "test": "Sensibilitet C5–Th1, reflexer biceps/brachioradialis/triceps, grov kraft",
+      "varfor": "Bestämmer nivå"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Traktion",
+      "motivering": "Om traktion lättar",
+      "dos": "Grad 1–2",
+      "ki": "Röda flaggor"
+     },
+     {
+      "atgard": "McKenzie retraktion",
+      "motivering": "Om centralisering",
+      "dos": "10 × 2, 5 ggr/dag",
+      "ki": "Avbryt vid perifiering"
+     },
+     {
+      "atgard": "Råd: pauser, nackstöd, avlasta armen, undvik tunga lyft",
+      "motivering": "Statiskt sittande i fallet",
+      "dos": "",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Bestäm inte nivån innan neurologin är gjord",
+     "Vänster arm: nämn hjärtat kort",
+     "Gissa inte nivå från arbetet"
+    ]
+   },
+   "kalla": "Kursens patientfall: Neurologisk cervikal (tenta-fallet), anamnesen utbyggd"
+  },
+  {
+   "id": "cerv-3",
+   "text": "Man 64 år, pensionerad snickare. Har i flera år känt sig stel i nacken, värst på morgonen en kort stund. Senaste halvåret domningar i båda händerna och ibland i höger tumme när han tittar upp eller backar bilen. Det gör inte särskilt ont. Han går stadigt och har inga blåsbesvär.",
+   "diagnos": "Foraminal stenos / spondylos med nervrotspåverkan",
+   "facit": {
+    "struktur": "Förträngda foramina av degenerativa förändringar (osteofyter, facett- och uncovertebralledsartros) som påverkar nervrötter",
+    "smarttyp": "Nociceptiv mekanisk (leder) + perifer neuropatisk (domningar)",
+    "patokin": "Kinesiopatologi: åldersrelaterad belastning över lång tid. Patokinesiologi: stelhet i extension och rotation",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "64 år",
+      "varfor": "Spondylos är vanligt efter 50"
+     },
+     {
+      "fynd_i_fallet": "Snickare i många år",
+      "varfor": "Arbete ovan huvudet och tunga lyft belastar nacken"
+     },
+     {
+      "fynd_i_fallet": "Titta upp, backa bilen",
+      "varfor": "Extension och rotation trånger foramen"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Diskbråck",
+      "diffa_bort_med": "Smygande över år, bilateralt, lite smärta, ingen host/nys talar för stenos. Retraktion centraliserar inte"
+     },
+     {
+      "diagnos": "Myelopati",
+      "diffa_bort_med": "Gång och blåsa normala i fallet. Fråga om klumpiga händer, testa reflexer i ben → remiss om positivt"
+     },
+     {
+      "diagnos": "Karpaltunnel bilateralt",
+      "diffa_bort_med": "Phalen, Tinel. Symtom vid nackrörelse talar för nacken"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv rörelse sittande",
+      "test": "Ext och rot",
+      "varfor": "Stelhet, hårt endfeel"
+     },
+     {
+      "steg": "Screening tester sittande",
+      "test": "Foramenförsnävning bilateralt, traktion",
+      "varfor": "Rotpåverkan i foramen, lättar traktion?"
+     },
+     {
+      "steg": "Neurologisk undersökning",
+      "test": "Sensibilitet, reflexer, kraft bilateralt",
+      "varfor": "Bortfall och nivå"
+     },
+     {
+      "steg": "Nedre cervikal: rörlighet och ledspel",
+      "test": "Lipstick, kopplad rörelse",
+      "varfor": "Hypomobila segment"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Traktion",
+      "motivering": "Om traktion lättar",
+      "dos": "Grad 1–2 smärta/symtom, grad 3 rörlighet",
+      "ki": "Röda flaggor, myelopati"
+     },
+     {
+      "atgard": "Segmentell mobilisering i flexion, rörlighetsträning",
+      "motivering": "Stela segment",
+      "dos": "Grad 3, retesta",
+      "ki": "Inga ytterlägen i extension som ger armsymtom"
+     },
+     {
+      "atgard": "Hållning och DCF, styrketräning",
+      "motivering": "Avlastar och bibehåller funktion",
+      "dos": "Dagligen",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säg inte diskbråck bara för att det domnar: ålder, debut och bilateralt talar för stenos",
+     "Glöm inte myelopatifrågan vid bilaterala symtom"
+    ]
+   },
+   "kalla": "Egen konstruktion (för förväxlingen disk vs stenos)"
+  },
+  {
+   "id": "cerv-4",
+   "text": "Man 25 år, supporttekniker på callcenter. Besväras av huvudvärk som han upplever hänger ihop med nackbesvär. Huvudvärken förvärras av långvarigt sittande framför datorn. Vid inspektion har han protraherat huvud och skuldror, framför allt i sittande. Undersökningen visar nedsatt flexion i övre cervikalen och nedsatt funktion i de djupa cervikala flexorerna.",
+   "diagnos": "Cervikogen huvudvärk (övre cervikal dysfunktion)",
+   "facit": {
+    "struktur": "Övre nackleder C0–C1 och nackrosetten. Eftersom övre cervikal flexion är nedsatt och huvudvärken hänger ihop med nacken",
+    "smarttyp": "Nociceptiv mekanisk (leder) + ischemisk (spända muskler), refererad till huvudet",
+    "patokin": "Kinesiopatologi: protraherat huvud vid dator ger extension i övre nacken, stel nackrosett och svaga djupa flexorer",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Långvarigt sittande vid dator",
+      "varfor": "Statisk belastning i protraherat läge"
+     },
+     {
+      "fynd_i_fallet": "Protraherat huvud och skuldror",
+      "varfor": "Övre nacken i extension, nackrosetten blir stel"
+     },
+     {
+      "fynd_i_fallet": "Svaga djupa nackflexorer",
+      "varfor": "Sämre stöd, ytliga muskler överbelastas"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Spänningshuvudvärk / migrän",
+      "diffa_bort_med": "Anamnes: koppling till nacke och hållning, nedsatt övre cervikal rörlighet"
+     },
+     {
+      "diagnos": "Nervrotspåverkan",
+      "diffa_bort_med": "Foramen, kompression och nervsträcktest negativa"
+     },
+     {
+      "diagnos": "Käkled",
+      "diffa_bort_med": "Gap, lateral förskjutning, protrusion"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv rörelse sittande",
+      "test": "Hög nick, C1-rotation i max flexion",
+      "varfor": "Var i övre nacken"
+     },
+     {
+      "steg": "Övre cervikal: rörlighet och ledspel",
+      "test": "C0 flex/ext, traktion C0–C1",
+      "varfor": "Bekräftar stelt segment"
+     },
+     {
+      "steg": "Neuromuskulär kontroll",
+      "test": "CCFT, skulderstabilisering, längd nackrosett, levator, pectoralis",
+      "varfor": "Bidragande muskelfynd"
+     },
+     {
+      "steg": "Palpation och triggerpunkter",
+      "test": "Nackrosett, linea nuchae",
+      "varfor": "Återskapar huvudvärken?"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Glid C0 i flexion (kondylerna dorsalt) / traktion C0",
+      "motivering": "Nedsatt C0-flexion",
+      "dos": "Grad 3, retesta",
+      "ki": "Säkerhetstest vid trauma/RA, röda flaggor"
+     },
+     {
+      "atgard": "CCFT-träning",
+      "motivering": "Nedsatt DCF",
+      "dos": "10 s × 10, 2 ggr/dag",
+      "ki": ""
+     },
+     {
+      "atgard": "Hållningsträning sittande",
+      "motivering": "Protraherat huvud",
+      "dos": "10 s varje kvart",
+      "ki": ""
+     },
+     {
+      "atgard": "Töjning pectoralis och nackrosett, rodd",
+      "motivering": "Om de är strama / nedsatt scapulakontroll",
+      "dos": "KAT, 2–3 × 10",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säkerhetstester behövs inte utan trauma eller RA, men säg varför du hoppar över dem",
+     "Mobilisera bara om du hittat ett stelt segment"
+    ]
+   },
+   "kalla": "Kursens patientfall: Cervikogen huvudvärk"
+  },
+  {
+   "id": "cerv-5",
+   "text": "Kvinna 55 år som putsat husets fönster en helg och vaknat måndag morgon med nackstelhet och svårt att räta upp nacken. En vecka senare viss förbättring, men fortfarande smärta och begränsning vid bakåtböjning av huvudet. När hon ska backa bilen smärtar det på höger sida i nacken. Vid inspektion ses ökad thorakalkyfos och buffalo hump. Nedsatt ledspel C7.",
+   "diagnos": "Segmentell hypomobilitet / facettledsdysfunktion C7–Th1",
+   "facit": {
+    "struktur": "Facettleden C7–Th1 (nedsatt ledspel C7) och spända muskler (trapezius, levator)",
+    "smarttyp": "Nociceptiv mekanisk (led) + ischemisk (muskler)",
+    "patokin": "Kinesiopatologi: upprepad extension och rotation vid fönsterputs överbelastade segmentet. Kyfosen gör att CTÖ får ta mer extension",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Fönsterputs en helg",
+      "varfor": "Ovan arbete i extension och rotation"
+     },
+     {
+      "fynd_i_fallet": "Ökad thorakal kyfos och buffalo hump",
+      "varfor": "Stel övergång, mer belastning på CTÖ"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Diskbråck",
+      "diffa_bort_med": "Ingen utstrålning, foramen och nervsträcktest negativa"
+     },
+     {
+      "diagnos": "Thorakalt ursprung",
+      "diffa_bort_med": "Diff-test cervikal–thorakal"
+     },
+     {
+      "diagnos": "Muskulärt",
+      "diffa_bort_med": "Lyft axlarna vid rotation: ingen skillnad → led"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv rörelse sittande",
+      "test": "Lokalisationstest extension och rotation, diff cervikal–thorakal",
+      "varfor": "Nivå"
+     },
+     {
+      "steg": "Screening tester sittande",
+      "test": "Foramenförsnävning, nervsträcktest",
+      "varfor": "Utesluter nerv"
+     },
+     {
+      "steg": "Nedre cervikal: rörlighet och ledspel",
+      "test": "Lipstick C3–Th4, tumtest C7–Th4, Mulligan",
+      "varfor": "Bekräftar C7"
+     },
+     {
+      "steg": "Palpation och triggerpunkter",
+      "test": "C7 interspinalt, trapezius, levator",
+      "varfor": "Öm nivå och muskler"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Segmentell glid/lipstick i extension C7",
+      "motivering": "Nedsatt ledspel C7",
+      "dos": "Grad 2–3, retesta",
+      "ki": "Röda flaggor"
+     },
+     {
+      "atgard": "Mulligan MWM rotation hö / Jull CTÖ",
+      "motivering": "Smärta vid rotation hö",
+      "dos": "10 ggr",
+      "ki": "Smärtfritt"
+     },
+     {
+      "atgard": "McKenzie retraktion + extension",
+      "motivering": "Bibehålla rörligheten",
+      "dos": "10 × 2 flera ggr/dag",
+      "ki": ""
+     },
+     {
+      "atgard": "TrP och töjning trapezius, levator, hållning och DCF",
+      "motivering": "Spända muskler, kyfos",
+      "dos": "KAT, 10 s × 10",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "55 år och extension gör ont betyder inte stenos: ingen armsymtom",
+     "Behandla leden bara för att ledspelet är nedsatt, säg det"
+    ]
+   },
+   "kalla": "Kursens patientfall: Led-muskel cervikalt (putsat fönster)"
+  }
+ ]
+}

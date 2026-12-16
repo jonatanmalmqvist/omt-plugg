@@ -1,0 +1,2089 @@
+{
+ "id": "lumbal",
+ "namn": "Ländrygg (lumbal)",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "3.-Lumbal.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Aktuella besvär, debut, förlopp och duration",
+     "varfor": "Akut vid lyft eller vridning eller smygande"
+    },
+    {
+     "vad": "Utbredning, även i ben",
+     "varfor": "Utstrålning nedanför knät talar för nerv"
+    },
+    {
+     "vad": "Dygnsvariation, smärtkaraktär och smärtskattning",
+     "varfor": "Mekaniskt eller inflammatoriskt"
+    },
+    {
+     "vad": "Provokation, avlastning och smärtande riktning, vad förbättrar och försämrar",
+     "varfor": "Visar vilka rörelser du ska testa"
+    },
+    {
+     "vad": "Tidigare behandling, röntgen, medicinering och andra sjukdomar (RA, cancer)",
+     "varfor": "Vad har hjälpt och kända fynd"
+    },
+    {
+     "vad": "Röda flaggor (nattlig smärta, ålder, känselbortfall) och gula flaggor",
+     "varfor": "Utesluta allvarlig sjukdom och se psykosociala faktorer"
+    },
+    {
+     "vad": "Kvinna: förlossningar, efterkontroll, urininkontinens",
+     "varfor": "Bäcken och bäckenbotten"
+    },
+    {
+     "vad": "Patientens mål och förväntningar",
+     "varfor": "Styr behandlingen"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "3.-Lumbal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Fötter, knän, rotation av benen och glutealveck",
+     "varfor": "Belastning och asymmetri"
+    },
+    {
+     "vad": "Iliums position och nivåskillnad crista (testa brett stående)",
+     "varfor": "Balans abduktorer–adduktorer"
+    },
+    {
+     "vad": "Antalgisk hållning eller shift, hypo- eller hypertrofi",
+     "varfor": "Skyddshållning och nervpåverkan (extensor digitorum brevis L5)"
+    },
+    {
+     "vad": "Hudveck och hinge, skolios",
+     "varfor": "Var rörelsen tar vägen"
+    },
+    {
+     "vad": "Ryggens kurvatur, bålens muskulatur, navelns position och lodlinje",
+     "varfor": "Hållning som belastar ländryggen"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i rörelse, funktionella test",
+   "kalla": "3.-Lumbal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Patientens besvärsrörelse och av-/påklädning",
+     "varfor": "Återskapar besväret"
+    },
+    {
+     "vad": "Axelflexion och kontroll av lumballordos",
+     "varfor": "Stram latissimus, teres major eller nervsystem?"
+    },
+    {
+     "vad": "Huksittande, nedsittning på stol, knäböj och utfallssteg framåt",
+     "varfor": "Rörlighet och kontroll"
+    },
+    {
+     "vad": "Small knee bend, pricktest/Trendelenburg",
+     "varfor": "Gluteus medius"
+    },
+    {
+     "vad": "Balanstest (SOLEC)",
+     "varfor": "Balans"
+    },
+    {
+     "vad": "Knäböj (L3–L4), hälgång (L4–L5) och tågång (S1–S2)",
+     "varfor": "Screening av myotom"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv rörlighet",
+   "kalla": "3.-Lumbal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Flexion (70 grader): uttag i höft kontra lumbal, ta upp huvudet om det stramar i benet",
+     "varfor": "Släpper smärtan = nerv"
+    },
+    {
+     "vad": "Extension",
+     "varfor": "Hinge, stela segment och var det smärtar"
+    },
+    {
+     "vad": "Lateral flexion",
+     "varfor": "Sidoskillnad och smärta"
+    },
+    {
+     "vad": "Rotation mot britsen",
+     "varfor": "Asymmetri och smärta"
+    }
+   ]
+  },
+  {
+   "steg": "Screening tester",
+   "kalla": "3.-Lumbal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Foramenförsnävning: extension, lateral flexion och rotation åt samma sida, litet uttag",
+     "varfor": "Bensmärta = nervrot"
+    },
+    {
+     "vad": "Dunk-test",
+     "varfor": "Smärta = disk"
+    },
+    {
+     "vad": "Provtraktion lumbalt i stående, även segmentellt i flexion och extension",
+     "varfor": "Lättar = disk"
+    },
+    {
+     "vad": "Biering-Sørensens test",
+     "varfor": "Uthållighet i ryggens extensorer"
+    }
+   ]
+  },
+  {
+   "steg": "Gloeck: differentiering och nivå",
+   "kalla": "3.-Lumbal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Gloeck screening höft–SIL–lumbal: avlasta tuber ischii, SIL och lumbal (L1–L2)",
+     "varfor": "Där smärtan lättar sitter troligen problemet"
+    },
+    {
+     "vad": "Segmentell smärtprovokation i flexion, kaudalt ifrån (L5 och uppåt)",
+     "varfor": "Hittar smärtande segment"
+    },
+    {
+     "vad": "Segmentell smärtprovokation i extension, kranialt ifrån",
+     "varfor": "Hittar smärtande segment"
+    }
+   ]
+  },
+  {
+   "steg": "Sittande: SLUMP och rörelsekontroll",
+   "kalla": "3.-Lumbal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Inspektion: var läggs lordosen, högt eller lågt?",
+     "varfor": "Hur ryggen belastas i sittande"
+    },
+    {
+     "vad": "Aktiv rotation",
+     "varfor": "Rörlighet med fixerat bäcken"
+    },
+    {
+     "vad": "SLUMP test",
+     "varfor": "Nervens mekanosensitivitet"
+    },
+    {
+     "vad": "Rörelsekontrolltester: iliopsoas inner range, single knee extension och double knee extension",
+     "varfor": "Okontrollerad rotation eller flexion"
+    }
+   ]
+  },
+  {
+   "steg": "Höft, Patricks och SIL",
+   "kalla": "3.-Lumbal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Höftundersökning: rörlighet, styrka och längd",
+     "varfor": "Utesluta höften"
+    },
+    {
+     "vad": "Modifierad Patricks test",
+     "varfor": "Diffar ländrygg, bäcken och höft"
+    },
+    {
+     "vad": "SIL-undersökning",
+     "varfor": "Utesluta SIL"
+    }
+   ]
+  },
+  {
+   "steg": "Neurologisk undersökning",
+   "kalla": "3.-Lumbal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Straight leg raise (SLR) 50–100 grader",
+     "varfor": "Smärta nedanför knät → n. ischiadicus. SIL-smärta försvinner vid dubbelt benlyft"
+    },
+    {
+     "vad": "Sensibilitet",
+     "varfor": "Dermatom visar nivå"
+    },
+    {
+     "vad": "Reflexer: patellarreflex (L4) och akillesreflex (S1), ev. Babinski",
+     "varfor": "Nedsatt reflex visar nivå, klonus → övre motorneuron"
+    },
+    {
+     "vad": "Grovkraft: höftflexion (L2), knäextension (L3–4), dorsalflexion (L4), EHL (L5), eversion (S1), knäflexion (S1–S2)",
+     "varfor": "Myotom visar nivå"
+    }
+   ]
+  },
+  {
+   "steg": "Magmuskler och rörelsekontroll",
+   "kalla": "3.-Lumbal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Kontraktion bålmuskler: rekryteringsmönster",
+     "varfor": "Spänns bara rectus abdominis eller även obliquerna och transversus?"
+    },
+    {
+     "vad": "Övre magmuskler: curl-up (Kendall 5–10 p)",
+     "varfor": "Styrka"
+    },
+    {
+     "vad": "Nedre magmuskler: sänk raka ben från 90 grader (Kendall)",
+     "varfor": "Förmåga att hålla ländryggen i britsen"
+    },
+    {
+     "vad": "Rotation: sit-up med axel mot motsatt knä",
+     "varfor": "Obliquus externus och internus"
+    },
+    {
+     "vad": "Stabilisera lumbal från 90/90: doppa häl och smyg ut ben",
+     "varfor": "Kontroll av svanken"
+    },
+    {
+     "vad": "Active straight leg raising",
+     "varfor": "Okontrollerad rotation"
+    }
+   ]
+  },
+  {
+   "steg": "Muskulär längd och styrka höft",
+   "kalla": "3.-Lumbal.pdf s. 6",
+   "punkter": [
+    {
+     "vad": "Thomas test: TFL, iliopsoas och rectus femoris",
+     "varfor": "Strama höftflexorer"
+    },
+    {
+     "vad": "Hamstrings, adduktorer långa och korta, piriformis och djupa sätesmuskulaturen",
+     "varfor": "Längd"
+    },
+    {
+     "vad": "Styrka gluteus medius/minimus och adduktorer i sidliggande",
+     "varfor": "Bäckenkontroll"
+    }
+   ]
+  },
+  {
+   "steg": "Neurodynamiska test sidliggande",
+   "kalla": "3.-Lumbal.pdf s. 6",
+   "punkter": [
+    {
+     "vad": "N. femoralis-test: undre benet, flekterad rygg och nacke, diffa genom att släppa nackflexionen",
+     "varfor": "Övre lumbala rötter"
+    }
+   ]
+  },
+  {
+   "steg": "Passiv specifik rörlighet, provtraktion",
+   "kalla": "3.-Lumbal.pdf s. 6",
+   "punkter": [
+    {
+     "vad": "Flexion och extension",
+     "varfor": "Vanligen mer flexion i L4–L5 och mer extension i L5–S1"
+    },
+    {
+     "vad": "Rotation och lateral flexion, palpera interspinalt",
+     "varfor": "Hittar stelt eller hypermobilt segment"
+    },
+    {
+     "vad": "Kopplad rörlighet i extension",
+     "varfor": "Facettledens rörlighet"
+    },
+    {
+     "vad": "Provtraktion segmentellt L5-segmentet",
+     "varfor": "Provbehandling"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstester, difftester magliggande",
+   "kalla": "3.-Lumbal.pdf s. 7",
+   "punkter": [
+    {
+     "vad": "Menells 3-stegstest",
+     "varfor": "Diffar höftled, SIL och ländrygg"
+    },
+    {
+     "vad": "Ledspelstest facettled med handlov och med kil",
+     "varfor": "Svikt och smärta per segment"
+    },
+    {
+     "vad": "Provokationstest i rotation",
+     "varfor": "Smärta och rörlighet per segment"
+    }
+   ]
+  },
+  {
+   "steg": "Muskelfunktion, motorisk kontroll",
+   "kalla": "3.-Lumbal.pdf s. 7",
+   "punkter": [
+    {
+     "vad": "Multifidus lift test",
+     "varfor": "Aktivering och timing av hamstrings, gluteus maximus och transversospinalis"
+    },
+    {
+     "vad": "Magliggande knäflexion: kontrollera bäckentippning",
+     "varfor": "Styvhet rectus femoris och TFL kontra bukmuskler"
+    },
+    {
+     "vad": "Rocking backward och forward i fyrfota",
+     "varfor": "Okontrollerad flexion respektive extension"
+    },
+    {
+     "vad": "Höftextension och armflexion",
+     "varfor": "Kontroll av ländryggen"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation och triggerpunkter",
+   "kalla": "3.-Lumbal.pdf s. 7",
+   "punkter": [
+    {
+     "vad": "Transversospinalis, erector spinae och quadratus lumborum",
+     "varfor": "Öm muskel eller TrP"
+    },
+    {
+     "vad": "Iliopsoas och rectus abdominis",
+     "varfor": "Öm muskel eller TrP"
+    },
+    {
+     "vad": "Gluteer, piriformis och tensor fasciae latae",
+     "varfor": "Refererad smärta mot bäcken och ben"
+    },
+    {
+     "vad": "N. ischiadicus och bowstringtest",
+     "varfor": "Öm nerv"
+    },
+    {
+     "vad": "Hud och underhud (Kiblers test)",
+     "varfor": "Ändrad vävnad över nivån"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Lumbalt diskbråck med rotpåverkan (oftast L5 eller S1)",
+   "kanns_igen_pa": [
+    "Akut debut vid lyft eller framåtböjning",
+    "Utstrålning nedanför knät",
+    "Ont vid hosta, nys och sittande",
+    "Domning eller svaghet i ett dermatom/myotom",
+    "Antalgisk deviation",
+    "30–50 år"
+   ],
+   "struktur": "Disk (nucleus tränger ut genom annulus) som irriterar eller trycker på nervroten. Oftast L4–L5 (L5-roten) eller L5–S1 (S1-roten)",
+   "smarttyp": "Nociceptiv mekanisk och inflammatorisk från disken eftersom smärtan beror på belastning och debuten är akut. Neuropatisk från nervroten eftersom den strålar distinkt nedanför knät med känsel- eller kraftbortfall. Ev. nociceptiv ischemisk i skyddsspända muskler",
+   "patokin": "Patokinesiologi: diskbråcket ger smärtan och skyddsmönstret (deviation, utplanad lordos, undviker flexion)",
+   "bidragande_leta_efter": [
+    "Tunga lyft eller lyft med vridning",
+    "Långvarigt sittande",
+    "Tidigare ryggskott",
+    "Låg fysisk aktivitet och svag bål",
+    "Rökning, övervikt"
+   ],
+   "diff": [
+    {
+     "diagnos": "Diskogen smärta utan rotpåverkan",
+     "skiljer_sig": "Ingen utstrålning nedanför knät, ingen neurologi",
+     "diffa_bort_med": "Neurologisk undersökning UA, SLR negativt"
+    },
+    {
+     "diagnos": "Spinal stenos",
+     "skiljer_sig": "Äldre, smygande, värre av gå/stå, bättre sittande och framåtböjd, ofta bilateralt",
+     "diffa_bort_med": "Ålder och debut i anamnesen. Flexion lindrar vid stenos men provocerar vid disk"
+    },
+    {
+     "diagnos": "Facettled / foraminal förträngning",
+     "skiljer_sig": "Ont i extension och rotation, 1–2 riktningar, sällan nedanför knät",
+     "diffa_bort_med": "Dunk-test negativt, provokation i rotation positiv, ingen neurologi"
+    },
+    {
+     "diagnos": "SIL-smärta",
+     "skiljer_sig": "Smärta över SIL, inte nedanför knät",
+     "diffa_bort_med": "Gloeck, Mennell, SIL-provokationstest (2 av 4)"
+    },
+    {
+     "diagnos": "Myofasciell smärta (falsk ischias från gluteus minimus/piriformis)",
+     "skiljer_sig": "Ingen neurologi, triggerpunkt återskapar smärtan",
+     "diffa_bort_med": "Palpation av TrP, neurologi UA"
+    },
+    {
+     "diagnos": "Cauda equina",
+     "skiljer_sig": "Blås-/tarmrubbning, sadelanestesi, bilateralt",
+     "diffa_bort_med": "Fråga aktivt i anamnesen. Ja = akut remiss"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Deviation och lordos",
+     "positivt_betyder": "Antalgisk shift = skydd av nervroten"
+    },
+    {
+     "steg": "Inspektion i rörelse, funktionella test",
+     "test": "Hälgång och tågång",
+     "positivt_betyder": "Klarar inte häl = L4–L5. Klarar inte tå = S1–S2"
+    },
+    {
+     "steg": "Aktiv rörlighet",
+     "test": "Flexion och upprepad extension",
+     "positivt_betyder": "Ont i flera riktningar = disk. Centraliseras = McKenzie"
+    },
+    {
+     "steg": "Screening tester",
+     "test": "Dunk-test, provtraktion, foramenförsnävning",
+     "positivt_betyder": "Dunk ont = disk. Traktion lättar = disk med nervpåverkan. Foramen ger utstrålning = nervrot"
+    },
+    {
+     "steg": "Neurologisk undersökning",
+     "test": "SLR/SLUMP, sensibilitet, grovkraft, reflexer",
+     "positivt_betyder": "Bestämmer rotnivån, t.ex. svag EHL = L5, svag eversion och nedsatt akillesreflex = S1"
+    },
+    {
+     "steg": "Passiv specifik rörlighet, provtraktion",
+     "test": "Generell passiv rörlighet sidliggande",
+     "positivt_betyder": "Passiv större och mindre ont än aktiv = disk"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information, råd och regim",
+     "motivering": "Akut disk med nervpåverkan: lugna och styra belastning",
+     "dos": "Vila i viloläge (sidligg med böjda ben, ryggligg med benen på stol) 10 min då och då. Korta promenader. Undvik tunga lyft, vridning och långt sittande",
+     "ki": "Röda flaggor eller cauda equina = remiss"
+    },
+    {
+     "atgard": "McKenzie-extension magliggande",
+     "motivering": "Utstrålningen minskar eller centraliseras vid upprepad extension",
+     "dos": "10 + 10 ggr",
+     "ki": "Periferiseras smärtan: sluta"
+    },
+    {
+     "atgard": "Traktion lumbalt (ryggligg med band, stående på brits eller sidligg L5)",
+     "motivering": "Provtraktion eller foramenförsnävning lättar = minskar tryck på nervroten",
+     "dos": "Viloläge, drag ca 10 s och vila, ca 15 min. Grad 1 smärta, 2 slack, 3 rörlighet",
+     "ki": "Akut diskbråck: vänta 1–2 veckor (risk för svullnad). Inte för facettled"
+    },
+    {
+     "atgard": "Neurodynamisk behandling",
+     "motivering": "SLR/SLUMP positivt",
+     "dos": "Level 0 lagring → level 1 LESS-MORE → level 2 glidning i SLUMP. Låg dos",
+     "ki": "Får inte göra ont. Känsligt nervsystem: börja med lagring"
+    },
+    {
+     "atgard": "Triggerpunktsbehandling QL, erector spinae, multifidi",
+     "motivering": "Skyddsspänning och ömma muskler vid palpation",
+     "dos": "Tryck till smärtgräns, håll 30–90 s tills den släpper, 1–3 ggr",
+     "ki": "Muskeln skyddar nervroten, gå varsamt"
+    },
+    {
+     "atgard": "Senare: aktivering TS, bål och stabilitet",
+     "motivering": "När smärtan minskat och om muskeltest visar svaghet",
+     "dos": "Kvalitet före last",
+     "ki": "Inte rörelsekontrollträning i akut skede"
+    },
+    {
+     "atgard": "Uppföljning",
+     "motivering": "Utebliven förbättring",
+     "dos": "Inte bättre efter 3–6–9 mån eller progredierande bortfall: läkare och MR",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Diskogen ländryggssmärta utan rotpåverkan",
+   "kanns_igen_pa": [
+    "Belastningsberoende, ökar ju mer man belastar",
+    "Fri i liggande",
+    "Ont i många riktningar (flex och ext)",
+    "Ont vid sittande, hosta/nys",
+    "Ingen utstrålning nedanför knät"
+   ],
+   "struktur": "Intervertebraldisk (annulus) utan nervrotspåverkan",
+   "smarttyp": "Nociceptiv mekanisk eftersom den beror på belastning och position. Ev. inflammatorisk i akut skede",
+   "patokin": "Patokinesiologi: diskens smärta styr rörelsemönstret (undviker flexion och sittande). Kan bli kinesiopatologi om flexion med last upprepas",
+   "bidragande_leta_efter": [
+    "Långvarigt sittande",
+    "Lyft med rundad rygg",
+    "Svag bål",
+    "Låg fysisk aktivitet"
+   ],
+   "diff": [
+    {
+     "diagnos": "Diskbråck med rotpåverkan",
+     "skiljer_sig": "Utstrålning nedanför knät, neurologi",
+     "diffa_bort_med": "SLR, sensibilitet, grovkraft, reflexer UA"
+    },
+    {
+     "diagnos": "Facettled",
+     "skiljer_sig": "1–2 riktningar, ext + rot, igångsättningsvärk",
+     "diffa_bort_med": "Dunk negativt, rotationsprovokation positiv, passiv = aktiv"
+    },
+    {
+     "diagnos": "Myofasciell smärta",
+     "skiljer_sig": "Ont isometriskt och vid töjning",
+     "diffa_bort_med": "TrP-palpation, muskeltest"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv rörlighet",
+     "test": "Alla riktningar",
+     "positivt_betyder": "Ont i både flex och ext = disk"
+    },
+    {
+     "steg": "Screening tester",
+     "test": "Dunk-test och provtraktion",
+     "positivt_betyder": "Dunk ont och traktion lättar = disk"
+    },
+    {
+     "steg": "Passiv specifik rörlighet, provtraktion",
+     "test": "Passiv jämfört med aktiv",
+     "positivt_betyder": "Passiv större och mindre ont = disk"
+    },
+    {
+     "steg": "Palpation och triggerpunkter",
+     "test": "Spinoser och interspinalt",
+     "positivt_betyder": "Mittlinjeömhet = disk"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion",
+     "motivering": "Provtraktion lättar",
+     "dos": "Drag ca 10 s, vila, ca 15 min",
+     "ki": "Akut skede: vänta 1–2 v"
+    },
+    {
+     "atgard": "McKenzie-extension",
+     "motivering": "Upprepad ext minskar smärtan",
+     "dos": "10 + 10 ggr",
+     "ki": "Sluta om det periferiseras"
+    },
+    {
+     "atgard": "Mulligan NAGs sittande",
+     "motivering": "Ont eller nedsatt aktiv flexion/extension",
+     "dos": "5–10 ggr, testa om. Hemma 5–10 ggr 1 gång/dag",
+     "ki": "Ska inte göra ont"
+    },
+    {
+     "atgard": "Bål och vävnadskonditionering",
+     "motivering": "Svaga buktester, multifidus lift nedsatt",
+     "dos": "Kvalitet före last, öka efter vad vävnaden tål",
+     "ki": "Osteoporos: undvik flexion + rotation med last"
+    }
+   ]
+  },
+  {
+   "namn": "Facettledsdysfunktion / segmentell dysfunktion (artrogen smärta)",
+   "kanns_igen_pa": [
+    "Ont i extension och/eller rotation åt ett håll (1–2 riktningar)",
+    "Unilateral lokal smärta, ev. mot säte men aldrig nedanför knät",
+    "Dov igångsättningsvärk, bättre efter aktivitet",
+    "Positionsberoende"
+   ],
+   "struktur": "Facettled (zygapofysealled) i ett eller några segment, ofta med segmentell hypomobilitet",
+   "smarttyp": "Nociceptiv mekanisk eftersom den provoceras i bestämda rörelser och lägen. Ev. nociceptiv inflammatorisk vid lokal irritation",
+   "patokin": "Oftast kinesiopatologi: stela segment eller dålig bålkontroll överbelastar leden. Patokinesiologi om leden själv ger smärtsam hämning",
+   "bidragande_leta_efter": [
+    "Upprepad extension och rotation (golf, idrott)",
+    "Ökad lordos",
+    "Hypomobila grannsegment",
+    "Svag bål/multifidi"
+   ],
+   "diff": [
+    {
+     "diagnos": "Disk",
+     "skiljer_sig": "Många riktningar, belastningsberoende, hosta/nys",
+     "diffa_bort_med": "Dunk negativt, passiv = aktiv rörlighet"
+    },
+    {
+     "diagnos": "Nervrot",
+     "skiljer_sig": "Utstrålning nedanför knät, neurologi",
+     "diffa_bort_med": "SLR, foramenförsnävning utan utstrålning, neurologi UA"
+    },
+    {
+     "diagnos": "SIL",
+     "skiljer_sig": "Smärta över SIL, enbensbelastning",
+     "diffa_bort_med": "Gloeck, Mennell, FABER med avlastning"
+    },
+    {
+     "diagnos": "Myofasciell (QL)",
+     "skiljer_sig": "Ont vid töjning och isometriskt, ont motsatt sida vid lat. flex",
+     "diffa_bort_med": "Palpation TrP, lat. flex samma sida ont = led"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv rörlighet",
+     "test": "Extension, lateral flexion, rotation",
+     "positivt_betyder": "Ont lat. flex samma sida = facett (stängs)"
+    },
+    {
+     "steg": "Gloeck: differentiering och nivå",
+     "test": "Gloeck segmentell provokation",
+     "positivt_betyder": "Hittar smärtande segment"
+    },
+    {
+     "steg": "Ledspelstester, difftester magliggande",
+     "test": "Segmentell rörlighet sidligg, springing med kil, provokation i rotation",
+     "positivt_betyder": "Stumt och ont segment = ledfynd som motiverar mobilisering"
+    },
+    {
+     "steg": "Palpation och triggerpunkter",
+     "test": "Paraspinal och interspinal ömhet",
+     "positivt_betyder": "Paraspinal större än mittlinje = facett"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Glidmobilisering med kil magliggande",
+     "motivering": "Stumt/ont segment i springing test",
+     "dos": "Kil på sacrum = L5–S1, på L5 = L4–L5. Håll 3–5 s, släpp lite, 1–2 min per segment. Avsluta med aktiv ext (eller katt-ko vid flex)",
+     "ki": "Grad 3: osteoporos, ledinflammation, hypermobilitet, mer smärta/spasm"
+    },
+    {
+     "atgard": "Mobilisering extension sidliggande (L1–L4 fig 30b, L5–S1 fig 31b)",
+     "motivering": "Ont/stelt i segmentell extension, stumt kopplat stopp",
+     "dos": "Grad 3 i kopplat läge, testa om efter",
+     "ki": "Som ovan"
+    },
+    {
+     "atgard": "Hemövningar aktiv rörlighet (flex, ext, rot)",
+     "motivering": "Behålla rörligheten mellan besöken",
+     "dos": "10–15 ggr, 2–3 ggr/dag",
+     "ki": "Osteoporos: undvik flex + rot med last"
+    },
+    {
+     "atgard": "Rörelsekontroll och aktivering TS",
+     "motivering": "Multifidus lift nedsatt, okontrollerad rotation (single knee ext, ASLR)",
+     "dos": "Kvalitet före last, öka hävarmen",
+     "ki": ""
+    },
+    {
+     "atgard": "TrP-behandling och töjning QL/glutei",
+     "motivering": "TrP eller stramhet vid palpation och längdtest",
+     "dos": "TrP 30–90 s, 1–3 ggr",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Bristande rörelsekontroll / hypermobilitet med segmentell överbelastning",
+   "kanns_igen_pa": [
+    "Smygande trötthetsvärk eller molande värk",
+    "Värre av långvarigt stående eller sittande",
+    "Bättre av lägesbyte",
+    "Hinge eller hudveck",
+    "Ung, ev. generellt överrörlig (Beighton)"
+   ],
+   "struktur": "Ett hypermobilt segment (hinge, ofta L5) eller överbelastade ytliga muskler och bakre strukturer när lokala stabiliserare inte bär",
+   "smarttyp": "Nociceptiv mekanisk eftersom värken kommer i ytterlägen och lättar vid lägesbyte. Ev. nociceptiv ischemisk i överarbetande muskler",
+   "patokin": "Kinesiopatologi: okontrollerad rörelse i ett segment ger överbelastning och smärta",
+   "bidragande_leta_efter": [
+    "Stående eller sittande arbete",
+    "Fysisk inaktivitet",
+    "Ökad lordos, hyperextenderade knän",
+    "Hypomobila grannsegment som skjuter rörelsen till ett segment",
+    "Stram rectus femoris/iliopsoas"
+   ],
+   "diff": [
+    {
+     "diagnos": "Facettled",
+     "skiljer_sig": "Tydlig smärtsam riktning",
+     "diffa_bort_med": "Gloeck och segmentella test utan tydlig smärta"
+    },
+    {
+     "diagnos": "Disk/nerv",
+     "skiljer_sig": "Utstrålning, ont i sittande, hosta",
+     "diffa_bort_med": "Dunk, SLR, foramenförsnävning UA"
+    },
+    {
+     "diagnos": "Inflammatorisk ryggsjukdom",
+     "skiljer_sig": "Morgonstelhet, nattsmärta",
+     "diffa_bort_med": "Anamnes"
+    },
+    {
+     "diagnos": "HSD/hEDS",
+     "skiljer_sig": "Smärta i många leder, sub-/luxationer, töjbar hud",
+     "diffa_bort_med": "Anamnes och Beighton"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Hudveck, lordos, knän",
+     "positivt_betyder": "Hinge visar var rörelsen tar vägen"
+    },
+    {
+     "steg": "Aktiv rörlighet",
+     "test": "Flex och ext",
+     "positivt_betyder": "Hinge, ojämnt utslag"
+    },
+    {
+     "steg": "Magmuskler och rörelsekontroll",
+     "test": "Rocking, knee extension, ASLR, multifidus lift, buktester",
+     "positivt_betyder": "Okontrollerad rörelse i bestämd riktning"
+    },
+    {
+     "steg": "Ledspelstester, difftester magliggande",
+     "test": "Segmentell rörlighet och springing",
+     "positivt_betyder": "Ökad rörlighet i hinge, nedsatt i grannsegment"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Rörelsekontrollträning",
+     "motivering": "Positiva rörelsekontrolltester",
+     "dos": "Rör armar/ben utan att länden följer. Öka hävarmen. Hypermobil: isometriskt",
+     "ki": "Inte vid akut diskbråck"
+    },
+    {
+     "atgard": "Aktivering TS och bål",
+     "motivering": "Multifidus lift nedsatt, låga buktester",
+     "dos": "3 × 10, 2 ggr/dag, stegra efter några veckor",
+     "ki": ""
+    },
+    {
+     "atgard": "Kilmobilisering av stela grannsegment",
+     "motivering": "Nedsatt svikt i springing ovan/under hinge",
+     "dos": "3–5 s håll, 1–2 min per segment",
+     "ki": "Mobilisera inte det hypermobila segmentet"
+    },
+    {
+     "atgard": "Töjning rectus femoris/iliopsoas",
+     "motivering": "Stram i Thomas test",
+     "dos": "Ska göra skönt ont",
+     "ki": "Hypermobil: försiktigt"
+    },
+    {
+     "atgard": "Ergonomi och information",
+     "motivering": "Stående/sittande arbete",
+     "dos": "Variera ställning, undvik ytterlägen",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Lumbal spinal stenos",
+   "kanns_igen_pa": [
+    "Över ca 48 år, smygande debut",
+    "Ben värre än rygg, ofta bilateralt",
+    "Ont vid gång och stående (neurogen claudicatio)",
+    "Lindras sittande och framåtböjd",
+    "Går bättre framåtböjd (t.ex. kundvagn)"
+   ],
+   "struktur": "Förträngd spinalkanal av degeneration: facettledshypertrofi, lig. flavum, diskbuktning, ev. spondylolistes",
+   "smarttyp": "Neuropatisk eftersom nervstrukturer trycks och ger bensmärta/domning. Nociceptiv mekanisk från degenererade leder",
+   "patokin": "Patokinesiologi: förträngningen gör att patienten undviker extension och går framåtböjd",
+   "bidragande_leta_efter": [
+    "Hög ålder",
+    "Låg aktivitet",
+    "Ökad lordos",
+    "Svag bål och höft"
+   ],
+   "diff": [
+    {
+     "diagnos": "Diskbråck med rotpåverkan",
+     "skiljer_sig": "Yngre, akut, ensidigt, värre sittande och vid hosta",
+     "diffa_bort_med": "Ålder, debut, sittande lindrar vid stenos"
+    },
+    {
+     "diagnos": "Vaskulär claudicatio",
+     "skiljer_sig": "Lindras av att bara stå still, inte av framåtböjning",
+     "diffa_bort_med": "Anamnes, pulsar",
+     "osaker": true
+    },
+    {
+     "diagnos": "Facettledsartros",
+     "skiljer_sig": "Lokal ryggsmärta utan bensymtom",
+     "diffa_bort_med": "Neurologi och SLR"
+    },
+    {
+     "diagnos": "Höftartros",
+     "skiljer_sig": "Ljumske, nedsatt höftrotation",
+     "diffa_bort_med": "Höftrörlighet, Gloeck"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv rörlighet",
+     "test": "Extension",
+     "positivt_betyder": "Ext provocerar bensymtom, flexion lindrar"
+    },
+    {
+     "steg": "Screening tester",
+     "test": "Foramenförsnävning, provtraktion",
+     "positivt_betyder": "Bensmärta vid försnävning, lättar i traktion"
+    },
+    {
+     "steg": "Neurologisk undersökning",
+     "test": "Sensibilitet, grovkraft, reflexer bilateralt",
+     "positivt_betyder": "Nedsatt beroende på rot"
+    },
+    {
+     "steg": "Passiv specifik rörlighet, provtraktion",
+     "test": "Segmentell rörlighet",
+     "positivt_betyder": "Stela segment"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information och gångträning",
+     "motivering": "Gång/stående provocerar, flexion lindrar",
+     "dos": "Korta promenader med pauser, gärna framåtlutad (cykel)",
+     "ki": "Progredierande neurologi: läkare"
+    },
+    {
+     "atgard": "Flexionsövningar och traktion",
+     "motivering": "Flexion och traktion lättar",
+     "dos": "Knä mot bröst, katt-ko 10–15 ggr 2–3 ggr/dag",
+     "ki": "",
+     "osaker": true
+    },
+    {
+     "atgard": "Kilmobilisering för flexion",
+     "motivering": "Stela segment i springing",
+     "dos": "Kudde under magen, kil, 1–2 min/segment",
+     "ki": "Osteoporos"
+    },
+    {
+     "atgard": "Bål- och höftstyrka",
+     "motivering": "Svaga buktester, pricktest",
+     "dos": "Gradvis",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Spondylolys / spondylolistes",
+   "kanns_igen_pa": [
+    "Ung idrottare med upprepad extension och rotation (gymnastik, hockey, alpint)",
+    "Belastningsrelaterad ländryggssmärta",
+    "Värre vid bakåtböjning",
+    "Syns inte på vanlig röntgen (MR/DT)"
+   ],
+   "struktur": "Stressfraktur i pars interarticularis (lys). Glider kotan fram = listes",
+   "smarttyp": "Nociceptiv mekanisk eftersom den provoceras av extension och last",
+   "patokin": "Kinesiopatologi: upprepad extension och rotation överbelastar pars",
+   "bidragande_leta_efter": [
+    "Idrott med extension + rotation",
+    "Snabb ökning av träningsmängd",
+    "Tillväxtålder",
+    "Svag bål"
+   ],
+   "diff": [
+    {
+     "diagnos": "Facettled",
+     "skiljer_sig": "Äldre, ingen idrottsbakgrund",
+     "diffa_bort_med": "Ålder och idrott i anamnes. Misstanke = remiss för bild"
+    },
+    {
+     "diagnos": "Disk",
+     "skiljer_sig": "Ont i flexion och sittande",
+     "diffa_bort_med": "Dunk, flexion"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Hinge/hudveck",
+     "positivt_betyder": "Glidning vid listes"
+    },
+    {
+     "steg": "Aktiv rörlighet",
+     "test": "Extension",
+     "positivt_betyder": "Smärta"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Avlastning från provocerande idrott och remiss för bild",
+     "motivering": "Misstänkt stressfraktur",
+     "dos": "",
+     "ki": "Ingen manuell mobilisering av segmentet"
+    },
+    {
+     "atgard": "Bålstabiliserande träning",
+     "motivering": "Svag bål, okontrollerad ext",
+     "dos": "Successivt",
+     "ki": "Undvik extension med last tidigt"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "Diskbråck med rotpåverkan",
+   "b": "Spinal stenos",
+   "skiljer": [
+    "Ålder: disk ca 30–50, stenos över ca 48",
+    "Debut: disk akut vid lyft, stenos smygande",
+    "Provokation: disk värre sittande, hosta/nys. Stenos värre vid gång/stående, bättre sittande och framåtböjd",
+    "Utbredning: disk ofta ensidigt i ett dermatom, stenos ofta bilateralt",
+    "Test: disk ont i flexion och Dunk +, stenos ont i extension"
+   ]
+  },
+  {
+   "a": "Disk",
+   "b": "Facettled",
+   "skiljer": [
+    "Disk: ont i många riktningar, facett: 1–2 (ext + rot)",
+    "Disk: Dunk +, provtraktion lättar",
+    "Passiv större och mindre ont än aktiv = disk, passiv = aktiv = facett",
+    "Mittlinjeömhet = disk, paraspinal = facett",
+    "Facett strålar högst till knävecket"
+   ]
+  },
+  {
+   "a": "Nervrot (diskbråck)",
+   "b": "Myofasciell falsk ischias (glut. min./piriformis)",
+   "skiljer": [
+    "Nerv: känsel, kraft eller reflex nedsatt",
+    "Nerv: SLR/SLUMP ändras med nacke eller fot",
+    "Muskel: TrP återskapar smärtan, neurologi UA"
+   ]
+  },
+  {
+   "a": "Ländrygg",
+   "b": "SIL och höft",
+   "skiljer": [
+    "Gloeck stående: där smärtan lättar",
+    "Mennell magligg: där smärtan kommer",
+    "Modifierad Patrick: där smärtan lättar",
+    "SIL-provokation 2 av 4"
+   ]
+  },
+  {
+   "a": "Mekanisk ryggsmärta",
+   "b": "Inflammatorisk (Bechterew)",
+   "skiljer": [
+    "Bechterew: smygande, ung, värst i vila och natt, bättre av rörelse",
+    "Markant morgonstelhet",
+    "Mekanisk: bättre av vila eller lägesbyte"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "sips-s2",
+   "q": "Du vill hitta S2 vid palpation. Vilket landmärke använder du?",
+   "a": "SIPS (smilgroparna) ligger i höjd med S2.",
+   "varfor": "Rätt landmärke gör att du provocerar och behandlar rätt segment.",
+   "las": "SIPS syns som smilgropar ovanför sätet och ligger i höjd med S2. Därifrån når du sacrum och L5–S1 strax ovanför. Alla segmentella test i ländryggen bygger på att du vet var du är, till exempel Gloeck, springing och provtraktion av L5. En vanlig fälla är att räkna fel segment och sedan säga fel nivå på tentan. Kontrollera därför med cristakanten (L4) också.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Identifikation av nivå columna»"
+  },
+  {
+   "id": "crista-l4",
+   "q": "Du lägger händerna på cristakanterna. Vilket spinalutskott ligger i höjd med dem?",
+   "a": "L4.",
+   "varfor": "Härifrån räknar du fram L4–L5 och L5–S1 när du ska testa segment.",
+   "las": "En tänkt linje mellan cristakanterna går genom spinalutskottet på L4. Under det ligger L4–L5 och sedan L5–S1. Det är de segment där du oftast letar fynd vid disk och facett. Använd crista ihop med SIPS (S2) så att två landmärken bekräftar varandra. Fallgrop: står bäckenet snett blir cristakanterna olika höga, så jämför sidorna först.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Identifikation av nivå columna»"
+  },
+  {
+   "id": "schober-flex",
+   "q": "Schober flexion: du markerar S1 och 10 cm upp. Vad är normalt?",
+   "a": "Minst 4 cm ökning.",
+   "varfor": "Under 4 cm är ett mätbart fynd på nedsatt lumbal flexion som du kan följa upp.",
+   "las": "Du sätter en markering på S1 och en 10 cm ovanför. När patienten böjer sig fram ska avståndet öka med minst 4 cm. Mindre än så betyder att ländryggen inte tar sin del av flexionen. Titta samtidigt på var det gör ont, eftersom ont i flexion ofta pekar mot disk. Fallgrop: att mäta utan att säga vad fyndet betyder. Koppla alltid mätvärdet till fallet.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Flexion» under Aktiv rörlighet + Stor lumbal.pdf (kompendium), s. 5"
+  },
+  {
+   "id": "latflex-norm",
+   "q": "Lateral flexion mäts med fingertoppen längs låret. Vad är normalt?",
+   "a": "Minst 15 cm.",
+   "varfor": "Sidoskillnad visar åt vilket håll rörelsen är begränsad eller gör ont.",
+   "las": "Du markerar var fingertoppen når på låret före och efter lateral flexion. Minst 15 cm är normalt. Jämför alltid höger och vänster. Ont på samma sida som du böjer mot talar för facettled som stängs. Ont på motsatt sida är oftare sträck i muskel. Fallgrop: att bara mäta centimeter och glömma att fråga var det gör ont.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Lateral flexion» + Lathund Ländrygg (lumbal).docx, tabell 6 «Flexion/Extension/Lateral flexion»"
+  },
+  {
+   "id": "knabo-rot",
+   "q": "Patienten klarar inte knäböj. Vilka rötter misstänker du?",
+   "a": "L3–L4.",
+   "varfor": "Funktionella test är snabb screening som säger vilken rot du sedan testar noggrant.",
+   "las": "Knäböj kräver quadriceps som får nerv från L3–L4. Ger benet vika talar det för påverkan på de rötterna. Screeningen ersätter inte neurologin. Den visar vad du ska testa noggrant i ryggliggande: knäextension och patellarreflex. Fallgrop: att knäböjen är svag av smärta i knät och inte av nerv. Fråga och jämför sidorna.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Inspektion i rörelse/ funktionella test» + Lathund Ländrygg (lumbal).docx, tabell 5 «Knäböj L3–L4»"
+  },
+  {
+   "id": "halgang-rot",
+   "q": "Patienten klarar inte hälgång. Vilka rötter misstänker du?",
+   "a": "L4–L5.",
+   "varfor": "Fångar L4–L5 tidigt så att du vet vad du ska testa i grovkraften.",
+   "las": "Hälgång kräver dorsalflexion i fotleden och extension av tårna. Musklerna får nerv från L4 och L5. Faller foten eller klarar patienten inte gången talar det för L4–L5. Gå sedan vidare med grovkraft för dorsalflexion (L4) och stortåextension (L5). Ett L5-bråck är vanligt, så hälgången är ett av de viktigaste screeningtesten.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Inspektion i rörelse/ funktionella test» + Lathund Ländrygg (lumbal).docx, tabell 5 «Gå på häl L4–L5»"
+  },
+  {
+   "id": "tagang-rot",
+   "q": "Patienten klarar inte tågång. Vilka rötter misstänker du?",
+   "a": "S1–S2.",
+   "varfor": "Tågång fångar S1, den andra vanliga rotnivån vid lumbalt diskbråck.",
+   "las": "Tågång kräver vadmuskeln som får nerv från S1–S2. Klarar patienten inte att gå på tå talar det för S1. Bekräfta sedan med grovkraft för eversion och med akillesreflexen. S1 och L5 är de vanligaste rotnivåerna vid lumbalt diskbråck, så häl- och tågång ska alltid med i ett diskfall.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Inspektion i rörelse/ funktionella test» + Lathund Ländrygg (lumbal).docx, tabell 5 «Gå på tå S1–S2»"
+  },
+  {
+   "id": "myotom-hoftflex",
+   "q": "Svag höftflexion i grovkraften. Vilken rot?",
+   "a": "L2 (L3–L4). M. iliopsoas.",
+   "varfor": "Höftflexion är kursens test för L2, den högsta lumbala roten.",
+   "las": "Iliopsoas får nerv främst från L2 men även L3–L4. Därför står L2 först och L3–L4 inom parentes. Grovkraft testas isometriskt mitt i rörelsen och du ökar motståndet långsamt tills du försöker bryta. Positivt är svagare än andra sidan. Fallgrop: att patienten är svag på grund av smärta. Jämför med känsel och reflex innan du säger rotnivå.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Grov kraft för besvär på rotnivå»"
+  },
+  {
+   "id": "myotom-knaext",
+   "q": "Svag knäextension. Vilken rot?",
+   "a": "L3–L4 (L2). Quadriceps.",
+   "varfor": "Kopplas ihop med patellarreflexen för att bekräfta L4.",
+   "las": "Quadriceps får nerv från L3–L4 och lite från L2. Svag knäextension tillsammans med nedsatt patellarreflex och känsel medialt på underbenet pekar på L4. Testa i sittande med knät mitt i rörelsen och bryt långsamt. Platt framsida lår vid inspektion kan vara ett tidigt tecken på L4.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Grov kraft för besvär på rotnivå» + Lathund Ländrygg (lumbal).docx, tabell 3 «Muskler»"
+  },
+  {
+   "id": "myotom-dorsalflex",
+   "q": "Svag dorsalflexion i fotleden. Vilken rot?",
+   "a": "L4 (L5–S1). M. tibialis anterior.",
+   "varfor": "Stämmer det med hälgången har du två fynd som pekar på samma rot.",
+   "las": "Tibialis anterior lyfter foten och får nerv främst från L4. Kraftig svaghet ger droppfot, där foten slår i marken vid gång. Eftersom L5 också bidrar måste du testa stortåextension för att skilja L4 från L5. Koppla ihop med hälgången och patellarreflexen.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Grov kraft för besvär på rotnivå» + Lathund Ländrygg (lumbal).docx, tabell 13"
+  },
+  {
+   "id": "myotom-ehl",
+   "q": "Svag extension av stortån. Vilken rot?",
+   "a": "L5. M. extensor hallucis longus.",
+   "varfor": "L5 saknar egen reflex, så EHL och känseln är dina viktigaste L5-fynd.",
+   "las": "Extensor hallucis longus lyfter stortån och är kursens test för L5. L5 är en av de vanligaste rotnivåerna vid lumbalt diskbråck. Eftersom L5 inte har någon egen reflex får du bygga diagnosen på kraft i EHL, känsel och hälgång. Vid inspektion kan en insjunken extensor digitorum brevis på fotryggen också tyda på L5.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Grov kraft för besvär på rotnivå» + Lathund Ländrygg (lumbal).docx, tabell 3 «Muskler»"
+  },
+  {
+   "id": "myotom-eversion",
+   "q": "Svag eversion av foten. Vilken rot?",
+   "a": "S1 (L5). Peroneus longus och brevis.",
+   "varfor": "Ihop med nedsatt akillesreflex pekar det tydligt på S1.",
+   "las": "Peroneerna vrider foten utåt och får nerv främst från S1. Svag eversion, svag tågång och nedsatt akillesreflex är det klassiska S1-mönstret. Eftersom L5 också bidrar kan eversion vara lite svag vid L5. Då avgör reflexen: den är normal vid L5.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Grov kraft för besvär på rotnivå»"
+  },
+  {
+   "id": "myotom-knaflex",
+   "q": "Svag knäflexion. Vilken rot och vad ska du tänka på?",
+   "a": "S1–S2. Tänk cauda equina.",
+   "varfor": "Sakrala rötter styr även blåsa och tarm, så fråga om det direkt.",
+   "las": "Hamstrings får nerv från S1–S2. Kursens lathund skriver cauda equina bredvid testet. Svaghet här, särskilt på båda sidor, ska få dig att fråga om blåsa, tarm och känsel i sätet. Cauda equina kräver akut remiss. Patienten säger sällan själv att det är svårt att kissa, så du måste fråga aktivt.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Grov kraft för besvär på rotnivå» + LATHUND - LUMBAL.pdf (kursens original), s. 2 «Grovkraft»"
+  },
+  {
+   "id": "reflex-patellar",
+   "q": "Nedsatt patellarreflex. Vilken rot?",
+   "a": "L4 (L2–L4).",
+   "varfor": "Reflexen är minst träffsäker, så den ska stämma med kraft och känsel.",
+   "las": "Patellarreflexen går via L2–L4 men räknas som L4-reflexen. Nedsatt reflex jämfört med andra sidan talar för rotpåverkan. Kursens lathund skriver att reflexen är minst träffsäker. Lita därför inte på den ensam. Muskeln ska vara lite förlängd när du slår, annars blir svaret svagt även hos friska.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Reflexer för besvär på rotnivå» + LATHUND - LUMBAL.pdf (kursens original), s. 2 «Reflex»"
+  },
+  {
+   "id": "reflex-akilles",
+   "q": "Nedsatt akillesreflex. Vilken rot?",
+   "a": "S1 (S2).",
+   "varfor": "Det klassiska fyndet som skiljer S1 från L5.",
+   "las": "Akillesreflexen går via S1 och lite S2. Nedsatt reflex ihop med svag eversion och domning i laterala fotranden pekar på S1. Vid L5-påverkan är akillesreflexen normal. Därför är reflexen det tydligaste sättet att skilja L5 från S1. Jämför alltid med andra sidan.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Reflexer för besvär på rotnivå»"
+  },
+  {
+   "id": "reflex-l5",
+   "q": "Du misstänker L5. Vilken reflex testar du?",
+   "a": "Ingen. L5 har ingen egen reflex.",
+   "varfor": "Normala reflexer utesluter alltså inte L5. Testa EHL och känsel istället.",
+   "las": "Kursens dokument skriver L5 framför akillesreflexen, men den reflexen är S1 (S2). L5 har ingen egen reflex. Vid L5-påverkan är reflexerna ofta normala. Bygg istället diagnosen på svag stortåextension, svag hälgång och känsel på fotryggen och stortån. Fallgrop: att säga att neurologin är normal bara för att reflexerna är normala.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Reflexer för besvär på rotnivå» + Lathund Ländrygg (lumbal).docx, tabell 13 «Akillesreflex»"
+  },
+  {
+   "id": "sensibilitet-modaliteter",
+   "q": "Vilka tre modaliteter testar du i sensibiliteten?",
+   "a": "Beröring (bomull), smärta (stick) och kyla (metall).",
+   "varfor": "Nämn alla tre så visar du att undersökningen är komplett.",
+   "las": "Bomull testar beröring via tjocka nervfibrer. Stick testar smärta och metall testar kyla via tunnare fibrer. Genom att testa alla tre täcker du alla fibertyper. Patienten ska blunda och du jämför höger med vänster eller med ett friskt område. Nedsatt eller ökad känsel i ett dermatom pekar på en rot.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Sensorisk testning» (inledningen)"
+  },
+  {
+   "id": "dermatom-l4",
+   "q": "Domning medialt på underbenet mot mediala malleolen. Vilken rot?",
+   "a": "L4.",
+   "varfor": "Dermatomet ska stämma med myotom och reflex innan du säger rotnivå.",
+   "las": "L4-dermatomet går över knät och ner längs insidan av underbenet mot mediala malleolen. Domning där tillsammans med svag knäextension och nedsatt patellarreflex pekar på L4. Kursens dermatomkarta är en bild, så kontrollera den innan tentan.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Sensorisk testning», dermatomkarta rotnivå (bild)",
+   "osaker": true
+  },
+  {
+   "id": "dermatom-l5",
+   "q": "Domning lateralt på underbenet, fotryggen och stortån. Vilken rot?",
+   "a": "L5.",
+   "varfor": "Vanlig nivå vid diskbråck. Bekräfta med EHL och hälgång.",
+   "las": "L5-dermatomet går längs utsidan av underbenet över fotryggen till stortån. Det passar ihop med svag stortåextension och svag hälgång. Reflexerna är normala vid L5. Kursens dermatomkarta är en bild, så kontrollera den.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Sensorisk testning», dermatomkarta rotnivå (bild) + Scooter diskbråck - Lumbal.docx",
+   "osaker": true
+  },
+  {
+   "id": "dermatom-s1",
+   "q": "Domning i laterala fotranden och lilltån. Vilken rot?",
+   "a": "S1.",
+   "varfor": "Bekräfta med tågång, eversion och akillesreflex.",
+   "las": "S1-dermatomet täcker laterala fotranden, lilltån och delar av hälen och fotsulan. Domning där ihop med svag tågång, svag eversion och nedsatt akillesreflex är typiskt S1. Kursens dermatomkarta är en bild, så kontrollera den.",
+   "kalla": "Neurologisk undersökning HT24.docx, avsnitt «Sensorisk testning», dermatomkarta rotnivå (bild) + Scooter diskbråck - Lumbal.docx",
+   "osaker": true
+  },
+  {
+   "id": "slr-normal",
+   "q": "SLR: vad är normal respons?",
+   "a": "Obehag baksida lår till övre vaden vid 50–100° höftflexion.",
+   "varfor": "Du måste kunna normalt svar för att kunna säga att testet är positivt.",
+   "las": "SLR sträcker ischiasnerven genom att lyfta det raka benet. Även friska känner obehag på baksidan av låret ner till övre vaden. Det sker mellan 50 och 100° höftflexion. Positivt är när testet återskapar patientens egna symtom, ger stor sidoskillnad eller kommer tidigt. Fallgrop: att kalla vanlig stramhet i baksida lår för positivt.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24.docx, tabell 1 (SLR, «Normal response») + Stor lumbal.pdf (kompendium), s. 7"
+  },
+  {
+   "id": "slr-nedanfor-kna",
+   "q": "SLR ger smärta nedanför knät. Hur tolkar du det?",
+   "a": "Retning av n. ischiadicus. Ingen mer differentiering behövs.",
+   "varfor": "Smärta nedanför knät i SLR stödjer rotpåverkan och diskbråck.",
+   "las": "Under knät finns inga hamstrings som kan ge smärtan. Därför beror utstrålning i vad eller fot på nerven. Du behöver alltså inte differentiera vidare med foten. Ett positivt SLR stödjer diskbråck med rotpåverkan och motiverar neurodynamisk behandling.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24.docx, tabell 1 (SLR, punkt 4 «Tolkning»)"
+  },
+  {
+   "id": "slr-sate",
+   "q": "SLR ger smärta i säte eller ländrygg. Hur diffar du?",
+   "a": "Gör om med dorsalflexion i fotleden och jämför.",
+   "varfor": "Ändras smärtan av foten är den neural, annars kommer den från muskel eller led.",
+   "las": "Smärta i säte eller rygg kan komma från nerven men också från muskler eller leder. Dorsalflexion i fotleden sträcker nerven mer men påverkar inte säte eller rygg mekaniskt. Blir smärtan värre med foten är den neural. Är den oförändrad är det troligen inte nerven. Detta kallas strukturell differentiering.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24.docx, tabell 1 (SLR, punkt 4 «Tolkning»)"
+  },
+  {
+   "id": "slr-knavecket",
+   "q": "SLR ger smärta runt knävecket. Vad gör du?",
+   "a": "Gör SLUMP, eftersom SLR inte kan differentiera där.",
+   "varfor": "Hamstrings ger också smärta i knävecket, så du behöver nacken för att diffa.",
+   "las": "Runt knävecket kan både hamstrings och nerven ge smärta. Dorsalflexion i foten drar i båda, så SLR kan inte skilja dem åt. I SLUMP kan du istället släppa nacken. Nacken påverkar bara nerven. Ändras smärtan när nacken släpps är den neural.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24.docx, tabell 1 (SLR, punkt 4 «Tolkning»)"
+  },
+  {
+   "id": "slr-korsad",
+   "q": "Du lyfter det friska benet och patienten får smärta i det onda. Vad tyder det på?",
+   "a": "Diskbråck (positiv korsad SLR).",
+   "varfor": "Ett starkt fynd för diskbråck som skiljer från stenos och facett.",
+   "las": "När du lyfter det friska benet dras även nervrötterna på andra sidan lite. Ett diskbråck som redan trycker på roten gör att det räcker för att ge smärta i det onda benet. Kompendiet listar korsad SLR bland de fysiska fynden vid diskbråck. Ihop med dermatomal smärta och nedsatt reflex blir diagnosen tydlig.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 22 (tabell, Diskbråck «Fysiska fynd»)"
+  },
+  {
+   "id": "slump-normal",
+   "q": "SLUMP: vad är normalt?",
+   "a": "Ca 70° knäextension med obehag baksida lår till övre vaden.",
+   "varfor": "Normalvärdet gör att du kan säga om SLUMP är positivt.",
+   "las": "I SLUMP sitter patienten med böjd rygg och nacke och du sträcker knät. Normalt tar det stopp vid ca 70° knäextension, alltså ca 20° kvar till rakt. Obehaget känns på baksidan av låret ner mot knät och övre vaden. Positivt är patientens egna symtom, stor sidoskillnad eller symtom på oväntat ställe.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24.docx, tabell 3 (SLUMP, «Normal response»)"
+  },
+  {
+   "id": "slump-diff",
+   "q": "SLUMP ger patientens smärta. Hur differentierar du?",
+   "a": "Släpp nackflexionen. Lättar smärtan är den neural.",
+   "varfor": "Nacken påverkar inte hamstrings, så förändring betyder nerv.",
+   "las": "Nervsystemet hänger ihop från nacken till foten. När du släpper nackflexionen minskar spänningen i hela nerven. Behåll ryggens flexion och släpp bara nacken. Lättar smärtan i benet är den neural. Är den kvar kommer den troligen från muskel. Traktion i SLUMP-läget som lättar talar för disk som trycker på nerven.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24.docx, tabell 3 («Strukturell differentiering») + Lathund Ländrygg (lumbal).docx, tabell 10 «SLUMP»"
+  },
+  {
+   "id": "femoralis",
+   "q": "Patienten har smärta på framsidan av låret. Vilket neurodynamiskt test gör du?",
+   "a": "Femoralistest sidliggande med höftextension. Diffa genom att släppa nacken.",
+   "varfor": "SLR testar ischiadicus. Framsida lår kräver femoralistestet.",
+   "las": "N. femoralis går på framsidan av låret och sträcks av höftextension med böjt knä. Patienten ligger på sidan med rygg, nacke och övre ben böjda och du testar det undre benet. Släpp nackflexionen för att differentiera. Ändras smärtan är det nerven. Fallgrop: att glömma att böja rygg och nacke, då blir testet inte neuralt.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Neurodynamiska test» under Sidliggande"
+  },
+  {
+   "id": "dunk-test",
+   "q": "Patienten släpper ner sig på hälarna och får ont lumbalt. Vad tyder det på?",
+   "a": "Disk som inte tål kompression (positivt Dunk-test).",
+   "varfor": "Ett snabbt test som skiljer disk från facett och muskel.",
+   "las": "Patienten står på tå och släpper ner sig på hälarna. Stöten ger en snabb kompression genom ryggen. Disken tar upp kompression, så en irriterad disk gör ont. Är patienten för känslig kan du istället fråga om gupp i bilen gör ont. Positivt Dunk-test passar ihop med att provtraktion lättar.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Screening tester, Lumbal» + Lathund Ländrygg (lumbal).docx, tabell 7 «Dunk-test»"
+  },
+  {
+   "id": "provtraktion",
+   "q": "Provtraktion lättar smärtan. Vad tyder det på?",
+   "a": "Disk med nervpåverkan.",
+   "varfor": "Lättar traktion i testet har du ett fynd som motiverar traktion som behandling.",
+   "las": "Traktion drar isär kotorna och minskar trycket på disken och nervroten. Lättar smärtan talar det för att kompression av disken ger besvären. Gör först generell traktion och sedan segmentellt nerifrån. Gör det inte ont i neutralt läge går du in i den smärtsamma rörelsen och drar där. Fyndet är din motivering för traktion i behandlingen.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Provtraktion lumbalt» + Lathund Ländrygg (lumbal).docx, tabell 7 «Provtraktion i stående»"
+  },
+  {
+   "id": "foramen-tolkning",
+   "q": "Foramenförsnävning ger utstrålning nedanför knät. Hur tolkar du det?",
+   "a": "Nervrot.",
+   "varfor": "Smärta bara lokalt i ryggen talar istället för facett eller disk.",
+   "las": "När foramen blir mindre trycks nervroten. Utstrålning nedanför knät betyder att roten reagerar. Facettled och SIL strålar högst till knävecket. Ger testet bara lokal smärta i rygg eller säte är det oftare facettleden i ytterläge eller disken. Vid stenos ger testet ofta bensymtom eftersom utrymmet redan är trångt.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, tabell 7 «Foramenförsnävning»"
+  },
+  {
+   "id": "passiv-lika",
+   "q": "Passiv rörlighet är lika stor och lika ont som aktiv. Vad tyder det på?",
+   "a": "Facettled.",
+   "varfor": "Ett enkelt sätt att skilja facett från disk när båda passar fallet.",
+   "las": "När du rör ryggen passivt i sidliggande slipper patienten bära sin vikt. Facettleden gör ont av själva rörelsen i ytterläget, inte av belastningen. Därför blir passiv rörlighet lika stor och lika smärtsam som aktiv. Jämför alltid med aktiv rörlighet i stående och säg jämförelsen högt på tentan.",
+   "kalla": "LATHUND - LUMBAL.pdf (kursens original), s. 3 (sista raderna) + Lathund Ländrygg (lumbal).docx, tabell 16 «Generell»"
+  },
+  {
+   "id": "passiv-storre",
+   "q": "Avlastad passiv rörlighet är större och mindre ont än aktiv. Vad tyder det på?",
+   "a": "Disk.",
+   "varfor": "Disken tål inte belastning, så avlastning ger mer rörelse och mindre smärta.",
+   "las": "I stående bär disken kroppsvikten. I sidliggande är den avlastad. Är rörelsen nu större och mindre smärtsam var det belastningen på disken som gav smärtan. Det kallas att gå från lastad till avlastad. Passar ihop med att disksmärta är belastningsberoende och lättar i liggande.",
+   "kalla": "LATHUND - LUMBAL.pdf (kursens original), s. 3 (sista raderna) + Lathund Ländrygg (lumbal).docx, tabell 16 «Generell»"
+  },
+  {
+   "id": "riktningar-disk",
+   "q": "Ont i både flexion och extension. Disk eller facett?",
+   "a": "Disk. Facett gör ont i 1–2 riktningar (extension och rotation).",
+   "varfor": "Antal smärtsamma riktningar är ett av de tydligaste sätten att diffa disk mot facett.",
+   "las": "Disken belastas i alla rörelser, så en irriterad disk gör ont i många riktningar. Facettleden är bara i ytterläge i vissa rörelser, främst extension och rotation. Därför ger facett smärta i 1–2 riktningar. Koppla ihop med Dunk-test och provtraktion som också pekar mot disk.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, inledande text «STÅENDE: funktionella tester» + tabell 20"
+  },
+  {
+   "id": "latflex-facett",
+   "q": "Ont vid lateral flexion åt samma sida som smärtan. Vad tyder det på?",
+   "a": "Facettled som stängs.",
+   "varfor": "Stängning av facettleden provocerar den, vilket pekar mot ledbehandling.",
+   "las": "När du böjer åt sidan trycks facettlederna ihop på den sidan. Gör det ont på samma sida är det troligen facettleden som stängs. Gör det ont på motsatt sida är det oftare sträck i muskel. Bekräfta med provokation i rotation och segmentell rörlighet innan du väljer ledbehandling.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, tabell 6 «Lateral flexion»"
+  },
+  {
+   "id": "facett-utstralning",
+   "q": "Hur långt kan facettledssmärta stråla?",
+   "a": "Som mest till knävecket. Aldrig nedanför knät.",
+   "varfor": "Strålar det nedanför knät ska du tänka nervrot.",
+   "las": "Facettleden ger refererad smärta mot säte, höft och övre lår. Den går högst till knävecket. Smärta nedanför knät kommer därför inte från facettleden utan från nervroten. Samma gräns gäller SIL. Fallgrop: att kalla all bensmärta för ischias utan att fråga hur långt ner den går.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, tabell 7 «Foramenförsnävning» + Stor lumbal.pdf (kompendium), s. 22 (Facettleder)"
+  },
+  {
+   "id": "mittlinje-omhet",
+   "q": "Patienten är mest öm i mittlinjen över spinalutskotten. Vad tyder det på?",
+   "a": "Disk eller kotkropp.",
+   "varfor": "Palpationen bekräftar det du redan sett i rörelserna.",
+   "las": "Disken och kotkroppen ligger mitt i ryggen. Tryck på spinalutskotten och mellan dem belastar dem. Kompendiets tabell anger mittlinjeömhet vid både disk och kotkropp. Hos en äldre person med trauma ska du tänka på kotkompression. Hos en yngre med belastningssmärta är disk vanligast.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 22 (tabell, Intervertebral disk och Kotkropp)"
+  },
+  {
+   "id": "paraspinal-omhet",
+   "q": "Paraspinal ömhet är större än i mittlinjen. Vad tyder det på?",
+   "a": "Facettled.",
+   "varfor": "Palpationen hjälper dig skilja facett från disk.",
+   "las": "Facettlederna sitter lite vid sidan av mittlinjen. Ömhet där som är större än i mittlinjen pekar därför mot facettleden. Kompendiets tabell anger just paraspinal ömhet större än mittlinjeömhet vid facettledssmärta. Koppla ihop med ont i extension och rotation.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 22 (tabell, Facettleder)"
+  },
+  {
+   "id": "kopplad-rorelse",
+   "q": "Lumbalt: hur kopplar lateral flexion och rotation i flexion och i extension?",
+   "a": "Flexion: åt samma håll. Extension: åt olika håll.",
+   "varfor": "Du behöver det för att ställa in segmentet rätt vid provokation och mobilisering.",
+   "las": "I ländryggen följs lateral flexion och rotation åt på ett bestämt sätt. I flexion går de åt samma håll och i extension åt olika håll. Kopplad rörelse känns elastisk i slutet medan icke kopplad känns stum. Ett stumt stopp i kopplad rörelse är därför ett ledfynd. Vid extensionsmobilisering ligger patienten på sidan med rulle i midjan och du roterar överkroppen åt motsatt håll mot sidböjningen. I duggan kan du få visa inställning för kopplad flexion och extension i sidliggande.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Passiv specifik rörlighet» + Lathund Ländrygg (lumbal).docx, tabell 16 + Dugga SIL, länd thoracal T6.docx"
+  },
+  {
+   "id": "gloeck-ordning",
+   "q": "Gloeck stående: i vilken ordning lyfter du?",
+   "a": "Tuber ischii (höft), sacrum (SIL), sedan lumbalt under bröstkorgen.",
+   "varfor": "Där smärtan lättar sitter problemet. Testet skiljer ländrygg från SIL och höft.",
+   "las": "Patienten står så att det gör ont, på båda benen eller ett. Du avlastar sedan en struktur i taget. Först lyfter du under tuber ischii för höften, sedan via sacrum för SIL och sist lumbalt under bröstkorgen kring L1–L2. Där smärtan lättar sitter felet. Fallgrop: testet fungerar bara när patienten har ont i stående.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Differentiering mellan höft, SIL och lumbal (Gloeck screening)» + Lathund Ländrygg (lumbal).docx, tabell 8"
+  },
+  {
+   "id": "gloeck-kaudalt",
+   "q": "Gloeck segmentell provokation i flexion. Var börjar du och varför?",
+   "a": "Kaudalt på L5, eftersom de övre segmenten går i extension.",
+   "varfor": "Börjar du fel provocerar du fel rörelseriktning.",
+   "las": "Patienten böjer sig fram till smärtan och backar ur lite. Du trycker sedan på segmenten ett i taget. När du trycker en kota framåt går segmentet under i flexion men segmentet ovanför i extension. Därför börjar du nerifrån på L5 och går uppåt mot L1. Vid extensionssmärta är det tvärtom: du börjar uppifrån.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Symtomlokalisation enligt Gloeck»"
+  },
+  {
+   "id": "gloeck-sacrum",
+   "q": "Gloeck i flexion: ont när du trycker sacrumspetsen framåt. Vilken nivå?",
+   "a": "L5-segmentet, alltså ländrygg och inte SIL.",
+   "varfor": "En vanlig fälla. Fyndet pekar på ländryggen trots att du trycker på sacrum.",
+   "las": "När sacrumspetsen trycks framåt tippar sacrum så att L5–S1 går i flexion. Ont då betyder att L5-segmentet är problemet. Trycker du istället på sacrumbasen och får ont pekar det mot SIL. Testa alltid i den riktning och det läge där patienten har ont.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Symtomlokalisation enligt Gloeck» + Lathund Ländrygg (lumbal).docx, tabell 9 «Flexion»"
+  },
+  {
+   "id": "mennell-ordning",
+   "q": "Mennells 3-stegstest i magliggande: vad fixerar du i tur och ordning?",
+   "a": "Tuber ischii (höft), sacrum (SIL), Th12 (länd).",
+   "varfor": "Där smärtan kommer sitter problemet. Det skiljer länd, SIL och höft.",
+   "las": "Du extenderar höften med ett grepp på insidan av låret. Först fixerar du tuber ischii, då rör sig bara höften. Sedan sacrum så att även SIL rör sig och sist Th12 så att ländryggen följer med. I det steg där smärtan kommer först sitter problemet. Testet används vid extensionssmärta. Skillnad mot Gloeck: här letar du var det gör ont, inte var det lättar.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Smärtprovokation» under Magliggande + Lathund Ländrygg (lumbal).docx, tabell 17"
+  },
+  {
+   "id": "hinge",
+   "q": "Du ser ett hudveck (hinge) i ländryggen vid extension. Vad tyder det på?",
+   "a": "Ökad rörlighet i det segmentet. Kolla om grannsegmenten är stela.",
+   "varfor": "Ett fynd för bristande rörelsekontroll som styr mot stabilitetsträning.",
+   "las": "Ett hinge är ett ställe där rörelsen samlas i ett segment. Det syns som ett hudveck. Ofta är segmenten ovanför eller under stela, så det rörliga segmentet får ta allt. Det kan ge överbelastning och smärta. Behandlingen blir rörelsekontroll i det rörliga segmentet och ev. mobilisering av de stela.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Extension» under Aktiv rörlighet + Lathund Ländrygg (lumbal).docx, tabell 3 «Hudveck»"
+  },
+  {
+   "id": "pricktest",
+   "q": "Pricktest: när är det avvikande?",
+   "a": "Över 6 cm per sida eller över 2 cm skillnad mellan sidorna.",
+   "varfor": "Visar nedsatt höftstabilitet som du kan träna och följa upp.",
+   "las": "Du sätter en prick mitt mellan SIPS och ser hur mycket den förskjuts när patienten står på ett ben. Mer än 6 cm åt en sida eller mer än 2 cm skillnad mellan sidorna är avvikande. Den sida med störst förskjutning är svagast. Fyndet motiverar träning av höftens abduktorer, till exempel musslan.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Inspektion i rörelse/ funktionella tester» + Lathund Ländrygg (lumbal).docx, tabell 5 «Pricktest»"
+  },
+  {
+   "id": "nedre-magmuskler",
+   "q": "Nedre magmuskler (sänk raka ben): hur ger du poäng?",
+   "a": "50° = 5 p, 60° = 6 p upp till 100° = 10 p.",
+   "varfor": "Ett mätbart fynd på bålkontroll som du kan följa upp.",
+   "las": "Patienten ligger med raka ben i 90° höftflexion och sänker dem långsamt. Ländryggen ska ligga kvar mot britsen. Vinkeln där svanken släpper ger poängen. Lägre vinkel mot britsen ger högre poäng. Låg poäng betyder svag nedre buk, alltså rectus abdominis och sneda bukmuskler. Testet kan också göras med ett ben i taget.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Test kontraktion magmuskulatur»"
+  },
+  {
+   "id": "single-knee",
+   "q": "Single knee extension: vilken okontrollerad rörelse avslöjar den?",
+   "a": "Rotation och flexion.",
+   "varfor": "Visar i vilken riktning patienten tappar kontroll och ska tränas.",
+   "las": "Patienten sitter upprätt och sträcker ett knä. Ryggen och bäckenet ska vara stilla. Roterar bäckenhalvan bakåt och flekterar ryggen har patienten okontrollerad rotation och flexion. Testet blir sedan en övning. Fallgrop: rörelsekontrolltester görs inte vid akut diskbråck.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Rörelsekontroll» + Stor lumbal.pdf (kompendium), s. 10"
+  },
+  {
+   "id": "rocking",
+   "q": "Rocking i fyrfota: ländryggen flekterar bakåt eller svankar framåt. Vad betyder det?",
+   "a": "Bakåt = okontrollerad flexion. Framåt = okontrollerad extension.",
+   "varfor": "Riktningen bestämmer vilken rörelse du tränar kontroll i.",
+   "las": "Patienten står på alla fyra och gungar bakåt mot hälarna eller framåt. Ryggen ska vara neutral. Flekterar ryggen när patienten gungar bakåt saknas kontroll av flexion. Svankar den när patienten gungar framåt saknas kontroll av extension. Testet används sedan som övning i samma riktning.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Muskelfunktion/ motorisk kontroll/ rörelsekontroll» under Magliggande"
+  },
+  {
+   "id": "aslr-lumbal",
+   "q": "ASLR lumbalt: SIAS tippar ned före ca 70°. Vad betyder det?",
+   "a": "Okontrollerad rotation. Svag obliquus externus och internus.",
+   "varfor": "Ett konkret fynd som motiverar träning av sneda bukmuskler.",
+   "las": "Patienten lyfter ett rakt ben i ryggliggande och SIAS på samma sida ska ligga still. Tippar den ned mot britsen före ca 70° roterar bäckenet. Det betyder att sneda bukmusklerna inte håller emot. Be patienten spänna magen och gör om. Blir det bättre kan det tränas. Vid SIL används ASLR istället med kompression för att bedöma stabilitet.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 11 + S0100H Lumbal Undersökning_VT26.docx, avsnitt «Rörelsekontroll»"
+  },
+  {
+   "id": "multifidus-lift",
+   "q": "Multifidus lift test: vad ska hända?",
+   "a": "Transversospinalis aktiveras före hamstrings och glut. max.",
+   "varfor": "Kommer multifidus sent saknas djup stabilitet, vilket motiverar aktiveringsträning.",
+   "las": "Patienten ligger på mage och lyfter försiktigt benet i extension. Du palperar multifidus (transversospinalis) bredvid spinalutskotten. Den ska spännas först, sedan hamstrings och gluteus maximus. Kommer den sent eller svagt är aktiveringen dålig. Behandlingen blir aktiveringsträning i magliggande under dina fingrar.",
+   "kalla": "S0100H Lumbal Undersökning_VT26.docx, avsnitt «Muskelfunktion/ motorisk kontroll/ rörelsekontroll» under Magliggande"
+  },
+  {
+   "id": "disk-anamnes",
+   "q": "Akut debut vid lyft, ont vid hosta och nys, strålar nedanför knät. Vad tänker du?",
+   "a": "Diskbråck med rotpåverkan.",
+   "varfor": "Anamnesen styr vilka test du väljer, här neurologi och neurodynamik.",
+   "las": "Hosta, nys och krystning ökar trycket i disken och ger då smärta. Utstrålning nedanför knät betyder att nervroten är påverkad. Akut debut vid lyft eller framåtböjning passar en disk som buktar ut. Nästa steg blir häl- och tågång, SLR, känsel, kraft och reflexer.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, tabell 1 «Anamnes: smärtan» + LATHUND - LUMBAL.pdf (kursens original), s. 1"
+  },
+  {
+   "id": "stenos-fall",
+   "q": "70-åring får bensmärta vid gång som lättar när hen sätter sig. Vad tänker du?",
+   "a": "Spinal stenos (neurogen claudicatio).",
+   "varfor": "Lindring sittande och framåtböjd skiljer stenos från diskbråck.",
+   "las": "Vid stenos är kanalen eller foramen trång av förtjockade leder och ligament. I extension och stående blir det ännu trängre och nerverna ger bensmärta. I flexion och sittande blir det mer plats. Därför lättar det sittande och framåtböjd, till exempel med kundvagn. Diskbråck är tvärtom ofta värre sittande.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 22 (tabell, Spinal stenos)"
+  },
+  {
+   "id": "stenos-kriterier",
+   "q": "Hur många stenoskriterier behövs och vilka är de?",
+   "a": "Minst 3 av 5: över 48 år, ben värre än rygg, bilateralt, lindring sittande, bättre framåtböjd.",
+   "varfor": "Räkna kriterierna högt på tentan så motiverar du diagnosen.",
+   "las": "Kompendiet anger att minst tre av fem fynd ska finnas. Det är ålder över 48 år och bensmärta värre än ryggsmärta. Vidare symtom på båda sidor och smärta vid gång eller stående som lättar sittande. Sist bättre gångförmåga framåtböjd. Gå igenom fallet och räkna hur många som stämmer.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 22 (tabell, Spinal stenos «Fysiska fynd») + Lathund Ländrygg (lumbal).docx, tabell 20"
+  },
+  {
+   "id": "disk-stenos-rorelse",
+   "q": "Vilken rörelse provocerar typiskt disk och vilken stenos?",
+   "a": "Disk: flexion och sittande. Stenos: extension, gång och stående.",
+   "varfor": "Det är den snabbaste vägen att diffa bort det ena.",
+   "las": "Disken trycks mest i flexion och sittande. Därför gör det ont vid framåtböjning och efter en stund i stolen. Vid stenos blir kanalen trängre i extension. Därför gör gång och stående ont och sittande lättar. Fråga alltid vad som gör värre och vad som gör bättre.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, tabell 1 «Anamnes» + Stor lumbal.pdf (kompendium), s. 22"
+  },
+  {
+   "id": "cauda-equina",
+   "q": "Patienten har svårt att kissa och domning i sätet. Vad gör du?",
+   "a": "Akut remiss. Misstänkt cauda equina.",
+   "varfor": "Missar du det kan skadan bli bestående. Fråga om det i varje ryggfall.",
+   "las": "Cauda equina är när nervrötterna längst ner i kanalen trycks ihop. Tecknen är svårt att kissa, blås- eller tarmrubbning och domning i sätet som en ridbyxa. Även nedsatt sfinktertonus och svaghet i båda benen. Patienten säger det sällan själv, så du måste fråga aktivt. Det är akut remiss.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, inledande text «Cauda equina, akut remiss»"
+  },
+  {
+   "id": "roda-flaggor",
+   "q": "Nämn tre röda flaggor för ländryggen.",
+   "a": "Tidigare cancer, oförklarlig viktminskning, konstant nattlig smärta. Även trauma, feber, steroider.",
+   "varfor": "Röda flaggor ska uteslutas innan du behandlar.",
+   "las": "Röda flaggor är tecken på allvarlig sjukdom som tumör, infektion eller fraktur. Tidigare cancer och viktminskning kan tyda på tumör. Feber kan tyda på infektion. Trauma och steroider ger risk för fraktur. Konstant eller nattlig smärta som inte påverkas av läge är inte mekanisk. Säg på tentan att du har frågat om röda flaggor.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, inledande text «Röda flaggor» + S0100H Lumbal Undersökning_VT26.docx, avsnitt «Anamnes» (Petty s. 19–22)"
+  },
+  {
+   "id": "bechterew",
+   "q": "Ung patient, värst på natten, morgonstel och bättre av rörelse. Vad misstänker du?",
+   "a": "Inflammatorisk ryggsmärta, t.ex. Bechterew.",
+   "varfor": "Mekanisk smärta blir bättre av vila. Inflammatorisk ska till läkare.",
+   "las": "Bechterew (ankyloserande spondylit) är en inflammatorisk sjukdom i SI-leder och rygg. Smärtan är värst i vila och på morgonen och blir bättre av rörelse. Det är tvärtom mot mekanisk smärta. Den börjar ofta i unga år och är kopplad till HLA-B27. Fråga om irit, hudutslag, kolit och ärftlighet.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 21 «Ankyloserande spondylit» + Lathund Ländrygg (lumbal).docx, inledande text"
+  },
+  {
+   "id": "spondylolys",
+   "q": "Ung gymnast har ont i ländryggen vid bakåtböjning. Vad misstänker du?",
+   "a": "Spondylolys. Syns inte på vanlig röntgen, kräver MR eller DT.",
+   "varfor": "Extension och rotation i idrotten är nyckeln i anamnesen.",
+   "las": "Spondylolys är en stressfraktur i kotbågen hos unga idrottare. Den kommer av upprepad extension och rotation, till exempel gymnastik, hockey och alpint. Smärtan blir värre vid bakåtböjning. Behandlingen är minskad belastning och bålstabiliserande träning innan säker återgång till idrott.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 21 «Stressfrakturer hos unga idrottare» + Lathund Ländrygg (lumbal).docx, inledande text"
+  },
+  {
+   "id": "falsk-ischias",
+   "q": "Smärta ner i benet men normal neurologi och en triggerpunkt i sätet återskapar den. Vad tänker du?",
+   "a": "Falsk ischias från glut. minimus eller piriformis.",
+   "varfor": "Normal neurologi och TrP som återskapar smärtan skiljer muskel från nervrot.",
+   "las": "En triggerpunkt kan stråla i ett mönster som liknar ischias. Skillnaden mot nervrot är att känsel, kraft och reflexer är normala. SLR och SLUMP ändras inte heller med nacke eller fot. En äkta triggerpunkt är lokalt öm och återskapar patientens smärta vid tryck. Frågan finns i duggan men svaret står inte i kursens text.",
+   "kalla": "Dugga SIL, länd thoracal T6.docx (fråga 3) + Lathund Ländrygg (lumbal).docx, tabell 18 «Triggerpunkt-test»",
+   "osaker": true
+  },
+  {
+   "id": "behandlingsordning",
+   "q": "I vilken ordning behandlar du lumbalt?",
+   "a": "Nerv, led, muskel.",
+   "varfor": "Säg ordningen på tentan så visar du att du prioriterar det viktigaste.",
+   "las": "Nervpåverkan är det allvarligaste fyndet och behandlas först. Sedan behandlar du leden om du har ett ledfynd. Sist muskeln. En muskeldiagnos är inte förstavalet när nerv eller led kan förklara besvären. Varje åtgärd ska motiveras av ett fynd och testas om efteråt.",
+   "kalla": "LATHUND - LUMBAL.pdf (kursens original), s. 3 «Behandling & Råd: Regim» + Lathund Ländrygg (lumbal).docx, inledande text «Diagnos»"
+  },
+  {
+   "id": "mckenzie-dos",
+   "q": "McKenzie-extension: dos och stoppregel?",
+   "a": "10 + 10 gånger. Periferiseras smärtan ska patienten sluta.",
+   "varfor": "Centralisering är målet, periferisering betyder att nerven blir sämre.",
+   "las": "McKenzie-extension görs när utstrålningen minskar vid upprepad extension i testet. Patienten gör 10 plus 10 upprepningar. Smärtan ska flytta in mot ryggen, det kallas centralisering. Flyttar den istället längre ut i benet ska patienten sluta. Kompendiet kallar det en röd flagga. Fallgrop: att ge övningen utan att först ha testat att den centraliserar.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 18 «McKenzie-extension» + Lathund Ländrygg (lumbal).docx, tabell 21"
+  },
+  {
+   "id": "traktion-dos",
+   "q": "Traktion lumbalt: dos?",
+   "a": "Viloläge, drag ca 10 s och vila, ca 15 min.",
+   "varfor": "Motiveras av att provtraktion lättade smärtan.",
+   "las": "Traktion ges i ledens viloläge. Du drar intermittent ca 10 s och avlastar sedan, totalt ca 15 min. Grad 1 är smärtlindrande, grad 2 tar upp slack och grad 3 ökar rörlighet. Motiveringen är att provtraktion eller traktion i foramenläget lättade. Traktion för facettleder är inte lönt, den är för disk och nerv.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 18 «Traktion» + Stor lumbal.pdf (kompendium), s. 17 + Lathund Ländrygg (lumbal).docx, tabell 21 «Traktion disk»"
+  },
+  {
+   "id": "traktion-vanta",
+   "q": "Akut diskbråck: när kan du börja med traktion?",
+   "a": "Vänta 1–2 veckor. Risk för svullnad.",
+   "varfor": "Visar att du tänker på kontraindikationer och inte bara behandlar.",
+   "las": "Första dagarna efter ett akut diskbråck är vävnaden svullen och irriterad. Traktion kan då förvärra. Vänta därför 1–2 veckor. Ge istället råd om vilopositioner: sidliggande med böjda ben eller ryggliggande med benen på en stol. Korta promenader är bra. Blir det inte bättre på 3–6–9 månader ska patienten till läkare.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, inledande text «Akut diskbråck» + tabell 21 «KI»"
+  },
+  {
+   "id": "kil-dos",
+   "q": "Kilmobilisering: dos?",
+   "a": "Håll 3–5 s, släpp lite, 1–2 min per segment.",
+   "varfor": "Görs bara när du hittat ett stumt och ont segment.",
+   "las": "Kilen läggs över transversalutskotten. På sacrum mobiliserar du L5–S1 och på L5 mobiliserar du L4–L5. Tryck mot ytterläget, håll 3–5 s och släpp lite i 1–2 min per segment. Kudde under magen ger flexion medan du utan kudde och med höjd brits får mer extension. Motiveringen är stumt eller ont springing test.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 17 «Generell glid mobilisering» + S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Extension» och «Flexion» under Behandling"
+  },
+  {
+   "id": "nags-dos",
+   "q": "Mulligan NAGs: dos?",
+   "a": "5–10 gånger och testa om. Hemma 5–10 gånger en gång per dag.",
+   "varfor": "Retestet visar direkt om behandlingen var rätt.",
+   "las": "NAGs görs i sittande med ett bälte runt patienten. Patienten böjer aktivt medan du trycker uppåt och framåt på segmentet. Rörelsen ska inte göra ont. Motiveringen är ont eller nedsatt aktiv flexion eller extension. Gör 5–10 gånger och testa om. Som hemövning inte mer än en gång per dag.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, tabell 21 «Mulligan NAGs sittande»"
+  },
+  {
+   "id": "neurodynamik-niva",
+   "q": "Neurodynamisk behandling: vilka nivåer?",
+   "a": "Level 0 lagring, level 1 LESS-MORE, level 2 glidning i SLUMP.",
+   "varfor": "Låg dos och det får inte göra ont, eftersom en irriterad nerv tål lite.",
+   "las": "Level 0 är lagring i viloposition där nerven får vila. Level 1 är stegring enligt LESS-MORE. Level 2 är glidning i SLUMP-läge där nerven glider utan att sträckas hårt. Börja på den nivå som patienten tål. Vid ett känsligt nervsystem börjar du med lagring. Motiveringen är positivt SLR, SLUMP eller femoralistest.",
+   "kalla": "S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Neurodynamisk behandling» + Lathund Ländrygg (lumbal).docx, tabell 21 «Neurodynamisk»"
+  },
+  {
+   "id": "trp-dos",
+   "q": "Triggerpunktsbehandling: dos?",
+   "a": "Tryck till smärtgränsen, håll 30–90 s tills den släpper, 1–3 gånger.",
+   "varfor": "Motiveras av en TrP som återskapar patientens smärta.",
+   "las": "Tryck på triggerpunkten till smärtgränsen och håll kvar. När den slappnar av ökar du trycket. Det tar ca 30–90 s. Upprepa högst 1–3 gånger. Vid disk och nerv finns ofta triggerpunkter i quadratus lumborum. Kombinera då med traktion. Muskelbehandling kommer sist i ordningen nerv, led, muskel.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 18 «Mjukdelsbehandling» + Stor lumbal.pdf (kompendium), s. 17 + Lathund Ländrygg (lumbal).docx, tabell 21 «Muskelbehandling»"
+  },
+  {
+   "id": "ki-grad3",
+   "q": "Nämn tre kontraindikationer för grad 3-mobilisering.",
+   "a": "Ledinflammation, hypermobilitet, osteoporos. Även blödarsjuka, kärlsjukdom och hårt endfeel.",
+   "varfor": "Utan KI på behandlingen blir svaret ofullständigt på tentan.",
+   "las": "Grad 3 sträcker leden till ett nytt ytterläge. Det ska inte göras om leden är inflammerad eller redan för rörlig, eller om benet är skört som vid osteoporos. Inte heller vid blödarsjuka, kärlsjukdom, hudåkomma eller om patienten inte vill. Blir smärtan eller spasmen värre under behandlingen avbryter du.",
+   "kalla": "Lathund Ländrygg (lumbal).docx, inledande text «KI grad 3-mobilisering»"
+  },
+  {
+   "id": "rorelsekontroll-ki",
+   "q": "När ska du inte göra rörelsekontrolltester?",
+   "a": "Vid akut diskbråck.",
+   "varfor": "Testerna belastar disken och ger inget du behöver i akut skede.",
+   "las": "Rörelsekontrolltester görs när du misstänker dålig muskelkontroll eller hypermobilitet. Kompendiet säger att de aldrig görs på en diskbråckpatient. I akut skede ska disken avlastas, inte provoceras. Rörelsekontrollträning kommer senare när det akuta lagt sig.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 10 «Rörelsekontroll» + Lathund Ländrygg (lumbal).docx, tabell 21 «Rörelsekontroll»"
+  },
+  {
+   "id": "patokin",
+   "q": "Vad är skillnaden mellan patokinesiologi och kinesiopatologi?",
+   "a": "Pato: skadan ger rörelsestörningen. Kinesio: rörelsemönstret ger skadan.",
+   "varfor": "Det är fråga 3 på tentan, så du måste kunna välja rätt och motivera.",
+   "las": "Patokinesiologi betyder att patologin kom först och ändrade rörelsemönstret. Exempel: ett diskbråck som ger antalgisk lutning. Kinesiopatologi betyder att ett dåligt rörelsemönster kom först och över tid gav besvären. Exempel: ett hinge som överbelastar ett segment. På tentan ska du välja ett och motivera med fallet.",
+   "kalla": "Stor lumbal.pdf (kompendium), s. 26 «Patokinesiologi- Kinesiopatologi»"
+  }
+ ],
+ "fall": [
+  {
+   "id": "lumb-1",
+   "text": "Kvinna 32 år. Ensamstående med två barn och arbetar i charken på Coop Forum sedan fem år. Ringa fysisk aktivitet. Hon har en mild skolios som upptäcktes under skoltiden. För fyra veckor sedan fick hon akut ryggsmärta när hon plockade varor. De följande dagarna kom en tilltagande utstrålning i höger ben. Det gör ont i ryggen när hon hostar eller nyser.",
+   "diagnos": "Lumbalt diskbråck med rotpåverkan höger",
+   "facit": {
+    "struktur": "Disk (diskbråck) med påverkan på nervrot höger, troligen L5 eller S1. Eftersom debuten var akut vid plock, smärtan ökar vid hosta och nys och utstrålningen i benet tillkom efteråt",
+    "smarttyp": "Nociceptiv mekanisk och inflammatorisk från disken eftersom hosta/nys och belastning provocerar. Neuropatisk från nervroten eftersom den strålar ut i benet",
+    "patokin": "Patokinesiologi: diskbråcket ger smärtan och troligen ett skyddande rörelsemönster",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Plock av varor i charken",
+      "varfor": "Upprepad framåtböjning och lyft belastar disken"
+     },
+     {
+      "fynd_i_fallet": "Ringa fysisk aktivitet",
+      "varfor": "Sämre bål- och vävnadskapacitet"
+     },
+     {
+      "fynd_i_fallet": "Mild skolios",
+      "varfor": "Kan ge ojämn belastning, men är sedan skoltiden och troligen liten betydelse"
+     },
+     {
+      "fynd_i_fallet": "Ensamstående med två barn",
+      "varfor": "Svårt att vila och avlasta, ev. stress"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Diskogen smärta utan rotpåverkan",
+      "diffa_bort_med": "Neurologi: sensibilitet, grovkraft, reflexer, SLR"
+     },
+     {
+      "diagnos": "Facettled",
+      "diffa_bort_med": "Dunk-test, rotationsprovokation, passiv jämfört med aktiv rörlighet"
+     },
+     {
+      "diagnos": "Myofasciell falsk ischias",
+      "diffa_bort_med": "Neurologi UA och TrP som återskapar smärtan"
+     },
+     {
+      "diagnos": "SIL",
+      "diffa_bort_med": "Gloeck och Mennell"
+     },
+     {
+      "diagnos": "Cauda equina",
+      "diffa_bort_med": "Fråga om blåsa, tarm och sadelanestesi"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Anamnes",
+      "test": "Blåsa/tarm, domning, svaghet, var benet strålar",
+      "varfor": "Utesluta cauda equina och hitta rotnivå"
+     },
+     {
+      "steg": "Inspektion i vila",
+      "test": "Deviation, lordos",
+      "varfor": "Antalgisk shift vid disk"
+     },
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "Hälgång, tågång",
+      "varfor": "Screena L4–L5 och S1–S2"
+     },
+     {
+      "steg": "Aktiv rörlighet",
+      "test": "Alla riktningar, upprepad extension",
+      "varfor": "Disk ont i flera riktningar, centralisering"
+     },
+     {
+      "steg": "Screening tester",
+      "test": "Dunk-test, foramenförsnävning, provtraktion",
+      "varfor": "Bekräfta disk och nervrot, se om traktion lättar"
+     },
+     {
+      "steg": "Neurologisk undersökning",
+      "test": "SLR/SLUMP, sensibilitet, grovkraft, reflexer",
+      "varfor": "Bestämma rotnivå"
+     },
+     {
+      "steg": "Palpation och triggerpunkter",
+      "test": "Interspinalt, QL och paraspinala muskler",
+      "varfor": "Mittlinjeömhet och skyddsspänning"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Råd och regim",
+      "motivering": "Akut disk med nervpåverkan",
+      "dos": "Vila i viloläge 10 min då och då, korta promenader, undvik tunga lyft och vridning",
+      "ki": "Cauda equina = akut remiss"
+     },
+     {
+      "atgard": "McKenzie-extension",
+      "motivering": "Om upprepad extension centraliserar",
+      "dos": "10 + 10 ggr",
+      "ki": "Periferiseras = sluta"
+     },
+     {
+      "atgard": "Traktion",
+      "motivering": "Om provtraktion lättar",
+      "dos": "Drag ca 10 s, vila, ca 15 min",
+      "ki": "Inom 1–2 v efter akut debut: vänta (debuten var för 4 v sedan, så nu okej)"
+     },
+     {
+      "atgard": "Neurodynamisk behandling",
+      "motivering": "Om SLR/SLUMP positivt",
+      "dos": "Lagring → LESS-MORE → glidning, låg dos",
+      "ki": "Får inte göra ont"
+     }
+    ],
+    "fallgropar": [
+     "Säga stenos: hon är 32 år med akut debut och hosta/nys-smärta",
+     "Hitta på neurologiska fynd: fallet nämner inga bortfall, säg vad du vill testa",
+     "Lägga för stor vikt vid skoliosen",
+     "Glömma fråga om blåsa och tarm"
+    ]
+   },
+   "kalla": "Kursens övningsfall till praktisk examination"
+  },
+  {
+   "id": "lumb-2",
+   "text": "Man 40 år. För en vecka sedan fick han ett smärthugg i ländryggen när han lyfte bakänden på skotern som kört fast i lössnö. Han har haft ryggskott av och till tidigare men nu strålar smärtan ut i höger ben och utsida fot. Han har svårt att sitta och undviker bilkörning. Han är förkyld och det gör ont när han hostar och nyser. Han har svårt att gå på tå på höger sida.",
+   "diagnos": "Lumbalt diskbråck L5–S1 med rotpåverkan höger (S1, ev. L5)",
+   "facit": {
+    "struktur": "Disk L5–S1 (diskbråck eller buktning) med påverkan på nervroten höger. Eftersom debuten var akut vid lyft, smärtan ökar vid hosta och nys och sittande, strålar till utsida fot och tågången är svag (S1)",
+    "smarttyp": "Nociceptiv mekanisk och inflammatorisk från disken. Neuropatisk från nervroten S1. Ev. nociceptiv ischemisk i skyddsspända muskler",
+    "patokin": "Patokinesiologi: diskbråcket ger smärtan och skyddsmönstret",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Tungt lyft av skotern",
+      "varfor": "Akut stor belastning på disken"
+     },
+     {
+      "fynd_i_fallet": "Tidigare ryggskott av och till",
+      "varfor": "Tyder på en disk som redan varit belastad"
+     },
+     {
+      "fynd_i_fallet": "Förkylning med hosta och nys",
+      "varfor": "Ökar trycket i disken och förvärrar"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Facettled",
+      "diffa_bort_med": "Dunk-test och passiv jämfört med aktiv rörlighet. Utstrålning till foten talar emot"
+     },
+     {
+      "diagnos": "Spinal stenos",
+      "diffa_bort_med": "Han är 40, debuten akut och sittande förvärrar"
+     },
+     {
+      "diagnos": "Myofasciell falsk ischias",
+      "diffa_bort_med": "Neurologi visar bortfall"
+     },
+     {
+      "diagnos": "Cauda equina",
+      "diffa_bort_med": "Fråga om inkontinens och känsel i underlivet"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Anamnes",
+      "test": "Blåsa/tarm, domning, dygnsvariation",
+      "varfor": "Utesluta cauda equina"
+     },
+     {
+      "steg": "Inspektion i vila",
+      "test": "Deviation, utplanad lordos",
+      "varfor": "Skyddsposition för nervroten"
+     },
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "Tågång och hälgång",
+      "varfor": "S1 och L5"
+     },
+     {
+      "steg": "Screening tester",
+      "test": "Dunk, provtraktion, foramenförsnävning höger",
+      "varfor": "Disk och nervrot"
+     },
+     {
+      "steg": "Neurologisk undersökning",
+      "test": "SLR, sensibilitet utsida fot/vad/fotrygg, EHL, eversion, akillesreflex",
+      "varfor": "Bestämma L5 eller S1"
+     },
+     {
+      "steg": "Passiv specifik rörlighet, provtraktion",
+      "test": "Generell passiv sidliggande",
+      "varfor": "Mindre ont än aktivt = disk"
+     },
+     {
+      "steg": "Palpation och triggerpunkter",
+      "test": "Spinalt, interspinalt, QL, erector, multifidi",
+      "varfor": "Skyddsspänning"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Råd och regim",
+      "motivering": "Akut skede med nervpåverkan",
+      "dos": "Sidligg med böjda ben eller ryggligg med benen på stol. Korta promenader. Undvik tunga lyft, vridning och långt sittande",
+      "ki": "Cauda equina = akut remiss"
+     },
+     {
+      "atgard": "McKenzie-extension",
+      "motivering": "Provbehandling för att centralisera",
+      "dos": "10 ggr × 2",
+      "ki": "Periferiseras = sluta"
+     },
+     {
+      "atgard": "Traktion",
+      "motivering": "Provtraktion lindrar",
+      "dos": "Ca 30 s drag, 10 s vila, 10–15 min",
+      "ki": "Bara en vecka sedan debut: vänta 1–2 v enligt kursen"
+     },
+     {
+      "atgard": "TrP-behandling QL, erector, multifidi",
+      "motivering": "Skyddsspänning",
+      "dos": "30–90 s, 1–3 ggr",
+      "ki": ""
+     },
+     {
+      "atgard": "Uppföljning",
+      "motivering": "Förväntad förbättring 3–6–9 mån",
+      "dos": "Utebliven förbättring: läkare, MR",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Börja med muskelkontrolltester i akut skede",
+     "Traktion direkt trots att det bara gått en vecka",
+     "Glömma cauda equina-frågorna"
+    ]
+   },
+   "kalla": "Kursens patientfall (Scooter diskbråck lumbal)"
+  },
+  {
+   "id": "lumb-3",
+   "text": "Man 30 år med smärta i höger ländrygg, ibland ned mot höger skinka men aldrig ned i benet. Smärtan kommer i vissa positioner, särskilt när han spelar golf. Han upplever att han inte kan kontrollera bålen lika bra under svingen och att rörelsemönstret känns förändrat. Besvären har funnits i cirka en månad och har inte blivit bättre. Arbetet fungerar men han kan inte prestera i golfen.",
+   "diagnos": "Segmentell dysfunktion / facettled L2–L3 höger med bristande bålkontroll",
+   "facit": {
+    "struktur": "Facettled/segment i höger ländrygg (i kursfallet L2–L3). Eftersom smärtan är lokal och positionsberoende, kommer vid golfens rotation och aldrig går ned i benet",
+    "smarttyp": "Nociceptiv mekanisk eftersom den provoceras i vissa positioner. Ev. inflammatorisk vid lokal irritation i segmentet",
+    "patokin": "Kinesiopatologi: han beskriver själv nedsatt bålkontroll i svingen, det förändrade rörelsemönstret överbelastar segmentet",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Golf",
+      "varfor": "Upprepad rotation och extension belastar facettleder"
+     },
+     {
+      "fynd_i_fallet": "Nedsatt bålkontroll i svingen",
+      "varfor": "Segmentet får ta mer rörelse"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Disk",
+      "diffa_bort_med": "Dunk-test, ingen utstrålning, passiv jämfört med aktiv"
+     },
+     {
+      "diagnos": "Nervrot",
+      "diffa_bort_med": "Aldrig nedanför knät. SLR och hälgång/tågång UA"
+     },
+     {
+      "diagnos": "SIL eller höft",
+      "diffa_bort_med": "FABER med avlastning och Mennell"
+     },
+     {
+      "diagnos": "Myofasciell QL",
+      "diffa_bort_med": "Palpation TrP, lat. flex ont samma sida = led"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "Golfsving",
+      "varfor": "Återskapa besväret och se kontroll i rotation"
+     },
+     {
+      "steg": "Aktiv rörlighet",
+      "test": "Extension, lat. flex och rotation höger",
+      "varfor": "Facett ger smärta i stängande riktning"
+     },
+     {
+      "steg": "Screening tester",
+      "test": "Dunk, provtraktion, FABER, Mennell",
+      "varfor": "Diffa disk, SIL, höft"
+     },
+     {
+      "steg": "Magmuskler och rörelsekontroll",
+      "test": "Buktester, rotationstest, multifidus lift, single knee ext, ASLR",
+      "varfor": "Kontroll i rotation"
+     },
+     {
+      "steg": "Ledspelstester, difftester magliggande",
+      "test": "Segmentell rörlighet sidligg och springing",
+      "varfor": "Hitta stelt/ont segment"
+     },
+     {
+      "steg": "Palpation och triggerpunkter",
+      "test": "Interspinalt och QL",
+      "varfor": "Ömt segment, TrP"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Kilmobilisering L2–L3",
+      "motivering": "Nedsatt svikt och ömhet L2–L3 i springing",
+      "dos": "3–5 s håll, 1–2 min/segment",
+      "ki": "Osteoporos, inflammation"
+     },
+     {
+      "atgard": "Rotationsövningar hemma",
+      "motivering": "Nedsatt rotation höger",
+      "dos": "10–15 ggr 2–3 ggr/dag",
+      "ki": ""
+     },
+     {
+      "atgard": "Bål: sit-ups mot motsatt knä, häldopp, multifidus lift",
+      "motivering": "Svaga nedre buk och obliquer, dålig multifidusrekrytering",
+      "dos": "Kvalitet före last",
+      "ki": ""
+     },
+     {
+      "atgard": "Rörelsekontroll single knee ext och ASLR",
+      "motivering": "Okontrollerad rotation",
+      "dos": "Stabil bål, öka hävarm",
+      "ki": ""
+     },
+     {
+      "atgard": "Töjning glutealt",
+      "motivering": "Stram glutealmuskulatur",
+      "dos": "Skönt ont",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säga disk utan stöd i fallet",
+     "Hitta på fynd om segmentnivå. Säg vilket test som hittar den",
+     "Glömma kontrolldelen som han själv beskriver"
+    ]
+   },
+   "kalla": "Kursens patientfall (Golf lumbal / led-muskel lumbal)"
+  },
+  {
+   "id": "lumb-4",
+   "text": "Kvinna 24 år, doktorand med mycket lab-arbete i stående. Hon har varit överrörlig sedan tidig ålder och har inga tidigare skador. Hon beskriver en djup molande trötthetsvärk som ett band över ländryggen. Värken blir värre ju längre hon står och hon tar många pauser och byter ställning. Hon är fysiskt inaktiv och promenerar ibland. På kvällen har hon svårt att slappna av i ryggen. Beighton 7 av 9.",
+   "diagnos": "Generell hypermobilitet med bristande rörelsekontroll och muskulär överbelastning lumbalt",
+   "facit": {
+    "struktur": "Överbelastade ytliga ryggmuskler och bakre strukturer när lokala stabiliserare inte bär överrörliga segment. Eftersom hon har Beighton 7/9, värk vid långt stående och lindring vid lägesbyte",
+    "smarttyp": "Nociceptiv mekanisk (ytterlägen i stående) och nociceptiv ischemisk (trött muskulatur som jobbar övertid)",
+    "patokin": "Kinesiopatologi: okontrollerad rörelse och hängande i ytterlägen ger värken",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Långvarigt stående lab-arbete",
+      "varfor": "Statisk belastning i ytterlägen"
+     },
+     {
+      "fynd_i_fallet": "Fysiskt inaktiv",
+      "varfor": "Nedsatt muskulär uthållighet"
+     },
+     {
+      "fynd_i_fallet": "Beighton 7/9",
+      "varfor": "Kräver mer aktiv stabilisering"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Facettled",
+      "diffa_bort_med": "Ingen smärtsam riktning i screening och segmentella test"
+     },
+     {
+      "diagnos": "SIL",
+      "diffa_bort_med": "Provokationstest negativa, ingen ensidig smärta"
+     },
+     {
+      "diagnos": "Disk/nerv",
+      "diffa_bort_med": "SLR, foramenförsnävning, dunk UA, ingen utstrålning"
+     },
+     {
+      "diagnos": "Inflammatorisk ryggsjukdom",
+      "diffa_bort_med": "Fråga om morgonstelhet och nattsmärta"
+     },
+     {
+      "diagnos": "HSD/hEDS",
+      "diffa_bort_med": "Inga sub-/luxationer, ingen smärta i många leder"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Lordos, bäckentippning, knän",
+      "varfor": "Hänger i ytterlägen"
+     },
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "Utfall, Trendelenburg, enbens knäböj",
+      "varfor": "Höft- och bålkontroll"
+     },
+     {
+      "steg": "Aktiv rörlighet",
+      "test": "Flexion",
+      "varfor": "Jämnt utslag eller bara höft"
+     },
+     {
+      "steg": "Magmuskler och rörelsekontroll",
+      "test": "Rocking, ASLR, buktester, multifidus lift, glut max/med",
+      "varfor": "Hitta okontrollerad riktning och svaghet"
+     },
+     {
+      "steg": "Palpation och triggerpunkter",
+      "test": "Erector, TS, QL",
+      "varfor": "Ömhet och TrP"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information och ergonomi",
+      "motivering": "Stående arbete, undvika ytterlägen",
+      "dos": "Variera ställning",
+      "ki": "Stretcha inte ryggen för stelhetskänslan, det är muskelförsvar"
+     },
+     {
+      "atgard": "Aktivering bål (obliquer, TrA) och bäckenposition",
+      "motivering": "Saknar aktivering av obliquer",
+      "dos": "3 × 10, 2 ggr/dag vecka 1–3",
+      "ki": ""
+     },
+     {
+      "atgard": "Stegrad styrka: Pallof press, dead bug, goodmorning, sidoplanka",
+      "motivering": "Svag glut, hamstrings, bål",
+      "dos": "3 × 10, 3–4 dagar/vecka från vecka 4",
+      "ki": "Teknik före vikt"
+     },
+     {
+      "atgard": "Dynamisk töjning rectus femoris/iliopsoas",
+      "motivering": "Stram i Thomas test",
+      "dos": "2–3 min",
+      "ki": "Hypermobil: försiktig töjning"
+     }
+    ],
+    "fallgropar": [
+     "Föreslå mobilisering av hypermobila segment",
+     "Hitta på segmentfynd. Fallet säger bara värk och Beighton"
+    ]
+   },
+   "kalla": "Kursens patientfall (Hypermobil 24-årig doktorand)"
+  },
+  {
+   "id": "lumb-5",
+   "text": "Man 71 år, pensionerad snickare. Under två år har han fått tilltagande värk i ländryggen och båda benen när han går. Efter ungefär 300 meter måste han stanna och sätta sig, då går det över efter några minuter. Han går längre om han lutar sig över en kundvagn. Cykling går bra. Han har ingen värk när han sitter. Han har högt blodtryck som är medicinerat.",
+   "diagnos": "Lumbal spinal stenos",
+   "facit": {
+    "struktur": "Förträngd spinalkanal av degeneration (facettledshypertrofi, lig. flavum, diskbuktning). Eftersom han är 71 år, debuten är smygande, benen värker bilateralt vid gång och det lättar sittande och framåtböjd",
+    "smarttyp": "Neuropatisk (neurogen claudicatio) eftersom bensymtomen kommer av tryck på nervstrukturer. Nociceptiv mekanisk från degenererade leder i ryggen",
+    "patokin": "Patokinesiologi: förträngningen gör att han söker flexion (kundvagn, cykel) och undviker extension",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "71 år",
+      "varfor": "Degeneration ökar med åldern"
+     },
+     {
+      "fynd_i_fallet": "Snickare i många år",
+      "varfor": "Lång fysisk belastning på ryggen"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Diskbråck med rotpåverkan",
+      "diffa_bort_med": "Smygande, bilateralt, bättre sittande. Disk är akut och värre sittande"
+     },
+     {
+      "diagnos": "Vaskulär claudicatio",
+      "diffa_bort_med": "Lättar han av att bara stå still eller måste han böja sig/sitta? Cykling går bra talar för stenos. Pulsar"
+     },
+     {
+      "diagnos": "Höftartros",
+      "diffa_bort_med": "Höftrörlighet, ljumsksmärta, Gloeck"
+     },
+     {
+      "diagnos": "Facettledsartros utan stenos",
+      "diffa_bort_med": "Bensymtom saknas vid bara facett"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Anamnes",
+      "test": "Blåsa/tarm, gångsträcka, nattsmärta",
+      "varfor": "Röda flaggor och följa förlopp"
+     },
+     {
+      "steg": "Aktiv rörlighet",
+      "test": "Extension och flexion",
+      "varfor": "Ext ska provocera, flex lindra"
+     },
+     {
+      "steg": "Screening tester",
+      "test": "Foramenförsnävning och provtraktion",
+      "varfor": "Provocera eller lätta bensymtom"
+     },
+     {
+      "steg": "Neurologisk undersökning",
+      "test": "Sensibilitet, grovkraft, reflexer bilateralt",
+      "varfor": "Bortfall"
+     },
+     {
+      "steg": "Ledspelstester, difftester magliggande",
+      "test": "Segmentell rörlighet, springing",
+      "varfor": "Stela segment"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information och gångträning med pauser",
+      "motivering": "Gångsträckan begränsas av symtomen",
+      "dos": "Dagliga promenader med vila i flexion, cykel för kondition",
+      "ki": "Progredierande neurologi eller blåspåverkan: läkare"
+     },
+     {
+      "atgard": "Flexionsövningar",
+      "motivering": "Flexion lindrar",
+      "dos": "Knä mot bröst, katt-ko 10–15 ggr 2–3 ggr/dag",
+      "ki": "",
+      "osaker": true
+     },
+     {
+      "atgard": "Kilmobilisering för flexion",
+      "motivering": "Om springing visar stela segment",
+      "dos": "1–2 min per segment",
+      "ki": "Osteoporos"
+     },
+     {
+      "atgard": "Bål- och höftstyrka",
+      "motivering": "Om muskeltest visar svaghet",
+      "dos": "Gradvis",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säga diskbråck för att det strålar i benen",
+     "Glömma vaskulär diff",
+     "Föreslå McKenzie-extension: extension provocerar stenos"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån Stor lumbal (stenoskriterier)"
+  }
+ ]
+}

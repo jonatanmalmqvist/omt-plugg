@@ -1,0 +1,1928 @@
+{
+ "id": "hoft",
+ "namn": "Höft och lår",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "5.-Höft.pdf, s. 1",
+   "punkter": [
+    {
+     "vad": "Smärtans utbredning: ljumske, framsida lår mot knä",
+     "varfor": "typiskt för höftleden (höftleden innerveras främst av L3)"
+    },
+    {
+     "vad": "Ljumske och insida lår",
+     "varfor": "kan komma från n. obturatorius"
+    },
+    {
+     "vad": "Runt trochanter major",
+     "varfor": "trochantern själv (gluteal tendinopati) eller n. cutaneus femoris lateralis"
+    },
+    {
+     "vad": "Smärta i rygg och höft samtidigt eller var för sig?",
+     "varfor": "ländrygg och SIL kan ge smärta runt höften, styr difftesterna"
+    },
+    {
+     "vad": "Vilka rörelser och positioner ger ont?",
+     "varfor": "ont i huksittande kan vara ledrelaterat"
+    },
+    {
+     "vad": "Låsning eller huggande?",
+     "varfor": "kan vara associerat med FAI eller labrum"
+    },
+    {
+     "vad": "Krepitationer?",
+     "varfor": "kan vara associerat med degenerativa besvär"
+    },
+    {
+     "vad": "Dygnsvariation och i vilken position",
+     "varfor": "ligger hen på strukturen eller töjs den? Morgonstelhet under 30 min talar för artros, över 30 min för inflammation"
+    },
+    {
+     "vad": "Debut, förlopp och smärtklassificering",
+     "varfor": "smygande eller trauma, styr struktur och smärttyp"
+    },
+    {
+     "vad": "Host- och nyssmärta i rygg eller ben?",
+     "varfor": "ja talar för ländrygg (disk, nervrot), då ryggscreening och neurologi"
+    },
+    {
+     "vad": "Röda flaggor",
+     "varfor": "feber, viktnedgång, tidigare cancer (prostata hos äldre män), konstant nattsmärta, kortison eller alkohol (höftkotsnekros), trauma eller osteoporos (fraktur)"
+    },
+    {
+     "vad": "Mål, funktion och oro",
+     "varfor": "PSFS eller HOOS, behandlingen ska matcha målet. Gula flaggor som rädsla för belastning"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "5.-Höft.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Hållning med käpp mot referenspunkter",
+     "varfor": "hållningen kan visa svag eller stel muskulatur runt höften"
+    },
+    {
+     "vad": "Knä- och fotställning (fotvalv)",
+     "varfor": "påverkar hur höften belastas"
+    },
+    {
+     "vad": "Utåt- eller inåtroterad femur, rotation av hela benet",
+     "varfor": "kan tyda på ante- eller retroversion"
+    },
+    {
+     "vad": "Roterad fot, underben eller hela benet?",
+     "varfor": "visar var rotationen sitter"
+    },
+    {
+     "vad": "Muskulatur",
+     "varfor": "atrofi syns ofta vid neurologisk störning"
+    }
+   ]
+  },
+  {
+   "steg": "Bäckenställning",
+   "kalla": "5.-Höft.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "SIPS, SIAS och cristakant i frontalplan: nivåer",
+     "varfor": "benlängdsskillnad, QL, svaga abduktorer på höga sidan eller styva abduktorer på låga sidan"
+    },
+    {
+     "vad": "SIPS och SIAS i sagittalplan: bäckentippning",
+     "varfor": "stram TFL (tippningen försvinner i bredstående) eller stram iliopsoas"
+    },
+    {
+     "vad": "SIAS och os pubis på en sida",
+     "varfor": "bäckenrotation"
+    },
+    {
+     "vad": "Sätesmuskulatur: hypo- eller hypertrofi (även M gluteus medius)",
+     "varfor": "visar nedsatt eller ökad användning"
+    }
+   ]
+  },
+  {
+   "steg": "Funktionella test",
+   "kalla": "5.-Höft.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Gånganalys: hälta, steglängd, belastningstid, vaggande gång",
+     "varfor": "smärta eller svaga abduktorer syns i gången"
+    },
+    {
+     "vad": "Avklädning, sätta sig och resa sig, trappgång/pall/step-up",
+     "varfor": "funktion kopplad till patientens besvär"
+    },
+    {
+     "vad": "Stående belastad inåtrotation med hela bäckenet",
+     "varfor": "första position som blir inskränkt"
+    },
+    {
+     "vad": "Trendelenburg test (hip hike 30 s)",
+     "varfor": "abduktorfunktion"
+    },
+    {
+     "vad": "Pricktest",
+     "varfor": "mer utslagsgivande än Trendelenburg"
+    },
+    {
+     "vad": "Palpera femur vid tyngdöverföring, ett lår i taget",
+     "varfor": "okontrollerad rotation vid belastning"
+    },
+    {
+     "vad": "SKB och huksittande (först raka fötter, sedan utåtroterade)",
+     "varfor": "huksittande provocerar leden (FAI, artros)"
+    },
+    {
+     "vad": "Utfallssteg och balanstest (om möjligt SOLEC)",
+     "varfor": "svårighet efter patientens status"
+    }
+   ]
+  },
+  {
+   "steg": "Provokation/avlastning (Gloeck)",
+   "kalla": "5.-Höft.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Belasta onda sidan till smärtgräns och ge traktion i höftleden via tuber ischii",
+     "varfor": "minskar smärtan är det sannolikt höften"
+    },
+    {
+     "vad": "Öka kompression genom att trycka ileum kaudalt",
+     "varfor": "ökar smärtan talar det för höftleden"
+    }
+   ]
+  },
+  {
+   "steg": "Screening höft–ländrygg",
+   "kalla": "5.-Höft.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Foramenförsnävning: extension, lateral flexion och rotation åt samma håll",
+     "varfor": "provocerar ländryggen"
+    },
+    {
+     "vad": "Framåtböjning smärtar: böj i höft med rak stabil rygg",
+     "varfor": "smärtar det fortfarande är det sannolikt höften"
+    },
+    {
+     "vad": "Lateral flexion mot onda sidan smärtar: gör om sittande",
+     "varfor": "försvinner smärtan sittande är det sannolikt höften"
+    },
+    {
+     "vad": "Extension smärtar: gör om sittande",
+     "varfor": "försvinner smärtan sittande är det sannolikt höften"
+    }
+   ]
+  },
+  {
+   "steg": "Sittande: rörlighet och muskelfunktion",
+   "kalla": "5.-Höft.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Sittande höftflexion med kontrollerad ländrygg och fötterna fria",
+     "varfor": "M iliacus (M psoas major) i inner range"
+    },
+    {
+     "vad": "Sittande inåtrotation: ROM och styrka inner range",
+     "varfor": "nedsatt inåtrotation är vanligt vid artros och FAI"
+    },
+    {
+     "vad": "Sittande utåtrotation: ROM och styrka inner range",
+     "varfor": "jämför sidor"
+    },
+    {
+     "vad": "Slumptest vid behov",
+     "varfor": "nervpåverkan från ländryggen"
+    }
+   ]
+  },
+  {
+   "steg": "Ryggliggande: ledrörlighet",
+   "kalla": "5.-Höft.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Viloposition med raka ben, kontrollera fotposition och rotation in och ut",
+     "varfor": "totala rörelseomfånget ca 80–85 grader"
+    },
+    {
+     "vad": "Passiv och aktiv rörlighet med endfeel: flexion 120–130, utåtrotation ca 45, inåtrotation ca 35–40, abduktion 40–45, adduktion 20–25",
+     "varfor": "kapsulärt mönster: inåtrotation, extension, abduktion, flexion"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstest",
+   "kalla": "5.-Höft.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "Traktion i femurs längsriktning (fig 72a)",
+     "varfor": "endfeel och smärta i leden"
+    },
+    {
+     "vad": "Traktion lateralt i viloläge (fig 74a)",
+     "varfor": "endfeel och smärta i leden"
+    }
+   ]
+  },
+  {
+   "steg": "Specifika test",
+   "kalla": "5.-Höft.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "Patricks/FABER-test",
+     "varfor": "FAI, sens 82 % och spec 25 %"
+    },
+    {
+     "vad": "Modifierad Patriks test vid smärta: stabilisera SIAS, stabilisera SIL, ge traktion i höft",
+     "varfor": "skiljer länd, SIL och höft"
+    },
+    {
+     "vad": "FADDIR (90 graders flexion, max adduktion, sedan inåtrotation)",
+     "varfor": "FAI och labrumskada, sens 94 % och spec 8 %"
+    }
+   ]
+  },
+  {
+   "steg": "Nervtester",
+   "kalla": "5.-Höft.pdf, s. 4",
+   "punkter": [
+    {
+     "vad": "SLR vid behov",
+     "varfor": "neurodynamik, diffa nerv"
+    },
+    {
+     "vad": "Motorik, sensibilitet och reflexer L3–S1 vid behov",
+     "varfor": "rotpåverkan från ländryggen"
+    },
+    {
+     "vad": "Nervspecifikt sträck och palpation: N ischiadicus, N tibialis, N peroneus communis, N suralis",
+     "varfor": "perifer nervpåverkan"
+    }
+   ]
+  },
+  {
+   "steg": "Muskulära tester",
+   "kalla": "5.-Höft.pdf, s. 5",
+   "punkter": [
+    {
+     "vad": "Höftflexor (L2): grov kraft genom full range",
+     "varfor": "styrka och styrkelucka"
+    },
+    {
+     "vad": "Thomas test: M iliopsoas, M tensor fascia latae, M rectus femoris",
+     "varfor": "muskulär längd"
+    },
+    {
+     "vad": "M semimembranosus/M semitendinosus och M biceps femoris",
+     "varfor": "muskulär längd"
+    },
+    {
+     "vad": "Adduktorer (långa och korta): styrka och längd",
+     "varfor": "ljumskbesvär"
+    },
+    {
+     "vad": "M gluteus medius/M piriformis och djupa utåtrotatorer",
+     "varfor": "muskulär längd"
+    },
+    {
+     "vad": "Active straight leg raising",
+     "varfor": "belastningsöverföring och kontroll"
+    },
+    {
+     "vad": "Okontrollerad ventral glidning: palpera trochanter major vid passiv och aktiv höftflexion",
+     "varfor": "trochantern glider framåt (Kinetic control)"
+    }
+   ]
+  },
+  {
+   "steg": "Magliggande: ledrörlighet",
+   "kalla": "5.-Höft.pdf, s. 5",
+   "punkter": [
+    {
+     "vad": "Aktiv och passiv rörlighet: extension ca 15–20, inåtrotation ca 35–40, utåtrotation ca 45",
+     "varfor": "jämför med ryggliggande och sidor"
+    },
+    {
+     "vad": "Craig's test: palpera trochanter major där den är mest prominent",
+     "varfor": "normalt (8)12–15 graders inåtrotation, över 15 anteversion, under 8 retroversion"
+    },
+    {
+     "vad": "3-steg Menell's test: stabilisera höft, sacrum, ländrygg",
+     "varfor": "differentierar höft, länd och bäcken"
+    }
+   ]
+  },
+  {
+   "steg": "Magliggande: muskelfunktion",
+   "kalla": "5.-Höft.pdf, s. 6",
+   "punkter": [
+    {
+     "vad": "M hamstrings styrka: statiskt 70 och 90 grader och dynamiskt",
+     "varfor": "styrka och smärta"
+    },
+    {
+     "vad": "Aktivering M biceps femoris eller mediala hamstrings: lyft fötterna mot taket med 90 graders knäflexion",
+     "varfor": "utåtrotation av låret = dominans av M biceps femoris"
+    },
+    {
+     "vad": "M gluteus maximus inner range",
+     "varfor": "styrka i inre bana"
+    },
+    {
+     "vad": "Aktivering M gluteus maximus och M hamstrings vid höftextension",
+     "varfor": "hamstrings först talar för svag gluteus maximus"
+    }
+   ]
+  },
+  {
+   "steg": "Sidliggande: muskelfunktion",
+   "kalla": "5.-Höft.pdf, s. 6",
+   "punkter": [
+    {
+     "vad": "Musslan: dynamiskt och grov kraft",
+     "varfor": "höftens utåtrotatorer"
+    },
+    {
+     "vad": "Abduktion: M gluteus medius/M gluteus minimus främre del, dynamiskt (inner range) och grov kraft",
+     "varfor": "svaga abduktorer"
+    },
+    {
+     "vad": "Femoralis-slumptest vid behov",
+     "varfor": "N femoralis"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "5.-Höft.pdf, s. 6–7",
+   "punkter": [
+    {
+     "vad": "Ryggliggande: SIAS–SIAI, lig inguinale, N cutaneus femoris lateralis",
+     "varfor": "nervsmärta lateralt på låret"
+    },
+    {
+     "vad": "IVAN: V femoralis, A femoralis, N femoralis",
+     "varfor": "kärl och nerv i ljumsken"
+    },
+    {
+     "vad": "Os pubis och symfysligamenten, caput femoris, trochanter major",
+     "varfor": "ömhet över ben och fästen"
+    },
+    {
+     "vad": "TFL och tractus iliotibialis, adduktorer, M psoas major, M iliacus, M rectus femoris, M vastus medialis och lateralis",
+     "varfor": "triggerpunkter och myofasciell smärta"
+    },
+    {
+     "vad": "Magliggande: N ischiadicus",
+     "varfor": "nervömhet"
+    },
+    {
+     "vad": "Magliggande: M gluteus maximus, medius och minimus, hamstrings, M piriformis",
+     "varfor": "triggerpunkter och myofasciell smärta"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Höftartros",
+   "kanns_igen_pa": [
+    "45–70 år",
+    "smygande debut utan trauma",
+    "belastningssmärta i ljumske, ibland mot knä",
+    "morgonstelhet under 30 min och startsvårigheter",
+    "svårt med strumpor, skor och att kliva in i bil"
+   ],
+   "struktur": "Höftleden: ledbrosk, subkondralt ben och kapsel",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och lindras av vila (inflammatorisk inslag om vilovärk eller svullnad)",
+   "patokin": "Patokinesiologi eftersom ledförändringen ger stel kapsel och nedsatt rörelse i kapsulärt mönster, som i sin tur ger hälta och svaga gluteer",
+   "bidragande_leta_efter": [
+    "ålder",
+    "tungt fysiskt arbete",
+    "tidigare idrott med hög belastning (möjlig CAM)",
+    "övervikt",
+    "ärftlighet",
+    "låg fysisk aktivitet och dekonditionering",
+    "rädsla för belastning"
+   ],
+   "diff": [
+    {
+     "diagnos": "Ländrygg, L2–L4-radikulopati",
+     "skiljer_sig": "smärtan varierar med ryggens rörelser, normal höftrörlighet",
+     "diffa_bort_med": "ryggscreening, foramenförsnävning, neurologi L3–S1, femoralis-slump"
+    },
+    {
+     "diagnos": "SIL",
+     "skiljer_sig": "smärta vid SIPS",
+     "diffa_bort_med": "modifierad Patrick, Mennells test"
+    },
+    {
+     "diagnos": "Gluteal tendinopati",
+     "skiljer_sig": "lateral smärta, inåtrotation oftast normal",
+     "diffa_bort_med": "palpation trochanter, 30 s enbensstående"
+    },
+    {
+     "diagnos": "FAI eller labrum",
+     "skiljer_sig": "yngre, klick eller låsning, ingen global kapsulär inskränkning",
+     "diffa_bort_med": "ålder, ROM-mönster, FADDIR ensam räcker inte"
+    },
+    {
+     "diagnos": "Röda flaggor: fraktur, malignitet, höftkotsnekros, septisk artrit",
+     "skiljer_sig": "trauma, nattsmärta, viktnedgång, kortison/alkohol, feber",
+     "diffa_bort_med": "anamnes, remiss vid misstanke"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Funktionella test",
+     "test": "Trendelenburg",
+     "positivt_betyder": "nedsatt abduktorfunktion att träna"
+    },
+    {
+     "steg": "Provokation/avlastning (Gloeck)",
+     "test": "Gloeck",
+     "positivt_betyder": "mindre smärta vid traktion talar för höftleden"
+    },
+    {
+     "steg": "Ryggliggande: ledrörlighet",
+     "test": "ROM med endfeel",
+     "positivt_betyder": "inåtrotation, extension, abduktion, flexion nedsatta (kapsulärt mönster) med hårt kapsulärt endfeel"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Traktion fig 72a och 74a",
+     "positivt_betyder": "nedsatt och smärtsamt ledspel"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "FABER och modifierad Patrick",
+     "positivt_betyder": "ljumsksmärta som minskar med traktion talar för höft"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information: artros är inte förslitning, leden behöver belastning",
+     "motivering": "rädsla för belastning och låg aktivitet förvärrar",
+     "dos": "smärta upp till 5/10 under träning ok om den är tillbaka nästa morgon",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Smärtlindrande traktion kaudalt i viloläge (Kaltenborn fig 72)",
+     "motivering": "Gloeck och traktion minskade smärtan",
+     "dos": "grad I–II, intermittent 30 s, ca 15 min",
+     "ki": "inflammerad led för grad III, hårt endfeel"
+    },
+    {
+     "atgard": "Mulligan i 4-fota för ökad inåtrotation",
+     "motivering": "inåtrotation mest nedsatt i kapsulärt mönster",
+     "dos": "gunga fram och bak med slynga proximalt om låret",
+     "ki": "ökad smärta under mob"
+    },
+    {
+     "atgard": "Glidmob caput ventralt (fig 75b)",
+     "motivering": "nedsatt extension och nedsatt ventralt ledspel",
+     "dos": "grad III i ytterläget, 30 s drag och 10 s vila, ca 10 min",
+     "ki": "patienten vill inte, ledinflammation, osteoporos, hypermobilitet"
+    },
+    {
+     "atgard": "Belastad styrketräning: sidliggande abduktion, bäckenlyft, step-up, sidoplanka, enbensövningar",
+     "motivering": "nedsatt gluteus medius och maximus, positiv Trendelenburg",
+     "dos": "2–3 set × 10–15, progression varje vecka",
+     "ki": "backa om smärtan inte gått tillbaka nästa dag"
+    },
+    {
+     "atgard": "Artrosskola (BOA), viktnedgång, gånghjälpmedel vid behov",
+     "motivering": "övervikt och nedsatt gångförmåga",
+     "dos": "150 min fysisk aktivitet per vecka",
+     "ki": "inga"
+    }
+   ]
+  },
+  {
+   "namn": "Femoroacetabulärt impingement (FAI) och labrumskada",
+   "kanns_igen_pa": [
+    "20–50 år, idrottare",
+    "ljumsksmärta vid djup höftflexion och rotation",
+    "låsning, huggande eller klick",
+    "svårt att huksitta"
+   ],
+   "struktur": "Benpålagring på collum femoris (CAM) eller acetabulum (pincer) som klämmer labrum och brosk",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer i bestämda inklämmande lägen",
+   "patokin": "Patokinesiologi eftersom formförändringen begränsar flexion och inåtrotation",
+   "bidragande_leta_efter": [
+    "hög belastning på tillväxtzonen i ungdomen (fotboll)",
+    "idrott med djup flexion och rotation",
+    "rest efter fysiolys",
+    "nedsatt höftkontroll"
+   ],
+   "diff": [
+    {
+     "diagnos": "Höftartros",
+     "skiljer_sig": "äldre, global kapsulär inskränkning",
+     "diffa_bort_med": "ålder och ROM-mönster"
+    },
+    {
+     "diagnos": "Adduktor- eller iliopsoasrelaterad ljumsksmärta",
+     "skiljer_sig": "smärta vid kontraktion och palpation av senfästet, fri passiv rörlighet",
+     "diffa_bort_med": "motståndstest, Thomas test, palpation"
+    },
+    {
+     "diagnos": "Okontrollerad ventral glidning",
+     "skiljer_sig": "rörelsekontrollproblem utan benförändring",
+     "diffa_bort_med": "KC-test forward glide"
+    },
+    {
+     "diagnos": "Stressfraktur collum",
+     "skiljer_sig": "gradvis ökande belastningssmärta, svårt att belasta",
+     "diffa_bort_med": "anamnes, remiss för röntgen"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Funktionella test",
+     "test": "Huksittande",
+     "positivt_betyder": "smärta eller stopp"
+    },
+    {
+     "steg": "Ryggliggande: ledrörlighet",
+     "test": "flexion och inåtrotation",
+     "positivt_betyder": "nedsatt med smärta i ytterläget, inte kapsulärt mönster"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "FADDIR",
+     "positivt_betyder": "ljumsksmärta, men spec bara 8 %"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "FABER",
+     "positivt_betyder": "sens 82 %, spec 25 %"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion eller glidmobilisering",
+     "motivering": "nedsatt ledspel och flexion",
+     "dos": "grad III, 30 s drag och 10 s vila",
+     "ki": "hårt endfeel"
+    },
+    {
+     "atgard": "Aktivitetsanpassning och teknikkorrigering",
+     "motivering": "smärta i djup flexion och rotation",
+     "dos": "undvik provocerande ytterlägen",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Koordinationsträning av höftens muskulatur, töjning av stram muskulatur",
+     "motivering": "nedsatt höftkontroll och strama muskler i testerna",
+     "dos": "2–3 set × 10–15",
+     "ki": "töj bara det som är stramt i längdtestet"
+    },
+    {
+     "atgard": "Ev. operation",
+     "motivering": "kvarstående besvär trots träning",
+     "dos": "remiss",
+     "ki": "inga"
+    }
+   ]
+  },
+  {
+   "namn": "Gluteal tendinopati (trokantärt smärtsyndrom)",
+   "kanns_igen_pa": [
+    "oftast kvinna kring 55 år",
+    "smärta på höftens utsida",
+    "ont vid sidoliggande, gång och trappor",
+    "ont av att sitta med benen i kors"
+   ],
+   "struktur": "Senorna till gluteus medius och minimus vid trochanter major, ibland bursa",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och kompression mot trochantern",
+   "patokin": "Kinesiopatologi eftersom höftadduktion (stå på ett ben med höften ut, korsade ben) komprimerar senan mot trochantern",
+   "bidragande_leta_efter": [
+    "höftadduktion i stående och sömnläge",
+    "svaga abduktorer (23–32 % svagare)",
+    "övervikt",
+    "ökad gång- eller trappbelastning"
+   ],
+   "diff": [
+    {
+     "diagnos": "Höftartros",
+     "skiljer_sig": "ljumsksmärta, kapsulärt mönster",
+     "diffa_bort_med": "inåtrotation normal vid tendinopati"
+    },
+    {
+     "diagnos": "Meralgia paraesthetica",
+     "skiljer_sig": "brännande eller domnande lateralt lår, påverkas inte av höftrörelser",
+     "diffa_bort_med": "tryck medialt om SIAS, sensibilitet"
+    },
+    {
+     "diagnos": "Refererad smärta från ländrygg (L5)",
+     "skiljer_sig": "utstrålning nedom knät, neurologiska fynd",
+     "diffa_bort_med": "ryggscreening, SLR, neurologi"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Funktionella test",
+     "test": "30 s enbensstående / Trendelenburg",
+     "positivt_betyder": "provocerar lateral smärta, svag abduktion"
+    },
+    {
+     "steg": "Sidliggande: muskelfunktion",
+     "test": "abduktion i sidliggande",
+     "positivt_betyder": "svag gluteus medius"
+    },
+    {
+     "steg": "Palpation",
+     "test": "trochanter major",
+     "positivt_betyder": "ömhet över senfästet"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Utbildning: undvik höga grader av adduktion (sova, stå, korsa benen)",
+     "motivering": "kompression vid trochantern driver smärtan",
+     "dos": "från första besöket",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Isometrisk abduktion",
+     "motivering": "smärta och svag abduktion",
+     "dos": "håll 5–10 s, 5–10 ggr, 1–2 set, minst 2 ggr/dag",
+     "ki": "ingen rörelse, ingen smärta"
+    },
+    {
+     "atgard": "Progression: bäckenlyft, funktionell belastning (knäböj till enbensknäböj), tung långsam belastning",
+     "motivering": "svag abduktion och nedsatt funktion",
+     "dos": "lätt varje dag och 3 tunga pass/vecka, smärta 0–3 fortsätt, 4–6 justera, 7–10 avbryt",
+     "ki": "ingen töjning, ingen musslan, inga tvära friktioner vid bursit, kortison skadar senan"
+    }
+   ]
+  },
+  {
+   "namn": "Okontrollerad ventral glidning (femoral anterior glide)",
+   "kanns_igen_pa": [
+    "yngre idrottare med mycket höftextension (gymnastik, löpning)",
+    "främre höft- eller ljumsksmärta vid flexion och extension"
+   ],
+   "struktur": "Främre mjukdelar i höften: främre kapsel, labrum, iliopsoas",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer av en viss rörelse",
+   "patokin": "Kinesiopatologi eftersom caput glider för mycket framåt vid rörelse och belastar främre strukturer",
+   "bidragande_leta_efter": [
+    "hamstringsdominant extension",
+    "svag rotatorkuff i höften (djupa utåtrotatorer, psoas)",
+    "stram piriformis",
+    "ökad anteversion"
+   ],
+   "diff": [
+    {
+     "diagnos": "FAI eller labrum",
+     "skiljer_sig": "låsning, smärta i FADDIR-läget",
+     "diffa_bort_med": "FADDIR, ROM"
+    },
+    {
+     "diagnos": "Iliopsoasrelaterad ljumsksmärta",
+     "skiljer_sig": "ömt distalt om lig. inguinale, smärta i Thomas",
+     "diffa_bort_med": "palpation och motstånd"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Muskulära tester",
+     "test": "KC forward glide (aktiv SLR med palperad trochanter)",
+     "positivt_betyder": "trochantern glider framåt"
+    },
+    {
+     "steg": "Magliggande: muskelfunktion",
+     "test": "aktiveringsordning glut max och hamstrings vid extension",
+     "positivt_betyder": "hamstrings först"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "SLURP: dra in höften i skålen, hälglid till hällyft",
+     "motivering": "positivt forward glide-test",
+     "dos": "självpalpera trochantern, 2–3 set × 10",
+     "ki": "inga"
+    },
+    {
+     "atgard": "Gluteusdominant extension och 4-fota rocking med bibehållen svank",
+     "motivering": "hamstringsdominant extension",
+     "dos": "2–3 set × 10",
+     "ki": "inga"
+    }
+   ]
+  },
+  {
+   "namn": "Adduktorrelaterad ljumsksmärta",
+   "kanns_igen_pa": [
+    "idrottare med sprint och riktningsförändringar",
+    "smärta medialt i ljumsken vid os pubis"
+   ],
+   "struktur": "Adduktorernas senfäste vid os pubis (främst adductor longus)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning av muskeln",
+   "patokin": "Kinesiopatologi eftersom överbelastning av adduktorerna ger smärta i fästet",
+   "bidragande_leta_efter": [
+    "svaga adduktorer",
+    "snabb ökning av belastning",
+    "idrott med kick och riktningsförändring"
+   ],
+   "diff": [
+    {
+     "diagnos": "Höftled (artros, FAI)",
+     "skiljer_sig": "nedsatt passiv rörlighet",
+     "diffa_bort_med": "ROM, FADDIR, Gloeck"
+    },
+    {
+     "diagnos": "Ljumskbråck",
+     "skiljer_sig": "utbuktning, smärta vid hosta och krystning",
+     "diffa_bort_med": "palpation av ljumskkanalen, remiss"
+    },
+    {
+     "diagnos": "N. obturatorius",
+     "skiljer_sig": "sensibilitet medialt lår, adduktorsvaghet utan smärta",
+     "diffa_bort_med": "neurologi"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Muskulära tester",
+     "test": "adduktion mot motstånd",
+     "positivt_betyder": "smärta i ljumsken"
+    },
+    {
+     "steg": "Palpation",
+     "test": "os pubis och adductor longus",
+     "positivt_betyder": "ömt fäste"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Adduktorträning i progression: bollpress, sidliggande lyft, Köpenhamnsplanka kort till lång hävarm",
+     "motivering": "smärta och svaghet vid adduktion mot motstånd",
+     "dos": "2–3 set × 10–15, progression efter smärta",
+     "ki": "inga"
+    }
+   ]
+  },
+  {
+   "namn": "Hamstringssträckning",
+   "kanns_igen_pa": [
+    "plötslig smärta baksida lår vid sprint eller hög spark",
+    "fick avbryta aktiviteten",
+    "ibland blåmärke"
+   ],
+   "struktur": "Muskel-senövergången i hamstrings, vid sprint oftast biceps femoris långa huvud",
+   "smarttyp": "Nociceptiv inflammatorisk i akutfasen eftersom det är en färsk vävnadsskada, sedan mekanisk",
+   "patokin": "Kinesiopatologi eftersom en snabb excentrisk belastning översteg muskelns kapacitet",
+   "bidragande_leta_efter": [
+    "tidigare hamstringsskada (2,7 ggr risk)",
+    "dålig uppvärmning",
+    "svaghet eller obalans fram och bak",
+    "snabb ökning av belastning",
+    "sömn och återhämtning"
+   ],
+   "diff": [
+    {
+     "diagnos": "Lumbal radikulopati / n. ischiadicus",
+     "skiljer_sig": "utstrålning nedom knät, neurologiska fynd",
+     "diffa_bort_med": "SLR med dorsalflex, slump, neurologi"
+    },
+    {
+     "diagnos": "Proximal hamstringstendinopati",
+     "skiljer_sig": "smygande debut, smärta vid sittande vid tuber",
+     "diffa_bort_med": "anamnes, palpation"
+    },
+    {
+     "diagnos": "Total ruptur eller avulsion",
+     "skiljer_sig": "stor defekt, kraftig svaghet",
+     "diffa_bort_med": "palpation, remiss"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Muskulära tester",
+     "test": "muskellängd hamstrings",
+     "positivt_betyder": "nedsatt med smärta"
+    },
+    {
+     "steg": "Magliggande: muskelfunktion",
+     "test": "isometrisk knäflexion och höftextension",
+     "positivt_betyder": "smärta och svaghet"
+    },
+    {
+     "steg": "Palpation",
+     "test": "biceps femoris muskelbuk",
+     "positivt_betyder": "lokal ömhet, ev. defekt"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "L-protokollet: extender, diver, glider",
+     "motivering": "excentrisk belastning i lång muskellängd matchar skademekanismen",
+     "dos": "efter smärta, progression över veckor",
+     "ki": "inte smärta över ca 3–4/10"
+    },
+    {
+     "atgard": "Nordic hamstrings, enbens höftlyft, enbens RDL",
+     "motivering": "nedsatt styrka",
+     "dos": "3 × 6–10",
+     "ki": "inte i akutfasen"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "Höftartros",
+   "b": "FAI / labrum",
+   "skiljer": [
+    "ålder 45–70 mot 20–50",
+    "global kapsulär inskränkning mot smärta i ytterläget",
+    "morgonstelhet mot låsning och klick",
+    "FADDIR positivt i båda, säger lite ensamt"
+   ]
+  },
+  {
+   "a": "Höftartros",
+   "b": "Gluteal tendinopati",
+   "skiljer": [
+    "ljumske mot utsida höft",
+    "inåtrotation nedsatt mot normal",
+    "ömt framför leden mot ömt över trochantern",
+    "Gloeck lindrar mot 30 s enbensstående provocerar"
+   ]
+  },
+  {
+   "a": "Höftsmärta",
+   "b": "Refererad smärta från ländrygg",
+   "skiljer": [
+    "Gloeck och traktion lindrar mot ingen effekt",
+    "smärtan borta när ländryggen testas sittande",
+    "host- och nyssmärta",
+    "neurologi och foramenförsnävning"
+   ]
+  },
+  {
+   "a": "Höftled",
+   "b": "SIL",
+   "skiljer": [
+    "modifierad Patrick: traktion lindrar = höft",
+    "Mennells steg 1 = höft, steg 2 = SIL",
+    "smärta vid SIPS mot ljumske"
+   ]
+  },
+  {
+   "a": "Knäsmärta från höften",
+   "b": "Knäartros",
+   "skiljer": [
+    "höft-ROM i kapsulärt mönster mot knä-ROM nedsatt",
+    "knät utan anmärkning vid undersökning",
+    "höftartros ger ofta knäsmärta"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "kapselmonster",
+   "q": "Vilken rörelse är mest nedsatt när höftens kapsel är stel?",
+   "a": "Inåtrotation. Ordningen är inåtrotation, extension, abduktion, flexion.",
+   "varfor": "Ser du det mönstret pekar fynden på leden, t.ex. artros och då är ledbehandling motiverad.",
+   "las": "Kapsulärt mönster betyder att en stel ledkapsel begränsar rörelserna i en bestämd ordning. I höften går inåtrotation först, sedan extension, abduktion och sist flexion. Därför är sittande inåtrotation och stående belastad inåtrotation bra tidiga test vid misstänkt artros. Hittar du mönstret plus hårt kapsulärt endfeel kan du motivera traktion och glidmobilisering. Fallgrop: en enstaka smärtsam rörelse i ytterläget, som vid FAI, är inte kapsulärt mönster.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Behandling höft; Jasmines lathund 5.-Höft.pdf, s. 8"
+  },
+  {
+   "id": "vilolage",
+   "q": "I vilket läge lägger du höften för smärtlindrande traktion?",
+   "a": "Viloläget: ca 30° flexion, 30° abduktion och lätt utåtrotation.",
+   "varfor": "Du måste kunna säga varför traktionen görs i just det läget på tentan.",
+   "las": "I viloläget (loose packed) är kapseln som slakast och ytan mellan caput och acetabulum minst belastad. Där går det att ge traktion grad I–II utan att sträcka kapseln, vilket ger smärtlindring. Rörelseökande traktion och glidmob görs i stället nära ytterläget, där kapseln är stram. Fallgrop: att blanda ihop viloläge (smärtlindring) med ytterläge (rörelseökning).",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Behandling höft; Facit Quiz Höft-lår.docx, fråga 4"
+  },
+  {
+   "id": "closed-packed",
+   "q": "Vilket är höftens closed packed position?",
+   "a": "Max extension, inåtrotation och abduktion.",
+   "varfor": "I det läget är leden låst, så ledspel och traktion ska inte testas där.",
+   "las": "Closed packed är det läge där ledytorna har störst kontakt och kapsel och ligament är maximalt spända. Leden är då som mest stabil och har nästan inget ledspel. Det är motsatsen till viloläget, där du testar ledspel och ger smärtlindrande traktion. Lig. iliofemorale spänns i extension och är den struktur som stoppar hyperextension.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Behandling höft; Facit Quiz Höft-lår.docx, fråga 48"
+  },
+  {
+   "id": "rom-ir",
+   "q": "Patienten har 15° inåtrotation i höften. Normalt eller nedsatt?",
+   "a": "Nedsatt. Normalt är ca 35–40°.",
+   "varfor": "Inåtrotation går först vid artros, så det värdet avgör om du ser ett kapsulärt mönster.",
+   "las": "Normal inåtrotation i höften är ca 35–40° och utåtrotation ca 45°. Du testar rotation både sittande och magliggande och jämför sidorna. Kraftigt nedsatt inåtrotation tillsammans med smärta är också ett av ACR-kriterierna för höftartros. I patientfallet med Lars, 62 år, var inåtrotationen bara 10°.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Patientfall - höftartros (löst).docx, tabell 1"
+  },
+  {
+   "id": "rom-flex",
+   "q": "Vad är normal höftflexion?",
+   "a": "120–130°.",
+   "varfor": "Du behöver normalvärdet för att kunna säga att flexionen är nedsatt i fallet.",
+   "las": "Höftflexion är höftens största rörelse, ca 120–130°. Mät i ryggliggande och se till att bäckenet inte tippar bakåt, annars mäter du ländryggen. Flexion går sist i det kapsulära mönstret, så nedsatt flexion talar för en mer uttalad artros. Vid FAI är flexion med inåtrotation smärtsam i ytterläget även om omfånget kan vara nästan normalt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Jasmines lathund 5.-Höft.pdf, s. 3"
+  },
+  {
+   "id": "rom-ext",
+   "q": "Vad är normal höftextension?",
+   "a": "Ca 15–20°.",
+   "varfor": "Nedsatt extension ger kortare steg och motiverar glidmob med caput ventralt.",
+   "las": "Höftextension mäts i magliggande och är normalt ca 15–20°. Extension är andra rörelsen i det kapsulära mönstret, så den går tidigt vid artros. I gången ser du nedsatt extension som kort steg och minskad höftextension i avvecklingsfasen. Stram iliopsoas kan också begränsa extension, så skilj led från muskel med Thomas test och ledspel.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande; Patientfall - höftartros (löst).docx, Gånganalys"
+  },
+  {
+   "id": "rom-abd-add",
+   "q": "Vad är normal abduktion och adduktion i höften?",
+   "a": "Abduktion 40–45°, adduktion 20–25°.",
+   "varfor": "Abduktion ingår i det kapsulära mönstret och behövs för att bedöma hur stel leden är.",
+   "las": "Höftabduktion är normalt 40–45° och adduktion 20–25°. Abduktion är tredje rörelsen som går vid kapsulär inskränkning. Både labrumskada och CAM kan ge smärta vid abduktion, så smärta är inte samma sak som stelhet. Notera alltid endfeel, inte bara antalet grader.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande och Gott och blandat höft"
+  },
+  {
+   "id": "total-rotation",
+   "q": "Inåtrotation 20° och utåtrotation 65°. Vad bör du tänka på?",
+   "a": "Totalen är normal (ca 80–85°). Fördelningen kan bero på anteversion, inte kapseln.",
+   "varfor": "Annars kan du felaktigt tolka låg inåtrotation som artros.",
+   "las": "Höftens totala rotation är ca 80–85° oavsett var i rörelsen den startar. Är totalen normal men förskjuten åt ett håll talar det för en ändrad vridning av lårbenet, t.ex. retroversion. Är totalen mindre och inåtrotationen går först talar det för stel kapsel. Kontrollera med Craigs test om du misstänker ändrad anteversion.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande"
+  },
+  {
+   "id": "craig-utforande",
+   "q": "Hur gör du Craigs test och vad är normalt?",
+   "a": "Magliggande, rotera tills trochantern är mest prominent. Normalt (8)12–15° inåtrotation.",
+   "varfor": "Craig förklarar varför vissa går med fötterna inåt och hur du ska anpassa knäböjtekniken.",
+   "las": "Craigs test mäter lårbenshalsens vridning (anteversion). Patienten ligger på mage med 90° knäflexion. Du palperar trochanter major och roterar benet tills trochantern är som mest prominent åt sidan. Vinkeln på underbenet mot lodlinjen är då anteversionen, normalt (8)12–15° inåtrotation. Obs att abduktorer och inåtrotatorer kan begränsa utåtrotation i magliggande, men inte i sittande.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande; Jasmines lathund 5.-Höft.pdf, s. 5"
+  },
+  {
+   "id": "craig-tolkning",
+   "q": "Craig visar 20°. Vad betyder det?",
+   "a": "Ökad anteversion. Ofta går patienten med tårna inåt (toe in).",
+   "varfor": "Ökad anteversion ändrar hur knät ska stå i knäböj och kan förklara främre höftsmärta.",
+   "las": "Över 15° betyder att lårbenshalsen är mer framåtvriden än normalt. Caput sitter centrerat först när benet är inåtroterat, därför går personen gärna med tårna inåt. Under 8° betyder retroversion, då ser benet utåtroterat ut. Inåtroterade fötter som kommer från höften kallas just ökad anteversionsvinkel.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande; Facit Quiz Höft-lår.docx, fråga 11 och 32"
+  },
+  {
+   "id": "anteversion-knaboj",
+   "q": "Patient med ökad anteversion tvingar knät rakt i knäböj. Vad händer i höften?",
+   "a": "Höften hamnar i utåtrotation och caput ligger ventralt i leden.",
+   "varfor": "Därför ska knäböjtekniken anpassas efter höftens anteversion, inte tvärtom.",
+   "las": "Vid ökad anteversion ger knäböj naturligt en lätt valgus i knät. Instruerar du personen att hålla knät rakt roteras lårbenet utåt relativt höftens ideala läge. Då ligger caput inte centrerat i acetabulum utan mer ventralt, vilket belastar främre strukturer. Fallgrop: att alltid korrigera knävalgus utan att först kolla höftens anteversion.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande; S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Styrketräning/motorisk kontroll"
+  },
+  {
+   "id": "faber-varde",
+   "q": "FABER är positivt hos en 30-åring. Hur mycket säger det om FAI?",
+   "a": "Lite. Sensitivitet 82 % men specificitet bara 25 %.",
+   "varfor": "Testet fångar många men kan inte ensamt bekräfta FAI, så du behöver fler fynd.",
+   "las": "FABER betyder flexion, abduktion och utåtrotation (Patricks test). Hög sensitivitet gör att ett negativt FABER talar emot FAI. Låg specificitet gör att många utan FAI också får ont, eftersom testet belastar både höft, SIL och ländrygg. Ger FABER smärta går du vidare med modifierad Patrick för att se varifrån smärtan kommer.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Jasmines lathund 5.-Höft.pdf, s. 4"
+  },
+  {
+   "id": "faddir-utforande",
+   "q": "Hur gör du FADDIR?",
+   "a": "90° höftflexion, max adduktion och sedan inåtrotation.",
+   "varfor": "FADDIR är kursens test för FAI och labrum och ska kunna visas korrekt.",
+   "las": "Patienten ligger på rygg. Du böjer höften till 90°, för benet i full adduktion och lägger sist till inåtrotation. Läget klämmer collum mot främre kanten av acetabulum där labrum sitter. Positivt test är igenkänd ljumsksmärta. Fallgrop: att glömma ordningen. Adduktion först, inåtrotation sist.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Jasmines lathund 5.-Höft.pdf, s. 4"
+  },
+  {
+   "id": "faddir-varde",
+   "q": "FADDIR är negativt. Vad betyder det för FAI och labrum?",
+   "a": "Talar starkt emot (sensitivitet 94 %). Ett positivt säger lite (specificitet 8 %).",
+   "varfor": "Ett positivt FADDIR räcker aldrig för diagnos, vilket examinatorn vill att du säger.",
+   "las": "Med 94 % sensitivitet missar testet nästan inga med FAI eller labrumskada. Med 8 % specificitet får nästan alla med ont i höftleden ett positivt test, även vid artros. I patientfallet var FADDIR positivt men ålder, anamnes och global kapsulär inskränkning talade för artros. Väg alltid ihop testet med ålder och ROM-mönster.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Patientfall - höftartros (löst).docx, Specifika tester"
+  },
+  {
+   "id": "mod-patrick",
+   "q": "Modifierad Patrick: smärtan minskar när du ger traktion. Varifrån kommer den?",
+   "a": "Från höftleden.",
+   "varfor": "Det är kursens sätt att diffa höft mot SIL och ländrygg i samma test.",
+   "las": "Du startar i FABER-läget. Sedan stabiliserar du SIAS, därefter SIL och sist ger du traktion i höften. Ändras smärtan när du stabiliserar SIAS eller SIL pekar det mot bäckenet. Minskar den när du ger traktion är det höftleden som gör ont. I patientfallet med Lars minskade smärtan med traktion, vilket gjorde SIL mindre sannolikt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande; Jasmines lathund 5.-Höft.pdf, s. 4; Patientfall - höftartros (löst).docx"
+  },
+  {
+   "id": "gloeck",
+   "q": "Hur gör du Gloeck för höften och vad betyder mindre smärta?",
+   "a": "Belasta onda sidan till smärtgräns och ge traktion via tuber ischii. Mindre smärta = höften.",
+   "varfor": "Gloeck är ett snabbt sätt att visa att smärtan är ledrelaterad och motiverar traktion.",
+   "las": "Patienten står och för över vikten på onda benet tills det gör ont. Du ger då en traktion i höftleden genom att lyfta via tuber ischii. Minskar smärtan när leden avlastas är det sannolikt höftleden. Vill du öka kompressionen trycker du ileum kaudalt. Fynd här motiverar smärtlindrande traktion senare.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Provokationstest/avlastningstest (Gloeck); Jasmines lathund 5.-Höft.pdf, s. 3"
+  },
+  {
+   "id": "screening-sittande",
+   "q": "Extension i stående gör ont men inte när ländryggen extenderas sittande. Var sitter felet?",
+   "a": "Sannolikt i höften.",
+   "varfor": "Så diffar du höft mot ländrygg redan i stående, innan du går vidare.",
+   "las": "I stående rör sig både höft och ländrygg vid extension, framåtböjning och lateralflexion. Sitter patienten är höften låst, så bara ländryggen rör sig. Försvinner smärtan sittande var det alltså höften som gjorde ont. Komplettera med foramenförsnävning för ländryggen. I patientfallet var den negativ.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Screening höft - ländrygg; Patientfall - höftartros (löst).docx, Stående"
+  },
+  {
+   "id": "mennell",
+   "q": "Vad stabiliserar du i Mennells tre steg?",
+   "a": "1 tuber ischii (höft), 2 sacrum (SIL), 3 ländrygg.",
+   "varfor": "Mennell visar i vilket steg smärtan försvinner och därmed om det är höft, SIL eller ländrygg.",
+   "las": "Patienten ligger på mage och du extenderar höften i tre steg. Steg 1: stabilisera vid tuber ischii, smärta tyder på höften. Steg 2: stabilisera sacrum, smärta tyder på SIL. Steg 3: stabilisera ländryggen (Jonatans lathund: Th12). Testet passar när fallet har smärta i ljumske eller säte och du inte vet vilken struktur det är.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande; Jasmines lathund 5.-Höft.pdf, s. 5; Höft-kompendium.pdf, s. 5"
+  },
+  {
+   "id": "trendelenburg",
+   "q": "Trendelenburg 30 s: när är testet positivt?",
+   "a": "Bäckenet kan inte lyftas max eller sjunker inom 30 s. Svag abduktion i ståbenet.",
+   "varfor": "Positivt test motiverar abduktorträning, vilket är ett bidragande fynd i många höftfall.",
+   "las": "Patienten står på ett ben och lyfter den fria sidans bäcken så högt det går. Läget hålls i 30 s. Gluteus medius och minimus på ståbenet håller bäckenet. Klarar de inte det sjunker bäckenet. Falskt positivt kan bero på smärta eller dålig balans, därför stöd bara på ståbenets sida. I patientfallet började bäckenet sjunka, vilket tolkades som nedsatt abduktorfunktion.",
+   "kalla": "Höft-kompendium.pdf, s. 5 (Hardcastle & Nade 1985); Jasmines lathund 5.-Höft.pdf, s. 2; Patientfall - höftartros (löst).docx"
+  },
+  {
+   "id": "pricktest",
+   "q": "Vilka gränsvärden gäller i pricktestet?",
+   "a": "Max 6 cm per sida och max 2 cm sidoskillnad.",
+   "varfor": "Pricktestet är känsligare än Trendelenburg för svag gluteus medius och minimus.",
+   "las": "Pricktestet testar kontrollen av gluteus medius och minimus i stående. Avvikelse över 6 cm åt något håll eller över 2 cm skillnad mellan sidorna räknas som nedsatt. Jasmines lathund kallar det mer utslagsgivande än Trendelenburg. Fynd här ger dig ett motiv för abduktorträning i behandlingen.",
+   "kalla": "Jasmines lathund 5.-Höft.pdf, s. 2; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Stående funktion"
+  },
+  {
+   "id": "thomas-iliopsoas",
+   "q": "Thomas test: du sträcker knät men höften är kvar i flexion. Vad betyder det?",
+   "a": "Styv iliopsoas.",
+   "varfor": "Stram iliopsoas begränsar extension och ska skiljas från kapsulär stelhet.",
+   "las": "I Thomas test håller patienten det andra knät mot bröstet så att bäckenet tippar bakåt. Testbenet hänger fritt över britskanten. Lyfter låret från britsen är någon höftflexor kort. Sträcker du knät passivt och höften fortfarande är böjd är det iliopsoas, eftersom den inte går över knät. I patientfallet med artros gav Thomas en lätt flexionskontraktur.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande; S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Muskler"
+  },
+  {
+   "id": "thomas-tfl",
+   "q": "Thomas test: låret går ut i abduktion. Vilken muskel är stram?",
+   "a": "TFL.",
+   "varfor": "Stram TFL kan tippa bäckenet framåt och bidra till lateral smärta.",
+   "las": "TFL är både höftflexor och abduktor och fäster via tractus iliotibialis nedanför knät. Är den kort drar den låret ut i abduktion när benet hänger fritt i Thomas test. Rectus femoris syns i stället genom att knät inte kan böjas till 90°. Misstänker du stram TFL i stående kan du se om bäckenet tippar fram i smalstående men inte i bredstående.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande; S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Bäckenställning"
+  },
+  {
+   "id": "hamstringslangd",
+   "q": "Vilket värde gäller för hamstringslängd i rakt benlyft?",
+   "a": "Över 80° = inte styv. Jämför sidorna.",
+   "varfor": "Du ska bara töja det som är stramt i längdtestet och då behöver du gränsen.",
+   "las": "Hamstrings längd testas passivt med rakt benlyft i ryggliggande. Över 80° räknas som normal längd. Ger testet utstrålning nedom knät tänker du i stället på nervvävnad och gör SLR med dorsalflexion. Fallgrop: att kalla stramhet för nervpåverkan eller tvärtom.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande"
+  },
+  {
+   "id": "biceps-dominans",
+   "q": "Patienten lyfter fötterna mot taket i magliggande och låret roterar utåt. Vad betyder det?",
+   "a": "Biceps femoris dominerar över de mediala hamstrings.",
+   "varfor": "Obalans i hamstrings kan bidra till rotation i knä och höft och styr vilken del du tränar.",
+   "las": "Patienten ligger på mage med 90° knäflexion och lyfter fötterna rakt upp. Underbenen ska gå rakt upp. Roterar låret utåt arbetar biceps femoris mest. Biceps femoris är lateral och utåtroterar, semimembranosus och semitendinosus är mediala. Testa även om hamstrings tar över före gluteus maximus vid höftextension.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande, Muskelfunktion; Jasmines lathund 5.-Höft.pdf, s. 6"
+  },
+  {
+   "id": "ventral-glidning-test",
+   "q": "Hur testar du okontrollerad ventral glidning i höften?",
+   "a": "Håll trochantern, lyft benet passivt till 45° och låt patienten flektera aktivt. Glider trochantern fram = positivt.",
+   "varfor": "Testet hittar ett kontrollproblem som annars lätt förväxlas med FAI.",
+   "las": "Med fingrar och tumme håller du trochanter major. Du lyfter benet passivt till ca 45° och känner efter rörelse. Sedan gör patienten en aktiv höftflexion och du ser om trochantern flyttar sig framåt i rummet. Glider den framåt kontrollerar inte höftens djupa muskler caput i skålen. Behandlingen blir SLURP och gluteusdominant extension, inte mobilisering.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Muskler (Kinetic Control s. 493); Jasmines lathund 5.-Höft.pdf, s. 5"
+  },
+  {
+   "id": "myotom-hoftflex",
+   "q": "Vilket myotom testar höftflexion mot motstånd?",
+   "a": "L2.",
+   "varfor": "Svaghet som följer ett myotom pekar på rotpåverkan, inte på höftleden.",
+   "las": "Höftflexion testas med 90° flexion i höft och knä och grov kraft, gärna genom hela banan. Den representerar främst L2. Svaghet i flera myotom på samma rot talar för radikulopati från ländryggen. Svaghet som bara gäller smärtande muskler kan i stället bero på smärta eller inaktivitet.",
+   "kalla": "Jasmines lathund 5.-Höft.pdf, s. 5; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande"
+  },
+  {
+   "id": "myotom-knaext",
+   "q": "Vilket myotom testar knäextension?",
+   "a": "L3–L4.",
+   "varfor": "Höftsmärta mot knät kan vara L3–L4, så du behöver kunna skilja rot från led.",
+   "las": "Knäextension testas med grov kraft i ca 90° och 5° knäflexion. Quadriceps försörjs av n. femoralis från L2–L4 och myotomet räknas som L3–L4. Patellarreflexen (L4) och sensibilitet på framsidan av låret (L3) kompletterar. Är allt normalt är en rotpåverkan mindre sannolik.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande; Jonatans lathund Knä.docx, avsnitt Neurologi"
+  },
+  {
+   "id": "myotom-hoftext",
+   "q": "Vilket myotom testar höftextension?",
+   "a": "S1.",
+   "varfor": "Svag gluteus maximus kan vara S1 eller bara inaktivitet och det måste du kunna skilja.",
+   "las": "Höftextension testas i magliggande med 90° knäflexion så att hamstrings inte hjälper till. Myotomet är S1. I patientfallet med artros var gluteerna svaga men följde inget myotom, så svagheten tolkades som inaktivitet och smärta. Kontrollera akillesreflex och sensibilitet på utsidan av foten om du misstänker S1.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Magliggande; Patientfall - höftartros (löst).docx, Diffdiagnostik"
+  },
+  {
+   "id": "l3-knasmarta",
+   "q": "Varför kan höftartros ge ont i knät?",
+   "a": "Höftleden innerveras främst av L3, samma segment som delar av knät.",
+   "varfor": "Därför ska du alltid undersöka höften när fallet har knäsmärta utan knäfynd.",
+   "las": "Smärta från en led känns ofta i hela segmentets område. Höftleden innerveras främst av L3, som också når framsidan av låret och knät. Höftsmärta beskrivs därför ofta i ljumsken och längs framsidan av låret mot knät. I patientfallet med Lars var knät utan anmärkning och knäsmärtan tolkades som refererad från höften.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande (ledtråd); S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Anamnes; Patientfall - höftartros (löst).docx"
+  },
+  {
+   "id": "obturatorius",
+   "q": "Smärta i ljumsken och på insidan av låret. Vilken nerv ska du tänka på?",
+   "a": "N. obturatorius.",
+   "varfor": "Nerven innerverar adduktorerna, så den är en diff vid ljumsksmärta.",
+   "las": "N. obturatorius går genom bäckenet och ger hud på insidan av låret och motorik till adduktorerna. Påverkan ger smärta eller sensibilitetsstörning medialt och kan ge adduktorsvaghet utan att det gör ont vid motstånd. Skilj den från adduktorrelaterad smärta, som gör ont vid kontraktion och palpation av fästet. Neurologi avgör.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Anamnes; Facit Quiz Höft-lår.docx, fråga 51"
+  },
+  {
+   "id": "cutaneus-lat",
+   "q": "Brännande domning på utsidan av låret som inte påverkas av höftrörelser. Vad tänker du?",
+   "a": "N. cutaneus femoris lateralis (meralgia paraesthetica).",
+   "varfor": "Det är en diff till gluteal tendinopati och undersökningen blir sensibilitet och palpation.",
+   "las": "N. cutaneus femoris lateralis är en ren hudnerv som går under lig. inguinale nära SIAS. Den kan klämmas av övervikt, sittande arbete eller ett tajt bälte. Du palperar den under lig. inguinale ett par fingrar medialt om SIAS. Smärtan är brännande eller domnande och ändras inte av höftrörelser, till skillnad från tendinopati.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Anamnes och Palpation; Jasmines lathund 5.-Höft.pdf, s. 1",
+   "osaker": true
+  },
+  {
+   "id": "traktion-dos",
+   "q": "Hur doserar du smärtlindrande traktion i höften?",
+   "a": "Kaudalt i viloläge (fig 72a–c). Grad I–II, intermittent 30 s, totalt ca 15 min.",
+   "varfor": "Dos och figur är en del av svaret på behandlingsfrågan.",
+   "las": "Smärtlindrande traktion görs i viloläget så att kapseln inte sträcks. Grad I lossar och grad II tar upp slacket, ingen av dem tänjer kapseln. Ge 30 s drag i taget med korta pauser, totalt ca 15 min. Motivera med ett fynd, t.ex. att Gloeck eller traktion i ledtestet minskade smärtan.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Smärtlindrande traktion; Höft-kompendium.pdf, s. 10; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Provbehandling"
+  },
+  {
+   "id": "glidmob-ext",
+   "q": "Vilken glidmob ger du för ökad höftextension?",
+   "a": "Caput ventralt i magliggande, sandpåse under SIAS, stå på motsatt sida (fig 75b).",
+   "varfor": "Extension går tidigt vid artros och nedsatt extension stör gången.",
+   "las": "Patienten ligger på mage med en sandpåse under SIAS så att bäckenet är fixerat. Du står på motsatt sida och glider caput framåt (ventralt) nära ytterläget för extension. Det sträcker främre kapseln, som är det som begränsar extension. Motivera med nedsatt extension och nedsatt ventralt ledspel.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Rörelseökande traktion och glidmobilisering; Höft-kompendium.pdf, s. 7 och 10"
+  },
+  {
+   "id": "konvex-caput",
+   "q": "Varför glider du caput ventralt för att öka extension?",
+   "a": "Caput är konvext. Det rullar bakåt och glider framåt vid extension.",
+   "varfor": "Du ska kunna motivera glidriktningen med konvex/konkav-regeln på tentan.",
+   "las": "Konvexregeln: när den konvexa ledytan rör sig glider den åt motsatt håll mot rörelsen av benet. Vid extension rör sig låret bakåt, så caput glider framåt i acetabulum. Saknas det glidet blir extensionen nedsatt och då mobiliserar du åt det hållet. Samma regel i knät är omvänd: tibia är konkav och glider åt samma håll som rörelsen.",
+   "kalla": "Höft-kompendium.pdf, s. 10 (Konvex & konkav regeln); S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Rörelseökande traktion"
+  },
+  {
+   "id": "mulligan-ir",
+   "q": "Hur ökar du inåtrotation i höften enligt Mulligan?",
+   "a": "4-fota med höften i inåtrotation via underbenen, slynga proximalt om låret, gunga fram och bak.",
+   "varfor": "Inåtrotation går först vid artros och det här är kursens belastade teknik för den.",
+   "las": "Patienten står på alla fyra och låter underbenen gå utåt så att höften hamnar i inåtrotation. En slynga sitter proximalt om låret och ger ett lateralt drag. Patienten gungar fram och tillbaka (rocking) medan draget hålls. Rörelsen ska vara smärtfri, annars ändrar du läge eller drag.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Mobilisering för ökad inåtrotation (Mulligan); Patientfall - höftartros (löst).docx, Manuell behandling"
+  },
+  {
+   "id": "glidmob-dos",
+   "q": "Hur doserar du glidmobilisering?",
+   "a": "Ytterläget, grad II–III, 30 s drag och 10 s vila, ca 10 min. Avsluta med aktiv rörelse.",
+   "varfor": "Utan dos blir behandlingssvaret ofullständigt.",
+   "las": "Glidmob görs i ledens aktuella ytterläge, eftersom målet är att tänja kapseln. Värm gärna upp och se till att musklerna är avslappnade. Ge grad II–III med 30 s drag och 10 s vila, ca 10 min. Avsluta med att patienten rör sig aktivt i det nya omfånget. Lite värk efteråt är ok.",
+   "kalla": "Höft-kompendium.pdf, s. 10; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Provbehandling"
+  },
+  {
+   "id": "ki-inflammation",
+   "q": "Ledfynd motiverar grad III men leden är inflammerad. Gör du det?",
+   "a": "Nej. Ledinflammation är kontraindikation för grad III. Ge grad I–II.",
+   "varfor": "Examinatorn vill höra kontraindikationen kopplad till ett fynd i fallet.",
+   "las": "Grad III tänjer kapseln och ökar belastningen på en redan irriterad led. Vid inflammation ger du i stället smärtlindrande traktion grad I–II. Tecken på inflammation är vilovärk, värme, svullnad och lång morgonstelhet. Gå över till grad III när leden har lugnat sig.",
+   "kalla": "Höft-kompendium.pdf, s. 10 (Kontraindikationer för grad 3); Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Provbehandling"
+  },
+  {
+   "id": "ki-ledfynd",
+   "q": "Vilka ledfynd är kontraindikation för grad III?",
+   "a": "Hypermobilitet, hårt endfeel och ökad smärta eller spasm under mob.",
+   "varfor": "De här fynden får du i undersökningen, så du måste kunna stoppa dig själv.",
+   "las": "En hypermobil led ska inte tänjas mer. Hårt endfeel kan betyda ben mot ben och då går det inte att tänja kapseln. Ökar smärtan eller kommer muskelspasm under mobiliseringen avbryter du. Patientens vilja är också ett stopp: vill patienten inte gör du det inte.",
+   "kalla": "Höft-kompendium.pdf, s. 10; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Provbehandling"
+  },
+  {
+   "id": "ki-patient",
+   "q": "Vilka sjukdomar hos patienten är kontraindikation för grad III?",
+   "a": "Osteoporos, blödarsjuka, kärlsjukdom och hudåkomma.",
+   "varfor": "Röda flaggor i anamnesen styr vad du får göra manuellt.",
+   "las": "Grad III ger kraft på ben, kärl och hud. Vid osteoporos riskerar du fraktur. Vid blödarsjuka eller kärlsjukdom kan du orsaka blödning. Hudåkommor kan förvärras av greppet. Fråga därför om mediciner och sjukdomar i anamnesen innan du föreslår mobilisering.",
+   "kalla": "Höft-kompendium.pdf, s. 10; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Provbehandling"
+  },
+  {
+   "id": "abd-progression",
+   "q": "Hur bygger du upp träning av abduktion och utåtrotation?",
+   "a": "1 isolerat (sidliggande abduktion), 2 hög aktivering (sidoplanka), 3 funktionellt (enbens-RDL, enbensknäböj).",
+   "varfor": "En tydlig progression visar att behandlingen har en plan, inte bara övningar.",
+   "las": "Kursen föreslår tre steg. Först isolerad dynamisk abduktion i sidliggande med ökande motstånd. Sedan hög muskelaktivering med sidoplanka från kort till lång hävarm. Sist belastade enbensövningar som enbens-RDL och enbensknäböj. Börja gärna funktionellt direkt på en rimlig nivå, enligt Jasmines lathund.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Styrkeövningar; Jasmines lathund 5.-Höft.pdf, s. 9"
+  },
+  {
+   "id": "glutmed-ovning",
+   "q": "Vilken övning gav högst belastning på gluteus medius?",
+   "a": "Enbensknäböj med vikt. Sidoplanka och enbens-RDL låg också högt.",
+   "varfor": "Valet av övning ska matcha hur stark patienten är och vad hen ska klara.",
+   "las": "Kursens tabell jämför glutealaktivitet i olika övningar. Enbensknäböj med vikt och sidoplanka gav högsta nivå för gluteus medius, enbens-RDL med vikt likaså. Sidliggande benlyft med kroppsvikt låg lägst. Belastad övning (12RM) ger mer aktivering än kroppsvikt, så lägg till vikt när det går.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Styrkeövningar och tabell 1"
+  },
+  {
+   "id": "ganghastighet",
+   "q": "Vilket mått är bra för att följa effekten av höftbehandling?",
+   "a": "Gånghastighet.",
+   "varfor": "Utvärdering hör till behandlingen och du ska kunna säga hur du följer upp.",
+   "las": "Gånghastighet påverkas av smärta, styrka och rörlighet tillsammans. Det är lätt att mäta och att upprepa vid varje besök. I patientfallet följdes Lars även med ROM, 30 s uppresning och VAS. Välj mått som hänger ihop med patientens mål.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Gott och blandat höft; Patientfall - höftartros (löst).docx, Besök 3"
+  },
+  {
+   "id": "alder-epifysiolys",
+   "q": "En 12-åring haltar och har ont i knät. Inåtrotationen i höften är nedsatt. Vad får du inte missa?",
+   "a": "Epifysiolys. Avlasta och skicka akut till ortoped.",
+   "varfor": "Ett barn med knäsmärta kan ha ett höftproblem som kräver akut åtgärd.",
+   "las": "Epifysiolys drabbar 10–14-åringar. Lårbenshuvudet glider bakåt och nedåt i tillväxtzonen. Det ger höft- eller knäsmärta, hälta och nedsatt inåtrotation och flexion. Knäsmärtan är refererad, så undersök alltid höften hos ett haltande barn. En tyst fysiolys kan senare ge FAI hos vuxna.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 1; S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Gott och blandat höft"
+  },
+  {
+   "id": "alder-barn",
+   "q": "Ett barn på 6 år haltar och har ont i höften. Vilka diagnoser tänker du på?",
+   "a": "Mb Perthes eller coxitis simplex.",
+   "varfor": "Ålder är kursens första sållning av höftdiagnoser.",
+   "las": "Mellan 2 och 12 år är Perthes och coxitis simplex vanligast. Perthes är en avaskulär nekros av lårbenshuvudet som ger hälta, smärta och nedsatt rörlighet. Coxitis simplex (höftsnuva) är en ospecifik inflammation med vätska i leden och plötslig hälta utan allmänsymtom. Har barnet feber tänker du i stället septisk artrit och remitterar akut.",
+   "kalla": "Jasmines lathund 5.-Höft.pdf, s. 13; Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 1; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser"
+  },
+  {
+   "id": "alder-stressfraktur",
+   "q": "20-årig löpare med ökande belastningssmärta i ljumsken och svårt att belasta. Vad misstänker du?",
+   "a": "Stressfraktur i collum. Remiss för röntgen.",
+   "varfor": "En missad stressfraktur kan bli en fullständig fraktur, så den ska diffas bort först.",
+   "las": "Stressfrakturer är vanligast mellan 14 och 25 år och hos äldre med osteoporos. Smärtan ökar gradvis med belastning och patienten får svårt att stå på benet. Det skiljer sig från FAI, som ger smärta i bestämda ytterlägen. Behandlingen är avlastning och sedan successivt ökad belastning, ofta ca 6 veckor.",
+   "kalla": "Jasmines lathund 5.-Höft.pdf, s. 12–13; Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 1"
+  },
+  {
+   "id": "alder-artros",
+   "q": "55-åring med smygande ljumsksmärta, kort morgonstelhet och svårt med strumpor. Vad tänker du först?",
+   "a": "Höftartros.",
+   "varfor": "Att ta fallets fynd och landa i rätt diagnos är grunden för alla följdfrågor.",
+   "las": "Artros är vanligast mellan 45 och 70 år och debuterar smygande. Typiskt är belastningssmärta i ljumsken, startsvårigheter och morgonstelhet under 30 min. Svårt med strumpor och skor beror på nedsatt flexion och inåtrotation. Bekräfta med kapsulärt mönster, hårt endfeel och att traktion lindrar.",
+   "kalla": "Jasmines lathund 5.-Höft.pdf, s. 13; Patientfall - höftartros (löst).docx, Anamnes"
+  },
+  {
+   "id": "acr",
+   "q": "Vilka är ACR-kriterierna för höftartros?",
+   "a": "Höftsmärta, inåtrotation under 15° och flexion högst 115°.",
+   "varfor": "Kriterierna låter dig motivera artros utan röntgen.",
+   "las": "ACR-kriterierna är ett kliniskt sätt att ställa diagnosen höftartros. Patienten ska ha höftsmärta, inåtrotation under 15° och flexion på högst 115°. Lars i patientfallet hade 10° inåtrotation och 95° flexion, alltså uppfyllda kriterier. Kombinera med ålder och anamnes när du motiverar.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser, Artros; Patientfall - höftartros (löst).docx, tabell 1"
+  },
+  {
+   "id": "boa-tester",
+   "q": "Vilka funktionstester använder du vid höftartros?",
+   "a": "30 s uppresning, 40 m snabb gång, trapptest och TUG.",
+   "varfor": "Testerna ger mätbara värden att följa upp behandlingen med.",
+   "las": "Testerna kommer från BOA och OARSI och mäter funktion i vardagen. 30 s uppresning visar benstyrka, 40 m snabb gång visar gångförmåga och trapptestet visar trappfunktion. TUG kombinerar uppresning, gång och vändning. Upprepa samma test vid återbesök för att se effekten.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Stående funktion"
+  },
+  {
+   "id": "morgonstelhet",
+   "q": "Morgonstelhet 15 min eller 60 min. Vad skiljer?",
+   "a": "Under 30 min talar för mekaniskt/degenerativt, över 30 min för inflammatoriskt.",
+   "varfor": "Det styr både smärtklassificering och om grad III är tillåtet.",
+   "las": "Kort morgonstelhet är typisk för artros, där leden behöver komma igång. Lång morgonstelhet tyder på inflammatorisk sjukdom som reumatoid artrit. Vid inflammation gäller försiktig träning och ingen grad III. Fråga alltid hur länge stelheten sitter i när fallet nämner morgonstelhet.",
+   "kalla": "Jasmines lathund 0.-Clare-anamnes-tänk.pdf, s. 2; Patientfall - höftartros (löst).docx, Anamnes"
+  },
+  {
+   "id": "artros-info",
+   "q": "Vad säger du till en artrospatient som är rädd att belastning sliter på höften?",
+   "a": "Leden behöver belastning. Smärta upp till 5/10 är ok om den är borta nästa morgon.",
+   "varfor": "Rädsla för belastning är ett bidragande fynd som du ska bemöta i behandlingen.",
+   "las": "Artros är inte förslitning som förvärras av träning. Belastad träning motverkar försämring och avlastar leden via bättre styrka. Patienten får ha ont upp till ca 5/10 under träning så länge smärtan har gått tillbaka nästa morgon. Annars minskar du belastningen nästa gång. Artrosskola (BOA) och fysisk aktivitet ingår i behandlingen.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser, Artros; Patientfall - höftartros (löst).docx, Information till Lars"
+  },
+  {
+   "id": "rodflagga-cancer",
+   "q": "Äldre man med höftsmärta, viktnedgång och tidigare prostatacancer. Vad gör du?",
+   "a": "Misstänk metastas. Remittera till läkare.",
+   "varfor": "Röda flaggor ska fångas i anamnesen innan du behandlar.",
+   "las": "Prostatacancer sprider sig gärna till skelettet i bäcken och höft. Viktnedgång och konstant nattsmärta stärker misstanken. Höftsmärtan kan likna artros men följer inte ett mekaniskt mönster. Behandla inte manuellt innan läkare har bedömt patienten.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Sjukdomshistoria; Patientfall - höftartros (löst).docx, Röda flaggor"
+  },
+  {
+   "id": "rodflagga-nekros",
+   "q": "Höftsmärta hos en patient som äter kortison eller dricker mycket alkohol. Vad ska du misstänka?",
+   "a": "Höftkotsnekros.",
+   "varfor": "Kortison och alkohol är röda flaggor som kursen vill att du frågar om.",
+   "las": "Kortison och hög alkoholkonsumtion kan störa blodförsörjningen till lårbenshuvudet. Benet dör då och caput kan kollapsa. Smärtan kan likna artros, men anamnesen avslöjar riskfaktorn. Misstänker du nekros remitterar du för bilddiagnostik.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Sjukdomshistoria; Patientfall - höftartros (löst).docx, Röda flaggor"
+  },
+  {
+   "id": "rodflagga-feber",
+   "q": "Akut höftsmärta och feber. Vad gör du?",
+   "a": "Misstänk septisk artrit. Akut remiss.",
+   "varfor": "Infektion i leden kan förstöra den snabbt och ska aldrig behandlas med träning.",
+   "las": "Septisk artrit är en bakteriell infektion i leden. Den ger snabbt förlopp, en led, feber och kraftig smärta. Hos barn kan den likna coxitis simplex, men barnet med coxitis har inga allmänsymtom. Skicka direkt till akut ortopedisk bedömning.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser; Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 5"
+  },
+  {
+   "id": "fai-kanns-igen",
+   "q": "30-åring med klick, låsning och smärta vid djup flexion och rotation. Vad tänker du?",
+   "a": "FAI eller labrumskada.",
+   "varfor": "Rätt hypotes styr vilka test du väljer i undersökningen.",
+   "las": "FAI betyder att collum och acetabulum klämmer mot varandra i djup flexion med inåtrotation. Låsning eller huggande smärta i anamnesen är kopplat till FAI. Typiskt är yngre idrottare och svårt att huksitta. Det finns ingen global kapsulär inskränkning, vilket skiljer FAI från artros.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Anamnes; Jasmines lathund 5.-Höft.pdf, s. 1; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser, FAI"
+  },
+  {
+   "id": "fai-vs-artros",
+   "q": "Hur skiljer ROM-mönstret artros från FAI?",
+   "a": "Artros: global kapsulär inskränkning. FAI: smärta i ytterläget av flexion och inåtrotation.",
+   "varfor": "Den här skillnaden avgör diagnosen när FADDIR är positivt i båda.",
+   "las": "Vid artros är flera rörelser nedsatta i kapsulärt mönster med hårt endfeel. Vid FAI kan omfånget vara nästan normalt men det gör ont när du klämmer i flexion och inåtrotation. Ålder hjälper också: FAI 20–50 år, artros 45–70 år. Låsning och klick pekar mot FAI, morgonstelhet mot artros.",
+   "kalla": "Patientfall - höftartros (löst).docx, Diffdiagnostik; Jasmines lathund 5.-Höft.pdf, s. 13"
+  },
+  {
+   "id": "cam",
+   "q": "Ung manlig fotbollsspelare med ljumsksmärta. Vilken typ av FAI är troligast?",
+   "a": "CAM, en påväxt på caput och collum. Vanligt hos elitidrottare och män.",
+   "varfor": "Belastning på tillväxtzonen i ungdomen är ett bidragande fynd att nämna.",
+   "las": "CAM är en benpålagring på lårbenshalsen som klämmer mot acetabulum i flexion. Den finns hos 60–70 % av elitidrottare och 10–20 % av övriga. Hög belastning på tillväxtzonen i ungdomen anses vara vanligaste orsaken, särskilt i fotboll. CAM är vanligare hos män. Alfavinkel över 55° på röntgen bekräftar.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande och Gott och blandat höft"
+  },
+  {
+   "id": "fai-beh",
+   "q": "Hur behandlar du FAI enligt kursen?",
+   "a": "Traktion eller glidmob, aktivitetsanpassning, koordinationsträning och töjning av stram muskulatur.",
+   "varfor": "Behandlingen ska kopplas till fynd: nedsatt ledspel, smärta i ytterlägen och strama muskler.",
+   "las": "Traktion och glidmob ges när ledspelet är nedsatt. Aktivitetsanpassning och teknikkorrigering minskar tiden i de klämmande ytterlägena. Koordinationsträning av höftens muskler ger bättre kontroll av caput. Töj bara det som var stramt i längdtestet. Hjälper inte träning kan operation bli aktuellt.",
+   "kalla": "Jasmines lathund 5.-Höft.pdf, s. 12 (Behandling vid FAI)"
+  },
+  {
+   "id": "tendinopati-kanns-igen",
+   "q": "Kvinna, 55 år, ont på utsidan av höften när hon ligger på sidan. Inåtrotationen är normal. Vad tänker du?",
+   "a": "Gluteal tendinopati.",
+   "varfor": "Normal inåtrotation skiljer den från artros, som annars är nära till hands i den åldern.",
+   "las": "Gluteal tendinopati drabbar senorna till gluteus medius och minimus vid trochanter major. Typiskt är kvinna kring 55 år, ont vid sidoliggande, gång och trappor. Du hittar ömhet över trochantern och smärta vid 30 s enbensstående. Abduktorerna är ofta 23–32 % svagare än hos smärtfria.",
+   "kalla": "Grimaldi Gluteal Tendinopathy 2023 (Höft\\Kursmaterial).pdf, s. 5; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser, Gluteal tendinopati"
+  },
+  {
+   "id": "tendinopati-adduktion",
+   "q": "Varför ska patienten med gluteal tendinopati inte korsa benen?",
+   "a": "Adduktion pressar senan mot trochantern och ger smärta.",
+   "varfor": "Kompression är mekanismen bakom smärtan, så rådet är en del av behandlingen.",
+   "las": "När höften går i adduktion dras tractus iliotibialis och gluteussenorna hårt mot trochanter major. Den kompressionen irriterar senan. Undvik därför att stå med höften ut åt sidan, sova med övre benet i adduktion och korsa benen. Ge rådet redan vid första besöket.",
+   "kalla": "Grimaldi Gluteal Tendinopathy 2023 (Höft\\Kursmaterial).pdf, s. 4 och 6; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser, Gluteal tendinopati"
+  },
+  {
+   "id": "tendinopati-undvik",
+   "q": "Vilka övningar ska du undvika vid gluteal tendinopati?",
+   "a": "Töjning och musslan.",
+   "varfor": "Vanlig fallgrop: att ge töjning eller musslan av ren vana.",
+   "las": "Både töjning och musslan för höften i ett läge som komprimerar senan mot trochantern. Det kan provocera smärta i stället för att hjälpa. Ge inte heller tvära friktioner vid bursit. Börja i stället med isometrisk abduktion och bygg vidare till funktionell belastning.",
+   "kalla": "Grimaldi Gluteal Tendinopathy 2023 (Höft\\Kursmaterial).pdf, s. 6 (Why no stretches & clams?); Jasmines lathund 5.-Höft.pdf, s. 13"
+  },
+  {
+   "id": "tendinopati-isometri",
+   "q": "Hur doserar du isometrisk abduktion vid gluteal tendinopati?",
+   "a": "Håll 5–10 s, 5–10 ggr, 1–2 set, minst 2 ggr per dag.",
+   "varfor": "Isometri smärtlindrar och är första steget i Grimaldis program.",
+   "las": "Isometrisk träning ger kontraktion utan rörelse, alltså utan kompression mot trochantern. Bygg upp kraften långsamt och mjukt. Det ska inte göra ont. Därefter går du vidare till bäckenlyft, funktionell belastning och tung långsam träning 3 ggr per vecka.",
+   "kalla": "Grimaldi Gluteal Tendinopathy 2023 (Höft\\Kursmaterial).pdf, s. 13; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Diagnoser, Gluteal tendinopati"
+  },
+  {
+   "id": "tendinopati-smartregel",
+   "q": "Hur mycket får det göra ont vid träning för gluteal tendinopati?",
+   "a": "0–3/10 fortsätt, 4–6 justera, 7–10 avbryt. Följ 24-timmarsreaktionen.",
+   "varfor": "Smärtregeln är din dosering och ska nämnas i behandlingssvaret.",
+   "las": "Låg smärta 0–3 är ok och träningen fortsätter. Måttlig smärta 4–6 betyder att du ändrar teknik, belastning eller volym. Hög smärta 7–10 avbryter övningen. Smärtan får inte heller vara högre på kvällen eller nästa morgon.",
+   "kalla": "Grimaldi Gluteal Tendinopathy 2023 (Höft\\Kursmaterial).pdf, s. 17–18"
+  },
+  {
+   "id": "slurp",
+   "q": "Trochantern glider fram vid aktiv höftflexion. Vilken övning ger du?",
+   "a": "SLURP: dra in höften i skålen. Progression från hälglid till hällyft.",
+   "varfor": "Behandlingen ska svara mot fyndet: dålig kontroll av caput, inte stel led.",
+   "las": "SLURP tränar höftens djupa rotatorer (piriformis, gemelli, obturatorer) som håller caput centrerat. Patienten ligger på rygg, palperar själv trochantern och drar in höften i skålen. Sedan glider hälen längs underlaget och senare lyfts den. Trochantern ska inte glida framåt under rörelsen.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Träning stabilitet höft; Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Stabilitet och Diagnoser"
+  },
+  {
+   "id": "glutdominant-ext",
+   "q": "Hamstrings aktiveras före gluteus maximus vid höftextension. Vad tränar du?",
+   "a": "Gluteusdominant extension, t.ex. 4-fota rocking med bibehållen svank.",
+   "varfor": "Hamstringsdominans kan driva caput framåt och belasta främre höften.",
+   "las": "Gluteus maximus ska normalt starta höftextensionen. Tar hamstrings över dras caput framåt i leden. Testa aktiveringsordningen i magliggande och träna sedan gluteusdominant extension. Rocking backwards i 4-fota och höftlyft på ett ben är kursens exempel.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i magliggande och Träning stabilitet höft"
+  },
+  {
+   "id": "adduktor-kanns-igen",
+   "q": "Idrottare har ont i ljumsken vid adduktion mot motstånd och ömt vid os pubis. Vad tänker du?",
+   "a": "Adduktorrelaterad ljumsksmärta.",
+   "varfor": "Adduktorer är vanligaste orsaken till ljumsksmärta hos idrottare.",
+   "las": "Hos idrottare med ljumsksmärta är adduktorer orsaken i ca 58 %, iliopsoas i ca 35 %. Ofta finns flera orsaker samtidigt. Passiv höftrörlighet är normal, vilket skiljer det från höftleden. Bekräfta med smärta vid motstånd och palpation av adductor longus fäste.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Bra att veta och Palpation"
+  },
+  {
+   "id": "kopenhamn",
+   "q": "Hur bygger du upp adduktorträning?",
+   "a": "Från bollpress och sidliggande lyft till Köpenhamnsplanka med kort och sedan lång hävarm.",
+   "varfor": "Progressionen visar att du doserar efter hur mycket smärta patienten tål.",
+   "las": "Kursen ger en ordning för adduktion. Börja med sidliggande lyft av undre benet och bollpress mellan anklarna. Fortsätt med sumomarklyft och adduktion med band eller maskin. Sist kommer Köpenhamnsplankan, först med kort hävarm (knät) och sedan lång (foten).",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Höft adduktion; Jasmines lathund 5.-Höft.pdf, s. 9"
+  },
+  {
+   "id": "hamstring-kanns-igen",
+   "q": "Plötslig smärta på baksidan av låret under sprint. Vad misstänker du?",
+   "a": "Hamstringssträckning, oftast biceps femoris långa huvud.",
+   "varfor": "Skademekanismen förklarar både struktur och vilken träning som behövs.",
+   "las": "Vid sprint arbetar hamstrings excentriskt för att bromsa benet. Blir kraften för stor skadas muskel-senövergången, oftast i biceps femoris långa huvud. Vid hög spark eller split skadas oftare semimembranosus. Patienten fick ofta avbryta aktiviteten.",
+   "kalla": "Patientfall Grupp 2 - hamstringssträckning.pdf, s. 1 och 3"
+  },
+  {
+   "id": "hamstring-risk",
+   "q": "Vilken är den största riskfaktorn för en ny hamstringsskada?",
+   "a": "En tidigare hamstringsskada (ca 2,7 gånger högre risk).",
+   "varfor": "Det är ett bidragande fynd du alltid ska fråga efter.",
+   "las": "Studier visar att den som skadat hamstrings tidigare har ungefär 2,7 gånger högre risk att skada sig igen. Fråga därför om tidigare skador i anamnesen. Andra bidragande faktorer är dålig uppvärmning, snabb ökning av belastning och obalans fram och bak. Tidigare skada förlänger också rehabtiden.",
+   "kalla": "Patientfall Grupp 2 - hamstringssträckning.pdf, s. 1 och 3"
+  },
+  {
+   "id": "l-protokoll",
+   "q": "Vilket protokoll använder du efter hamstringssträckning?",
+   "a": "L-protokollet: extender, diver och glider.",
+   "varfor": "Excentrisk belastning i lång muskellängd matchar skademekanismen.",
+   "las": "L-protokollet (Askling) belastar hamstrings i lång längd. Extender: ryggliggande med höften böjd, sträck knät. Diver: draken på ett ben. Glider: stå med skadade benet fram och glid bakåt med det andra. Lägg sedan till Nordic hamstrings och enbens höftlyft när det tål det.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling knä HT26.docx, avsnitt Styrketräning vid hamstringsskador; Patientfall Grupp 2 - hamstringssträckning.pdf, s. 4"
+  },
+  {
+   "id": "hamstring-diff",
+   "q": "Smärta på baksidan av låret som strålar nedom knät. Vad ska du utesluta?",
+   "a": "Lumbal radikulopati eller n. ischiadicus. Testa SLR, slump och neurologi.",
+   "varfor": "Utstrålning nedom knät passar inte en muskelskada.",
+   "las": "En hamstringsskada gör ont lokalt där muskeln är skadad. Strålar smärtan nedom knät pekar det mot nervvävnad. SLR med dorsalflexion och slump provocerar nerven och neurologi visar rotpåverkan. Är de negativa är en muskelskada mer sannolik.",
+   "kalla": "Jonatans lathund Höft.docx (OMT\\Lathundar), avsnitt Ryggliggande; S0095H OMT Steg 1 Undersökning- behandling höft HT26.docx, avsnitt Undersökning i ryggliggande"
+  }
+ ],
+ "fall": [
+  {
+   "id": "hoft-1",
+   "text": "Man 72 år. Bor i en villa i tre plan tillsammans med sin fru som sitter i rullstol sedan en bilolycka för två år sedan. Har sedan en tid molvärk i vänster knä, främst proximalt om patella. Upplever att han tappar kraft i vänster lår när han ska gå ner i tvättstugan i källaren. Har stelhet och igångsättningsproblem i höftregionen på morgonen och värken tilltar under dagen, ofta fram mot ljumsken.",
+   "diagnos": "Höftartros vänster med refererad smärta till knät",
+   "facit": {
+    "struktur": "Vänster höftled (ledbrosk och kapsel). Knäsmärtan proximalt om patella tolkas som refererad från höften (L3)",
+    "smarttyp": "Nociceptiv mekanisk eftersom värken tilltar med belastning under dagen och morgonstelheten är kort",
+    "patokin": "Patokinesiologi eftersom ledförändringen ger stelhet och smärta som i sin tur ger nedsatt kraft och funktion i trappan",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "72 år",
+      "varfor": "artros ökar med åldern"
+     },
+     {
+      "fynd_i_fallet": "villa i tre plan, tvättstuga i källaren",
+      "varfor": "mycket trappgång belastar leden och visar var funktionen brister"
+     },
+     {
+      "fynd_i_fallet": "frun sitter i rullstol",
+      "varfor": "han har troligen tunga lyft och förflyttningar och lite tid för egen träning"
+     },
+     {
+      "fynd_i_fallet": "tappar kraft i låret i trappan ner",
+      "varfor": "nedsatt quadricepsfunktion ger sämre excentrisk kontroll"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Knäartros eller PFPS",
+      "diffa_bort_med": "undersök knät: ROM, svullnad, patellatest. Normalt knä talar för refererad smärta"
+     },
+     {
+      "diagnos": "L3–L4-radikulopati",
+      "diffa_bort_med": "ryggscreening, femoralis-slump, patellarreflex, sensibilitet framsida lår, styrka knäext"
+     },
+     {
+      "diagnos": "Spinal stenos",
+      "diffa_bort_med": "anamnes om neurogen claudicatio, framåtböjning lindrar"
+     },
+     {
+      "diagnos": "Röda flaggor",
+      "diffa_bort_med": "fråga om nattsmärta, viktnedgång, tidigare cancer (prostata), trauma"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Funktionella test",
+      "test": "gång och trappa",
+      "varfor": "hälta och kraftförlust i trappan"
+     },
+     {
+      "steg": "Provokation/avlastning (Gloeck)",
+      "test": "Gloeck och screening höft/ländrygg",
+      "varfor": "skilja höft från rygg"
+     },
+     {
+      "steg": "Ryggliggande: ledrörlighet",
+      "test": "höft-ROM med endfeel",
+      "varfor": "kapsulärt mönster med inåtrotation mest nedsatt talar för artros"
+     },
+     {
+      "steg": "Ryggliggande: ledrörlighet",
+      "test": "knä-ROM",
+      "varfor": "utesluta knät som källa"
+     },
+     {
+      "steg": "Nervtester",
+      "test": "L3–L4 och femoralis-slump",
+      "varfor": "kraftförlust i låret kan vara rotpåverkan"
+     },
+     {
+      "steg": "Muskulära tester",
+      "test": "quadriceps och gluteer",
+      "varfor": "kraftförlusten i trappan"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information om artros och refererad knäsmärta",
+      "motivering": "knäsmärtan kommer från höften",
+      "dos": "första besöket",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Smärtlindrande traktion kaudalt i viloläge",
+      "motivering": "om Gloeck/traktion lindrar",
+      "dos": "grad I–II, 30 s intermittent, ca 15 min",
+      "ki": "grad III vid osteoporos"
+     },
+     {
+      "atgard": "Styrka quadriceps och gluteer: uppresningar, step-up, step-down",
+      "motivering": "kraftförlust i trappan ner",
+      "dos": "2–3 set × 10–15, 2–3 ggr/vecka",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Artrosskola (BOA)",
+      "motivering": "artros",
+      "dos": "enligt programmet",
+      "ki": "inga"
+     }
+    ],
+    "fallgropar": [
+     "Fastna i knät när ljumsksmärta och morgonstelhet i höften pekar på höften",
+     "Hitta på fynd som inte står i fallet, t.ex. trauma eller svullnad",
+     "Glömma att höftartros ofta ger knäsmärta",
+     "Glömma röda flaggor hos en 72-årig man"
+    ]
+   },
+   "kalla": "Kursens övningsfall till praktisk examination"
+  },
+  {
+   "id": "hoft-2",
+   "text": "Man 62 år, snickare sedan 40 år och tidigare fotbollsspelare. Söker för smärta djupt i höger ljumske som ibland strålar ner på framsidan av låret mot knät. Besvären började smygande för två år sedan utan trauma. Smärtan är värst efter långa promenader, i trappor och efter arbetsdagen. Han är stel 15–20 minuter på morgonen och har startsvårigheter efter att ha suttit. Han har svårt att ta på strumpor och skor och har slutat spela golf. Han är rädd att belastning ska slita sönder höften.",
+   "diagnos": "Höftartros höger",
+   "facit": {
+    "struktur": "Höger höftled (ledbrosk, kapsel)",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och morgonstelheten är under 30 min",
+    "patokin": "Patokinesiologi eftersom ledförändringen ger kapsulär inskränkning som ger svårt med strumpor och golfrotation",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "62 år",
+      "varfor": "artros ökar med åldern"
+     },
+     {
+      "fynd_i_fallet": "snickare i 40 år",
+      "varfor": "tungt fysiskt arbete belastar höften"
+     },
+     {
+      "fynd_i_fallet": "tidigare fotboll",
+      "varfor": "hög belastning, möjlig CAM-morfologi"
+     },
+     {
+      "fynd_i_fallet": "slutat med golf",
+      "varfor": "minskad aktivitet ger dekonditionering"
+     },
+     {
+      "fynd_i_fallet": "rädsla för att slita sönder höften",
+      "varfor": "gul flagga som kan ge undvikande"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Ländrygg/radikulopati",
+      "diffa_bort_med": "ryggscreening, neurologi, host-/nyssmärta"
+     },
+     {
+      "diagnos": "SIL",
+      "diffa_bort_med": "modifierad Patrick"
+     },
+     {
+      "diagnos": "FAI",
+      "diffa_bort_med": "ålder och global kapsulär inskränkning"
+     },
+     {
+      "diagnos": "Gluteal tendinopati",
+      "diffa_bort_med": "palpation trochanter"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Funktionella test",
+      "test": "Trendelenburg, 30 s uppresning",
+      "varfor": "abduktorfunktion och utgångsvärde"
+     },
+     {
+      "steg": "Provokation/avlastning (Gloeck)",
+      "test": "Gloeck",
+      "varfor": "traktion som lindrar talar för höftleden"
+     },
+     {
+      "steg": "Ryggliggande: ledrörlighet",
+      "test": "ROM och endfeel",
+      "varfor": "kapsulärt mönster"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "traktion fig 72a, 74a",
+      "varfor": "motiverar manuell behandling"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "FABER och modifierad Patrick",
+      "varfor": "höft mot SIL och länd"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information om artros och smärtmonitorering",
+      "motivering": "rädsla för belastning",
+      "dos": "smärta upp till 5/10 ok om borta nästa morgon",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Traktion kaudalt i viloläge",
+      "motivering": "smärta och nedsatt ledspel",
+      "dos": "grad I–II, 30 s, ca 15 min",
+      "ki": "hårt endfeel för grad III"
+     },
+     {
+      "atgard": "Mulligan 4-fota för inåtrotation",
+      "motivering": "inåtrotation mest nedsatt",
+      "dos": "gunga 10 ggr, flera set",
+      "ki": "ökad smärta"
+     },
+     {
+      "atgard": "Styrka: sidliggande abd, bäckenlyft, sittande inåtrotation med band, sedan step-up och enbens-RDL",
+      "motivering": "svag gluteus medius och maximus",
+      "dos": "2–3 × 10–15, progression varje vecka",
+      "ki": "backa om värre nästa dag"
+     }
+    ],
+    "fallgropar": [
+     "Säga FAI för att FADDIR är positivt: testet har spec 8 %",
+     "Ge manuell ledbehandling utan att ha ett ledfynd",
+     "Glömma att bemöta rädslan"
+    ]
+   },
+   "kalla": "Kursens patientfall höftartros (Lars 62 år)"
+  },
+  {
+   "id": "hoft-3",
+   "text": "Kvinna 56 år, kontorsarbetare. Har sedan fyra månader smärta på utsidan av vänster höft. Det gör ont när hon ligger på vänster sida på natten och när hon går i trappor. Hon brukar sitta med benen i kors och står ofta med tyngden på vänster ben. Hon har börjat promenera mer i höstas för att gå ner i vikt.",
+   "diagnos": "Gluteal tendinopati vänster",
+   "facit": {
+    "struktur": "Senorna till gluteus medius och minimus vid trochanter major",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och tryck mot trochantern",
+    "patokin": "Kinesiopatologi eftersom höftadduktion i stående och sittande komprimerar senan mot trochantern",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "sitter med benen i kors",
+      "varfor": "höftadduktion komprimerar senan"
+     },
+     {
+      "fynd_i_fallet": "står med tyngden på vänster ben",
+      "varfor": "höften hänger i adduktion"
+     },
+     {
+      "fynd_i_fallet": "ökat promenerandet i höstas",
+      "varfor": "snabb ökning av belastning"
+     },
+     {
+      "fynd_i_fallet": "vill gå ner i vikt",
+      "varfor": "övervikt är en riskfaktor"
+     },
+     {
+      "fynd_i_fallet": "kvinna 56 år",
+      "varfor": "typisk grupp för gluteal tendinopati"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Höftartros",
+      "diffa_bort_med": "ROM: inåtrotation normal, ingen ljumsksmärta"
+     },
+     {
+      "diagnos": "Meralgia paraesthetica",
+      "diffa_bort_med": "sensibilitet lateralt lår, tryck medialt om SIAS"
+     },
+     {
+      "diagnos": "Refererad smärta från ländrygg",
+      "diffa_bort_med": "ryggscreening, SLR, neurologi"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Funktionella test",
+      "test": "Trendelenburg 30 s",
+      "varfor": "provocerar och visar abduktorfunktion"
+     },
+     {
+      "steg": "Ryggliggande: ledrörlighet",
+      "test": "höft-ROM",
+      "varfor": "utesluta kapsulärt mönster"
+     },
+     {
+      "steg": "Sidliggande: muskelfunktion",
+      "test": "abduktion i sidliggande",
+      "varfor": "svaga abduktorer"
+     },
+     {
+      "steg": "Palpation",
+      "test": "trochanter major",
+      "varfor": "ömt senfäste"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Utbildning om adduktion: sitt inte i kors, stå jämnt, kudde mellan knäna i sidliggande",
+      "motivering": "kompression driver besvären",
+      "dos": "från start",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Isometrisk abduktion",
+      "motivering": "smärta och svaghet",
+      "dos": "5–10 s × 5–10, 2 ggr/dag",
+      "ki": "ingen smärta"
+     },
+     {
+      "atgard": "Bäckenlyft och funktionell belastning till enbensknäböj",
+      "motivering": "svaga abduktorer",
+      "dos": "3 tunga pass/vecka, smärta max 3/10",
+      "ki": "ingen töjning, ingen musslan"
+     }
+    ],
+    "fallgropar": [
+     "Ge töjning av utsida höft: kontraindicerat",
+     "Kalla det bursit och ge tvära friktioner",
+     "Glömma att fråga om sömnläge och adduktion"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån Grimaldi i kursmaterialet"
+  },
+  {
+   "id": "hoft-4",
+   "text": "Man 27 år, spelar fotboll i division 3 och har gjort det sedan han var 8 år. Har sedan ett halvår smärta i höger ljumske vid djupa knäböj och när han vänder snabbt. Ibland hugger det till och han känner ett klick djupt i höften. Han har svårt att sitta på huk och det gör ont att sitta länge i låg bil.",
+   "diagnos": "FAI med möjlig labrumskada höger",
+   "facit": {
+    "struktur": "Höftleden: benpålagring (CAM) på collum femoris som klämmer labrum",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer i djup flexion och rotation",
+    "patokin": "Patokinesiologi eftersom formförändringen begränsar flexion och inåtrotation",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "fotboll sedan 8 år",
+      "varfor": "hög belastning på tillväxtzonen ger benpålagring (CAM)"
+     },
+     {
+      "fynd_i_fallet": "djupa knäböj och snabba vändningar",
+      "varfor": "flexion och rotation klämmer in collum mot acetabulum"
+     },
+     {
+      "fynd_i_fallet": "sitta i låg bil",
+      "varfor": "ihållande djup flexion"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Adduktorrelaterad ljumsksmärta",
+      "diffa_bort_med": "adduktion mot motstånd, palpation os pubis"
+     },
+     {
+      "diagnos": "Iliopsoasrelaterad ljumsksmärta",
+      "diffa_bort_med": "Thomas test, palpation distalt om lig. inguinale"
+     },
+     {
+      "diagnos": "Stressfraktur",
+      "diffa_bort_med": "kan belasta, ingen tilltagande belastningssmärta"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Funktionella test",
+      "test": "huksittande",
+      "varfor": "reproducera smärtan"
+     },
+     {
+      "steg": "Ryggliggande: ledrörlighet",
+      "test": "flexion och inåtrotation",
+      "varfor": "nedsatt med smärta i ytterläget"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "FADDIR och FABER",
+      "varfor": "FAI/labrum, väg ihop med anamnes"
+     },
+     {
+      "steg": "Muskulära tester",
+      "test": "adduktorer och höftflexorer",
+      "varfor": "diffa ljumskmuskler"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Aktivitetsanpassning och teknik: undvik djup flexion i knäböj",
+      "motivering": "smärta i flexion och rotation",
+      "dos": "under rehab",
+      "ki": "inga"
+     },
+     {
+      "atgard": "Traktion eller glidmob",
+      "motivering": "nedsatt ledspel",
+      "dos": "grad III, 30 s drag",
+      "ki": "hårt endfeel"
+     },
+     {
+      "atgard": "Koordinations- och styrketräning höft",
+      "motivering": "höftkontroll",
+      "dos": "2–3 × 10–15",
+      "ki": "inga"
+     }
+    ],
+    "fallgropar": [
+     "Säga att FADDIR bekräftar diagnosen",
+     "Ge manuell ledbehandling utan nedsatt ledspel"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån US-beh höft HT26"
+  },
+  {
+   "id": "hoft-5",
+   "text": "Kvinna 22 år som spelar fotboll. För en vecka sedan högg det till i baksidan av höger lår när hon sprintade ikapp en motståndare och hon fick gå av planen. Det gör ont att gå och att sträcka på benet. Hon har ett litet blåmärke på baksidan av låret. Hon hade en liknande skada förra säsongen.",
+   "diagnos": "Hamstringssträckning, biceps femoris långa huvud höger",
+   "facit": {
+    "struktur": "Muskel-senövergången i biceps femoris långa huvud",
+    "smarttyp": "Nociceptiv inflammatorisk eftersom det är en färsk vävnadsskada med blödning",
+    "patokin": "Kinesiopatologi eftersom snabb excentrisk belastning i sprint översteg muskelns kapacitet",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "tidigare skada förra säsongen",
+      "varfor": "ökar risken för ny skada (ca 2,7 ggr)"
+     },
+     {
+      "fynd_i_fallet": "sprint i match",
+      "varfor": "typisk skademekanism för biceps femoris"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Lumbal radikulopati",
+      "diffa_bort_med": "SLR med dorsalflex, neurologi"
+     },
+     {
+      "diagnos": "Total ruptur eller avulsion",
+      "diffa_bort_med": "palpation av defekt, styrka"
+     },
+     {
+      "diagnos": "Proximal hamstringstendinopati",
+      "diffa_bort_med": "akut debut talar emot"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Nervtester",
+      "test": "SLR",
+      "varfor": "diffa nerv"
+     },
+     {
+      "steg": "Muskulära tester",
+      "test": "muskellängd hamstrings",
+      "varfor": "nedsatt och smärtsam"
+     },
+     {
+      "steg": "Magliggande: muskelfunktion",
+      "test": "isometrisk knäflexion och höftextension",
+      "varfor": "smärta och svaghet"
+     },
+     {
+      "steg": "Palpation",
+      "test": "biceps femoris",
+      "varfor": "lokal ömhet"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "L-protokollet: extender, diver, glider",
+      "motivering": "excentrisk belastning i lång muskellängd",
+      "dos": "dagligen efter smärta",
+      "ki": "inte över 3–4/10",
+      "osaker": true
+     },
+     {
+      "atgard": "Nordic hamstrings och enbens höftlyft senare",
+      "motivering": "nedsatt styrka och återfallsrisk",
+      "dos": "3 × 6–10",
+      "ki": "inte i akutfasen"
+     }
+    ],
+    "fallgropar": [
+     "Glömma tidigare skada som bidragande orsak",
+     "Töja hårt i akutfasen"
+    ]
+   },
+   "kalla": "Kursens patientfall grupp 2 hamstringssträckning (omskrivet)"
+  }
+ ]
+}

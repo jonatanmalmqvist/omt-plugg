@@ -1,0 +1,1742 @@
+{
+ "id": "hand",
+ "namn": "Handled och hand",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "10.-Hand.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Debut/förlopp: fall på utsträckt hand eller smygande",
+     "varfor": "fall → fraktur (scaphoideum, distala radius) eller ligament. Smygande → överbelastning/artros"
+    },
+    {
+     "vad": "Utbredning: tumsidan, ulnart, dorsalt, fingrar",
+     "varfor": "lokal → sena/led. Dig I–III → medianus, dig V + ½ IV → ulnaris"
+    },
+    {
+     "vad": "Smärtkaraktär: värk, pirr, domning nattetid",
+     "varfor": "nattlig domning dig I–III → karpaltunnel"
+    },
+    {
+     "vad": "Duration och utvecklingsfas",
+     "varfor": "styr dos och belastning"
+    },
+    {
+     "vad": "Provokation/avlastning: grepp, vrida, tumme, böjd handled",
+     "varfor": "grepp + ulnardev → de Quervain. Böjd handled → CTS"
+    },
+    {
+     "vad": "Mediciner, röntgen",
+     "varfor": "röntgad efter fall? Normal röntgen utesluter inte scaphoideumfraktur"
+    },
+    {
+     "vad": "Tidigare behandling/effekt",
+     "varfor": "styr nästa steg"
+    },
+    {
+     "vad": "Ärftlighet för RA och osteoporos",
+     "varfor": "RA → flera leder, läkare. Osteoporos → fraktur, försiktig dos"
+    },
+    {
+     "vad": "Andra sjukdomar (diabetes, RA)",
+     "varfor": "diabetes är riskfaktor för CTS"
+    },
+    {
+     "vad": "Arbete/fritid: repetitiva grepp, verktyg, idrott",
+     "varfor": "bidragande orsak"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion",
+   "kalla": "10.-Hand.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Ställning av handled",
+     "varfor": "felställning efter trauma → fraktur"
+    },
+    {
+     "vad": "Svullnad",
+     "varfor": "över styloideus radii → de Quervain. Snusgropen → scaphoideum. Tumbas → artros"
+    },
+    {
+     "vad": "Rodnad",
+     "varfor": "rodnad + värme + svullnad → infektion/artrit"
+    },
+    {
+     "vad": "Muskulatur: thenar (medianus + ulnaris), hypothenar (ulnaris)",
+     "varfor": "hypotrofi → nervkompression"
+    },
+    {
+     "vad": "Knutor DIP/PIP (utöver lathunden)",
+     "varfor": "Heberden (DIP), Bouchard (PIP) → artros"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i rörelse, funktionella test",
+   "kalla": "10.-Hand.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Opposition, pincettgrepp",
+     "varfor": "svagt → medianus/thenar, trauma tumme, artros"
+    },
+    {
+     "vad": "Handstyrka (jämför sidor)",
+     "varfor": "mått på funktion, svagt av smärta eller nerv"
+    },
+    {
+     "vad": "Lucia och omvänd Lucia",
+     "varfor": "handledsrörlighet. Pirr dig I–III i omvänd Lucia → karpaltunnel"
+    },
+    {
+     "vad": "Fingerpromenad",
+     "varfor": "fingrarnas rörlighet"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv/passiv rörlighet handled",
+   "kalla": "10.-Hand.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Handled: palmarflex 90°, dorsalflex 80°, ulnarföring 30°, radialföring 20°",
+     "varfor": "lika nedsatt åt alla håll = kapselmönster handled"
+    },
+    {
+     "vad": "MCP, PIP, DIP: flexion och extension",
+     "varfor": "kapselmönster: alla riktningar, mest flex"
+    },
+    {
+     "vad": "CMC 1: flex–ext totalt 50°, abd–add totalt 40°",
+     "varfor": "mest nedsatt abd–add = kapselmönster CMC 1 → artros?"
+    },
+    {
+     "vad": "CMC 2–5: liten rörelse",
+     "varfor": "ökar ulnart"
+    }
+   ]
+  },
+  {
+   "steg": "Ledtest",
+   "kalla": "10.-Hand.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Radiokarpal traktion (fig 8a)",
+     "varfor": "nedsatt/ont → ledinskränkning"
+    },
+    {
+     "vad": "Radiokarpal glidning dorsalt/palmart (fig 9 + 10a)",
+     "varfor": "karpus konvex: nedsatt palmart glid → nedsatt dorsalflex, nedsatt dorsalt glid → nedsatt palmarflex"
+    },
+    {
+     "vad": "Radiokarpal glidning radialt/ulnart (fig 11 + 12a)",
+     "varfor": "nedsatt radialt glid → nedsatt ulnardev, nedsatt ulnart → nedsatt radialdev"
+    },
+    {
+     "vad": "Glidning distala radioulnarleden (fig 17a)",
+     "varfor": "nedsatt → inskränkt pro/sup. Ökat → instabilitet (TFCC)"
+    },
+    {
+     "vad": "Kaltenborns 10-stegstest",
+     "varfor": "fixera capitatum: trapezoideum, scaphoideum, lunatum. Fixera capitatum: hamatum. Fixera scaphoideum: trapezium/trapezoideum. Fixera radius: scaphoideum, lunatum. Fixera ulna + disk: triquetrum. Fixera triquetrum: hamatum, pisiforme"
+    },
+    {
+     "vad": "CMC och MCP: traktion (fig 6a), intermetakarpal glidning (fig 5a)",
+     "varfor": "nedsatt → mobilisering i samma grepp"
+    },
+    {
+     "vad": "Tummens CMC 1: traktion (fig 7b)",
+     "varfor": "smärtsam/nedsatt → artros CMC 1"
+    }
+   ]
+  },
+  {
+   "steg": "Specifika test",
+   "kalla": "10.-Hand.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Finkelsteins test",
+     "varfor": "pat:s smärta över styloideus radii → de Quervain (APL + EPB)"
+    },
+    {
+     "vad": "Phalens test (omvänd Lucia) ca 30 s",
+     "varfor": "parestesier i medianus område → karpaltunnel"
+    },
+    {
+     "vad": "Tinels test över karpaltunneln",
+     "varfor": "pirr distalt som pat känner igen → karpaltunnel. Inte ensamt"
+    },
+    {
+     "vad": "Resisterad tumextension/abduktion (APL, EPB) och FCR (utöver lathunden)",
+     "varfor": "smärta radialt → de Quervain. Volart radialt → FCR"
+    },
+    {
+     "vad": "Axial kompression av tummen mot radius (utöver lathunden)",
+     "varfor": "smärta → scaphoideumfraktur? Röntgen"
+    },
+    {
+     "vad": "Watson (scaphoideum), foveal sign/press test (TFCC) (utöver lathunden)",
+     "varfor": "bara när fraktur är utesluten. + → ligamentskada"
+    }
+   ]
+  },
+  {
+   "steg": "Neurologi",
+   "kalla": "10.-Hand.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Styrka, sensibilitet och reflexer",
+     "varfor": "dermatom + myotom → rot. Perifer nerv → entrapment"
+    },
+    {
+     "vad": "N. medianus: OK-tecken",
+     "varfor": "svagt → medianus (AIN, karpaltunnel)"
+    },
+    {
+     "vad": "N. radialis: handledens extensorer",
+     "varfor": "svagt → radialis eller C6"
+    },
+    {
+     "vad": "N. ulnaris: Froments tecken (flexor pollicis brevis, adductor pollicis)",
+     "varfor": "tummens IP-led böjs → svag adductor pollicis → ulnaris"
+    },
+    {
+     "vad": "Känsel i handflatan mot fingrarna, MNT 1, screening nacke (utöver lathunden)",
+     "varfor": "handflatan bevarad i CTS. Symtom från nacken → rot"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "10.-Hand.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Processus styloideus radii och ulnae",
+     "varfor": "ömt radii + svullnad → de Quervain. Efter fall → fraktur"
+    },
+    {
+     "vad": "Snusgropen (EPL resp. EPB/APL)",
+     "varfor": "ömt efter fall → scaphoideumfraktur. Röntgen"
+    },
+    {
+     "vad": "Karpalbenen: scaphoideum, lunatum, triquetrum, pisiforme, trapezium, capitatum, hamatum",
+     "varfor": "punktömt efter trauma → fraktur eller ligament"
+    },
+    {
+     "vad": "Metakarpalben I–V",
+     "varfor": "ömt efter slag → fraktur"
+    },
+    {
+     "vad": "Guyons kanal",
+     "varfor": "ömt/pirr dig V + ½ IV volart → Guyon"
+    },
+    {
+     "vad": "FCR, FCU, palmaris longus. ECRL, ECRB, ECU",
+     "varfor": "ömt → tendinopati"
+    },
+    {
+     "vad": "Thenar och hypothenar",
+     "varfor": "atrofi → medianus resp. ulnaris"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "De Quervains tenosynovit",
+   "kanns_igen_pa": [
+    "smygande start efter ökat repetitivt tumarbete/grepp",
+    "ont + svullet radialt över styloideus radii",
+    "ont att greppa, vrida ur trasa, lyfta med tummen",
+    "inget trauma, inga domningar"
+   ],
+   "struktur": "Senskidan i 1:a dorsala senfacket: abductor pollicis longus + extensor pollicis brevis där de passerar styloideus radii",
+   "smarttyp": "Nociceptiv inflammatorisk eftersom det finns svullnad och ömhet, + mekanisk eftersom smärtan kommer förutsägbart vid grepp och tumflex + ulnardev. Inte neuropatisk eftersom domningar saknas",
+   "patokin": "Kinesiopatologi eftersom ett repetitivt rörelsemönster (tumgrepp + ulnardev) har överbelastat senan",
+   "bidragande_leta_efter": [
+    "ökad mängd eller ny arbetsuppgift",
+    "repetitiva grepp och vridningar (hackning, trasa)",
+    "racket, golf, rodd, paddling",
+    "smala handtag och verktyg, få pauser"
+   ],
+   "diff": [
+    {
+     "diagnos": "Artros CMC 1",
+     "skiljer_sig": "äldre, smärta distalt om styloideus vid tumbasen",
+     "diffa_bort_med": "kapselmönster abd–add, smärtsam traktion/glid CMC 1"
+    },
+    {
+     "diagnos": "FCR-tendinopati",
+     "skiljer_sig": "volart radialt",
+     "diffa_bort_med": "palpation FCR, resisterad palmarflex + radialdev"
+    },
+    {
+     "diagnos": "Intersektionssyndrom",
+     "skiljer_sig": "smärta + krepitationer några cm proximalt (roddare)",
+     "diffa_bort_med": "palpation"
+    },
+    {
+     "diagnos": "Ytliga n. radialis (Wartenberg)",
+     "skiljer_sig": "känselstörning dorsoradialt",
+     "diffa_bort_med": "sensibilitet dorsoradialt"
+    },
+    {
+     "diagnos": "Scaphoideumfraktur",
+     "skiljer_sig": "kräver trauma",
+     "diffa_bort_med": "anamnes, snusgropen, axial kompression"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion",
+     "test": "svullnad över styloideus radii",
+     "positivt_betyder": "inflammation i 1:a facket"
+    },
+    {
+     "steg": "Inspektion i rörelse, funktionella test",
+     "test": "pincettgrepp, handstyrka",
+     "positivt_betyder": "smärtsamt grepp, mått"
+    },
+    {
+     "steg": "Ledtest",
+     "test": "CMC 1 + radiokarpal",
+     "positivt_betyder": "normalt ledspel = inget ledfynd (utesluter artros)"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Finkelstein",
+     "positivt_betyder": "pat:s smärta över styloideus radii"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "resisterad tumext/abd, FCR",
+     "positivt_betyder": "smärta radialt → APL/EPB"
+    },
+    {
+     "steg": "Palpation",
+     "test": "1:a senfacket, snusgropen, FCR",
+     "positivt_betyder": "ömt 1:a facket"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Avlasta: undvik utlösande grepp och vridningar, tjockare handtag",
+     "motivering": "överbelastad sena → ta bort orsaken",
+     "dos": "löpande",
+     "ki": "-"
+    },
+    {
+     "atgard": "Ortos (tumskena), ev. natt",
+     "motivering": "svullnad + smärta i vila",
+     "dos": "vid överbelastning",
+     "ki": "-"
+    },
+    {
+     "atgard": "Träning tumext/abd och grepp",
+     "motivering": "senan behöver belastning för att läka",
+     "dos": "låg belastning, många reps. Får provocera lite men inte sämre dagen efter. Tendinos: max VAS 5",
+     "ki": "sämre dagen efter"
+    },
+    {
+     "atgard": "Ingen ledbehandling så länge ledtestet är normalt",
+     "motivering": "inget ledfynd",
+     "dos": "-",
+     "ki": "ledmobilisering utan ledfynd"
+    },
+    {
+     "atgard": "Remiss vid utebliven effekt",
+     "motivering": "kortisoninjektion, sällan op",
+     "dos": "-",
+     "ki": "-"
+    }
+   ]
+  },
+  {
+   "namn": "Karpaltunnelsyndrom (n. medianus)",
+   "kanns_igen_pa": [
+    "domningar/stickningar dig I–III (+ ½ IV)",
+    "värst nattetid, vaknar och skakar handen",
+    "fumlig, tappar saker",
+    "repetitivt handarbete, böjd handled, diabetes"
+   ],
+   "struktur": "N. medianus komprimeras i karpaltunneln under retinaculum flexorum, mellan scaphoideum/trapezium radialt och pisiforme/hamatumkroken ulnart",
+   "smarttyp": "Perifer neuropatisk eftersom parestesierna följer n. medianus och provoceras av kompression. Handflatan bevarad",
+   "patokin": "Oftast kinesiopatologi eftersom långvarig flekterad handled + grepp ökar trycket. Patokinesiologi om sekundärt (svullnad efter fraktur, artrit) eller sent med thenaratrofi",
+   "bidragande_leta_efter": [
+    "repetitivt handarbete, vibrerande verktyg, dator",
+    "sover med böjd handled",
+    "diabetes",
+    "tidigare radiusfraktur eller svullnad, RA"
+   ],
+   "diff": [
+    {
+     "diagnos": "Cervikal radikulopati C6/C7",
+     "skiljer_sig": "nacksmärta, dermatom även i handflatan, reflex/myotom nedsatt",
+     "diffa_bort_med": "screena nacken, foramenförsnävning, reflexer"
+    },
+    {
+     "diagnos": "Pronatorsyndrom",
+     "skiljer_sig": "även handflatan, svag pronator teres/FCR",
+     "diffa_bort_med": "isometrisk pronation med armbågen 90°"
+    },
+    {
+     "diagnos": "Guyons kanal",
+     "skiljer_sig": "dig V + ½ IV volart",
+     "diffa_bort_med": "känsel, Froment"
+    },
+    {
+     "diagnos": "TOS",
+     "skiljer_sig": "värre med armarna över axelhöjd",
+     "diffa_bort_med": "armen över huvudet, scalenus/pectoralis minor"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion",
+     "test": "thenaratrofi",
+     "positivt_betyder": "sent stadium → remiss"
+    },
+    {
+     "steg": "Ledtest",
+     "test": "radiokarpal + 10-steg",
+     "positivt_betyder": "nedsatt ledspel = interface att behandla"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Phalen ca 30 s, Tinel",
+     "positivt_betyder": "parestesier i medianus område"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "känsel dig I–III mot handflatan, APB, OK-tecken, reflexer, MNT 1",
+     "positivt_betyder": "medianus distalt, inte rot"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "screena nacken",
+     "positivt_betyder": "symtom återskapas → rot"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Nervglidning (sliders): handleden still, rör fingrar och armbåge",
+     "motivering": "+ Phalen/MNT 1 → nerven tål inte tryck/sträck. Glidning ökar cirkulationen",
+     "dos": "LÅG, smärtfritt, prova på rummet (antal anges inte i kursen)",
+     "ki": "tensioners mycket potenta"
+    },
+    {
+     "atgard": "Nattortos",
+     "motivering": "nattliga symtom → håll handleden ur flexion i sömnen (Wrist pain: splinting)",
+     "dos": "natt",
+     "ki": "-"
+    },
+    {
+     "atgard": "Råd/ergonomi, pauser",
+     "motivering": "långvarig böjd handled ökar trycket",
+     "dos": "löpande",
+     "ki": "-"
+    },
+    {
+     "atgard": "Glidmobilisering karpus/radiokarpal grad 3",
+     "motivering": "BARA om ledtestet visat nedsatt ledspel",
+     "dos": "10–15 s × 8–10",
+     "ki": "inget ledfynd"
+    },
+    {
+     "atgard": "Remiss",
+     "motivering": "konstanta domningar, atrofi, svaghet",
+     "dos": "-",
+     "ki": "akut CTS efter trauma → akut"
+    }
+   ]
+  },
+  {
+   "namn": "Artros i tummen (CMC 1)",
+   "kanns_igen_pa": [
+    "50+, smygande",
+    "smärta vid tumbasen vid nyp- och nyckelgrepp, öppna burkar, vrida",
+    "stelhet, svagt grepp",
+    "ev. knutor i fingrarna (Heberden DIP, Bouchard PIP)"
+   ],
+   "struktur": "Ledbrosk och subkondralt ben i CMC 1 (trapezium mot MC 1, sadelled), sekundärt kapseln. Kursens diagnoslista skriver artros i tummens MCP-led, behandlingsdokumentet pekar på CMC 1. Kunna båda",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är belastnings- och greppberoende och lindras av vila. + inflammatorisk vid skov (svullnad, värme, morgonstelhet)",
+   "patokin": "Patokinesiologi eftersom ledsjukdomen ger nedsatt rörlighet (abd–add mest) och ändrat grepp",
+   "bidragande_leta_efter": [
+    "ålder",
+    "tunga/repetitiva grepp i yrket",
+    "tidigare tumskada eller fraktur",
+    "artros i fingrarna, ärftlighet"
+   ],
+   "diff": [
+    {
+     "diagnos": "De Quervain",
+     "skiljer_sig": "proximalare (styloideus radii), svullnad över 1:a facket",
+     "diffa_bort_med": "Finkelstein, normalt ledspel CMC 1"
+    },
+    {
+     "diagnos": "RA/artrit",
+     "skiljer_sig": "flera leder, symmetriskt, värme",
+     "diffa_bort_med": "anamnes, inspektion → läkare"
+    },
+    {
+     "diagnos": "Ligamentskada tummens MCP",
+     "skiljer_sig": "trauma",
+     "diffa_bort_med": "vacklingstest MCP 1"
+    },
+    {
+     "diagnos": "Cervikal C6",
+     "skiljer_sig": "stick i tummen, nacke",
+     "diffa_bort_med": "neurologi, screena nacken"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion",
+     "test": "svullnad tumbas, knutor",
+     "positivt_betyder": "artros"
+    },
+    {
+     "steg": "Aktiv/passiv rörlighet handled",
+     "test": "CMC 1 flex–ext 50°, abd–add 40°",
+     "positivt_betyder": "mest nedsatt abd–add = kapselmönster"
+    },
+    {
+     "steg": "Ledtest",
+     "test": "traktion + glid CMC 1 i fyra riktningar",
+     "positivt_betyder": "vilket håll som är nedsatt styr behandlingen"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Finkelstein",
+     "positivt_betyder": "diff de Quervain"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion CMC 1 grad 1–2 i viloläget (fig 7b)",
+     "motivering": "smärtsam/nedsatt traktion i ledtestet → smärtlindring",
+     "dos": "10–15 s × 8–10, testa om",
+     "ki": "misstänkt RA/infektion → läkare först"
+    },
+    {
+     "atgard": "Glidmobilisering CMC 1 grad 3 åt nedsatt håll",
+     "motivering": "nedsatt abd → MC 1 dorsalt, add → palmart (konvex), flex → ulnart, ext → radialt (konkav)",
+     "dos": "10–15 s × 8–10, nära ytterläget",
+     "ki": "skov med svullnad/värme → bara grad 1–2. Instabil tumme → ingen glid"
+    },
+    {
+     "atgard": "Rörlighetsträning hemma",
+     "motivering": "behålla rörlighet",
+     "dos": "mjuka aktiva tumrörelser, håll 5 s i ytterläget",
+     "ki": "-"
+    },
+    {
+     "atgard": "Belastad grepp- och tumträning, ortos vid behov",
+     "motivering": "belastning motverkar försämring",
+     "dos": "låg belastning, många reps vid smärta, öka successivt",
+     "ki": "-"
+    }
+   ]
+  },
+  {
+   "namn": "Stel handled efter distal radiusfraktur",
+   "kanns_igen_pa": [
+    "fall på utsträckt hand, gips eller op",
+    "nu efter gipset: stel, nedsatt dorsalflex och rotation",
+    "svagt grepp, svullnad, svårt att stödja på handen",
+    "ofta äldre kvinna"
+   ],
+   "struktur": "Läkt fraktur i distala radius. Efter immobiliseringen: förkortad kapsel och ligament i radiokarpal-, midkarpal- och DRU-leden + svag/kort muskulatur",
+   "smarttyp": "Nociceptiv mekanisk eftersom det är stelhet och ont i ytterlägen. ± kvarvarande inflammatorisk (svullnad). Oproportionerlig smärta + färg/temperatur → tänk CRPS",
+   "patokin": "Patokinesiologi eftersom skadan + gipset gav nedsatt rörlighet och styrka → kompenserar med skuldra/armbåge",
+   "bidragande_leta_efter": [
+    "osteoporos (ålder, ärftlighet)",
+    "lång gipstid",
+    "rädsla att röra handen, ingen hemträning",
+    "svullnad",
+    "stela omkringliggande leder"
+   ],
+   "diff": [
+    {
+     "diagnos": "TFCC-skada/DRU-instabilitet",
+     "skiljer_sig": "dorsoulnar smärta vid grepp och rotation",
+     "diffa_bort_med": "foveal sign, press test, ökat DRU-glid"
+    },
+    {
+     "diagnos": "Skafolunär ligamentskada",
+     "skiljer_sig": "dorsal smärta, klick, greppet släpper",
+     "diffa_bort_med": "Watson"
+    },
+    {
+     "diagnos": "Sekundärt CTS",
+     "skiljer_sig": "nattliga domningar dig I–III",
+     "diffa_bort_med": "Phalen/Tinel"
+    },
+    {
+     "diagnos": "Ej läkt/felläkt fraktur",
+     "skiljer_sig": "punktömt över frakturen",
+     "diffa_bort_med": "röntgen, läkarens besked"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i rörelse, funktionella test",
+     "test": "handstyrka",
+     "positivt_betyder": "mått"
+    },
+    {
+     "steg": "Aktiv/passiv rörlighet handled",
+     "test": "handled, pro/sup, fingrar, armbåge, skuldra",
+     "positivt_betyder": "kapselmönster: lika i alla riktningar"
+    },
+    {
+     "steg": "Ledtest",
+     "test": "radiokarpal traktion + glid, DRU, 10-steg",
+     "positivt_betyder": "nedsatt ledspel motiverar mobilisering"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "foveal sign, press test, Watson vid ulnar/central smärta",
+     "positivt_betyder": "ligamentskada"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Traktion radiokarpal grad 1–2 i viloläget",
+     "motivering": "mycket smärta + stor inskränkning → traktion först",
+     "dos": "10–15 s × 8–10",
+     "ki": "ej läkt fraktur"
+    },
+    {
+     "atgard": "Glid grad 3 efter ledfynd: palmart (ökad dorsalflex), dorsalt (ökad palmarflex)",
+     "motivering": "karpus konvex → glid motsatt den nedsatta rörelsen",
+     "dos": "10–15 s × 8–10, totalt 5–10 min",
+     "ki": "instabilitet → mobilisera inte den riktningen"
+    },
+    {
+     "atgard": "Lunatum/capitatum volart",
+     "motivering": "10-stegstestet visar nedsatt glid",
+     "dos": "grad 3",
+     "ki": "som ovan"
+    },
+    {
+     "atgard": "Hemträning: aktiv rörlighet handled, underarm, fingrar. Pumpövningar och högläge",
+     "motivering": "lika viktigt som mobiliseringen, svullnad",
+     "dos": "flera ggr/dag",
+     "ki": "CRPS-tecken → läkare"
+    },
+    {
+     "atgard": "Successiv belastning och greppstyrka, omkringliggande leder",
+     "motivering": "svagt grepp",
+     "dos": "låg last många reps, öka",
+     "ki": "-"
+    }
+   ]
+  },
+  {
+   "namn": "Fall på utsträckt hand: scaphoideumfraktur (eller skafolunär skada)",
+   "kanns_igen_pa": [
+    "fall på utsträckt hand (snowboard, inlines, cykel)",
+    "ung och aktiv",
+    "ont radialt i handleden, ömt i snusgropen, svullnad",
+    "smärtan kan lägga sig snabbt → söker sent"
+   ],
+   "struktur": "Os scaphoideum, oftast midjan. Blodet kommer distalt ifrån → risk för nekros i proximala polen och utebliven läkning",
+   "smarttyp": "Nociceptiv mekanisk + inflammatorisk eftersom det är en akut vävnadsskada med svullnad och ömhet",
+   "patokin": "Patokinesiologi eftersom skadan ger smärta, nedsatt rörelse och grepp",
+   "bidragande_leta_efter": [
+    "fallmekanism",
+    "tid sedan fallet",
+    "röntgad eller inte",
+    "idrott med stöd på händerna",
+    "osteoporos, tidigare handledsskada"
+   ],
+   "diff": [
+    {
+     "diagnos": "Distal radiusfraktur",
+     "skiljer_sig": "ömt/felställning distala radius, äldre",
+     "diffa_bort_med": "palpation, röntgen"
+    },
+    {
+     "diagnos": "Skafolunär ligamentskada",
+     "skiljer_sig": "dorsal smärta, klick",
+     "diffa_bort_med": "Watson när fraktur är utesluten"
+    },
+    {
+     "diagnos": "Ligamentskada tummens MCP",
+     "skiljer_sig": "ömt MCP 1",
+     "diffa_bort_med": "vacklingstest"
+    },
+    {
+     "diagnos": "Perilunär luxation",
+     "skiljer_sig": "högenergi, deformitet, akut CTS",
+     "diffa_bort_med": "inspektion → akut"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion",
+     "test": "svullnad i snusgropen, felställning",
+     "positivt_betyder": "fraktur?"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "axial kompression av tummen",
+     "positivt_betyder": "smärta → röntgen"
+    },
+    {
+     "steg": "Neurologi",
+     "test": "distalstatus, medianus",
+     "positivt_betyder": "nervpåverkan"
+    },
+    {
+     "steg": "Palpation",
+     "test": "snusgropen, tuberculum scaphoideum, distala radius",
+     "positivt_betyder": "ömt → röntgen"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Remiss/röntgen samma dag",
+     "motivering": "missad fraktur → nekros, utebliven läkning, artros",
+     "dos": "-",
+     "ki": "ingen ledbehandling, inga provokationstest (Watson)"
+    },
+    {
+     "atgard": "Efter gipset: aktiv rörlighet, pumpövningar, högläge, successiv belastning",
+     "motivering": "stelhet och svullnad efter immobilisering",
+     "dos": "flera ggr/dag",
+     "ki": "ej läkt fraktur"
+    },
+    {
+     "atgard": "Traktion grad 1–2 / glid grad 3",
+     "motivering": "först när frakturen är läkt och ledtestet visar nedsatt ledspel",
+     "dos": "10–15 s × 8–10",
+     "ki": "ej läkt fraktur"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "De Quervains tenosynovit",
+   "b": "Artros CMC 1",
+   "skiljer": [
+    "29 år med ny belastning resp. 50+ smygande",
+    "över styloideus radii resp. distalt vid tumbasen",
+    "Finkelstein + resp. kapselmönster abd–add och smärtsam traktion CMC 1",
+    "normalt ledspel CMC 1 resp. nedsatt"
+   ]
+  },
+  {
+   "a": "Karpaltunnelsyndrom",
+   "b": "Cervikal radikulopati C6/C7",
+   "skiljer": [
+    "handflatan bevarad resp. dermatom även i handflatan",
+    "reflexer normala resp. nedsatta",
+    "Phalen/Tinel + resp. nacktest/foramenförsnävning +",
+    "ingen nacksmärta resp. nacksmärta"
+   ]
+  },
+  {
+   "a": "Karpaltunnelsyndrom",
+   "b": "Pronatorsyndrom",
+   "skiljer": [
+    "handflatan bevarad resp. påverkad",
+    "nattlig, böjd handled resp. pronationsarbete",
+    "Phalen + resp. isometrisk pronation med armbågen 90° ger pirr"
+   ]
+  },
+  {
+   "a": "Guyons kanal",
+   "b": "Cubitaltunnelsyndrom",
+   "skiljer": [
+    "bara volart dig V + ½ IV resp. även dorsalt",
+    "ömt vid pisiforme/hamatum resp. bakom med. epikondylen"
+   ]
+  },
+  {
+   "a": "Scaphoideumfraktur",
+   "b": "Distal radiusfraktur",
+   "skiljer": [
+    "ung resp. äldre (osteoporos)",
+    "ömt i snusgropen resp. distala radius, ev. felställning",
+    "normal röntgen utesluter inte scaphoideumfraktur"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "handled-flex-ext",
+   "q": "Vad är normal palmarflexion och dorsalflexion i handleden?",
+   "a": "Palmarflex 90°, dorsalflex 80°. Kompendiet: 80° och 70°.",
+   "varfor": "Nedsatt dorsalflex är huvudfyndet vid stel handled efter fraktur.",
+   "las": "US-dokumentet anger 90° palmarflexion och 80° dorsalflexion, kompendiet något lägre. Säg att du jämför med andra sidan så spelar skillnaden mindre roll. Dorsalflex behövs för att stödja på handen och trycka upp sig. Efter radiusfraktur och gips är den ofta tydligt nedsatt. Fallgrop: att mäta utan att jämföra sidorna.",
+   "kalla": "S0095H Hand US och beh VT26, Aktiv/passiv rörlighet handled; Armbåge-Underarm-Hand-Kompendium, s. 4"
+  },
+  {
+   "id": "handled-deviation",
+   "q": "Vad är normal ulnar- och radialdeviation?",
+   "a": "Ulnar 30°, radial 20°.",
+   "varfor": "Nedsatt deviation styr vilket glid du väljer i radiokarpalleden.",
+   "las": "Ulnardeviation är större än radialdeviation eftersom ulna är kortare och inte stoppar handen. Radialdeviation stoppas av styloideus radii mot scaphoideum. Är ulnardeviation nedsatt glider du karpus radialt. Är radialdeviation nedsatt glider du ulnart. Fallgrop: att blanda ihop vilken riktning som är normalt störst.",
+   "kalla": "S0095H Hand US och beh VT26, Aktiv/passiv rörlighet handled"
+  },
+  {
+   "id": "cmc1-rom",
+   "q": "Vad är normalt rörelseomfång i tummens CMC 1?",
+   "a": "Flex–ext totalt 50°, abd–add totalt 40°.",
+   "varfor": "Mest nedsatt abd–add är kapselmönstret vid tumartros.",
+   "las": "CMC 1 är en sadelled mellan trapezium och MC 1. Den rör sig i flex–ext och abd–add och kombinerar dem till opposition. Kursen anger totalt 50° för flex–ext och 40° för abd–add. Vid artros tappas abd–add mest. Fallgrop: att mäta tumrörelsen i MCP i stället för CMC.",
+   "kalla": "S0095H Hand US och beh VT26, Aktiv/passiv rörlighet (CMC-led 1)"
+  },
+  {
+   "id": "vilo-handled",
+   "q": "Vilken är viloposition i handleden?",
+   "a": "Lätt palmarflex och lätt ulnardeviation.",
+   "varfor": "Där gör du traktion grad 1–2 vid smärta.",
+   "las": "I viloläget är kapseln som mest slapp och ledspelet störst. Det är där du testar och ger smärtlindrande traktion (fig 8a). Grad 3 för rörlighet görs i stället nära ytterläget. Closed packed är max dorsalflex. Fallgrop: att testa ledspel med handleden i neutral dorsalflex.",
+   "kalla": "S0095H Hand US och beh VT26, Behandling: Viloposition handled (LPP)"
+  },
+  {
+   "id": "closed-handled",
+   "q": "Vilken är closed packed position i handleden?",
+   "a": "Max dorsalflex.",
+   "varfor": "I det läget finns inget ledspel att bedöma eller behandla.",
+   "las": "I max dorsalflex har ledytorna störst kontakt och ligamenten är spända. Därför går leden inte att glida. Det är också läget där man landar vid fall på utsträckt hand. Testa och behandla i viloläget i stället. Fallgrop: att försöka mobilisera dorsalflex i fullt ytterläge.",
+   "kalla": "S0095H Hand US och beh VT26, Behandling: CPP"
+  },
+  {
+   "id": "kapsel-handled",
+   "q": "Stel handled efter gips, lika nedsatt åt alla håll. Vad är det?",
+   "a": "Kapselmönster i handleden.",
+   "varfor": "Kapselmönster motiverar ledtest och vid fynd ledmobilisering.",
+   "las": "Handledens kapselmönster är att alla riktningar begränsas lika. Efter gips har kapseln och ligamenten förkortats. Det skiljer sig från en muskulär begränsning som ändras med fingrarnas läge. Nästa steg är traktion och glid i radiokarpalleden och 10-stegstestet. Fallgrop: att tro att kapselmönster betyder att bara en riktning är nedsatt.",
+   "kalla": "S0095H Hand US och beh VT26, Behandling: Kapsulärt mönster"
+  },
+  {
+   "id": "kapsel-cmc1",
+   "q": "Tummen är mest nedsatt i abduktion och adduktion. Vad tyder det på?",
+   "a": "Kapselmönster i CMC 1, typiskt vid tumartros.",
+   "varfor": "Det skiljer tumartros från de Quervain där ledspelet är normalt.",
+   "las": "CMC 1:s kapselmönster är att abd–add begränsas mest. Vid artros ses det tillsammans med smärta vid nyp- och nyckelgrepp hos någon över 50. Bekräfta med traktion och glid i CMC 1. De Quervain ger smärta högre upp och normalt ledspel. Fallgrop: att kalla all smärta vid tumbasen de Quervain.",
+   "kalla": "Pluggblad Handled och hand, s. 1 LPP/CPP/kapsel och s. 4 (Artros CMC 1)"
+  },
+  {
+   "id": "kapsel-fingrar",
+   "q": "Vilket är kapselmönstret i MCP, PIP och DIP?",
+   "a": "Alla riktningar, mest flexion.",
+   "varfor": "Det hjälper dig skilja ledstelhet från t.ex. Dupuytren.",
+   "las": "Fingrarnas leder begränsas i alla riktningar men mest i flexion vid kapselmönster. Det ses vid artros och efter skada. Dupuytren drar däremot fingrarna i flexion och begränsar extension. Behandling av fingerleder är lednära traktion. Fallgrop: att tolka nedsatt extension som kapselmönster.",
+   "kalla": "Pluggblad Handled och hand, s. 1 LPP/CPP/kapsel"
+  },
+  {
+   "id": "closed-cmc1-mcp",
+   "q": "Vilken är closed packed position i CMC 1 och i MCP 2–5?",
+   "a": "CMC 1 max opposition. MCP 2–5 full flexion.",
+   "varfor": "Låsta lägen ska undvikas när du testar och behandlar ledspel.",
+   "las": "I closed packed har ledytorna störst kontakt och ligamenten är spända. För CMC 1 är det max opposition. För MCP 2–5 är det full flexion och för PIP och DIP full extension. Därför testar du kollateralligament i MCP i flexion. Fallgrop: att blanda ihop MCP och PIP.",
+   "kalla": "Pluggblad Handled och hand, s. 1 LPP/CPP/kapsel"
+  },
+  {
+   "id": "konvex-radiokarpal",
+   "q": "Karpus är konvex mot radius. Hur väljer du glidriktning?",
+   "a": "Glid motsatt den nedsatta rörelsen.",
+   "varfor": "Konvexregeln är grunden för all glidmobilisering i handleden.",
+   "las": "När en konvex yta rör sig rullar den åt ett håll och glider åt det motsatta. Karpus är konvex mot radius, så du glider karpus motsatt rörelsen du vill öka. Undantaget är trapezium och trapezoideum mot scaphoideum där konkavregeln gäller. Traktion ges alltid vinkelrätt mot den konkava ytan. Fallgrop: att glida åt samma håll som rörelsen.",
+   "kalla": "S0095H Hand US och beh VT26, Behandling: Konvex/konkav; Pluggblad Handled och hand, s. 1"
+  },
+  {
+   "id": "glid-dorsalflex",
+   "q": "Nedsatt dorsalflex. Åt vilket håll glider du karpus?",
+   "a": "Palmart.",
+   "varfor": "Det är den vanligaste glidbehandlingen efter radiusfraktur.",
+   "las": "Karpus är konvex, så ökad dorsalflex kräver glid palmart (fig 9b). Underarmen ligger pronerad med radius och ulna fixerade mot kil. Behandla med grad 3 nära ytterläget om ledtestet visat nedsatt glid. Retesta dorsalflex efteråt. Fallgrop: att glida dorsalt för att handen ska bakåt.",
+   "kalla": "S0095H Hand US och beh VT26, Glidmobilisering för ökad dorsalflexion (fig 9b)"
+  },
+  {
+   "id": "glid-palmarflex",
+   "q": "Nedsatt palmarflex. Åt vilket håll glider du karpus?",
+   "a": "Dorsalt.",
+   "varfor": "Konvexregeln ger glid motsatt den nedsatta rörelsen.",
+   "las": "För ökad palmarflex glider du karpus dorsalt (fig 10b). Fixera radius och ulna och greppa karpus nära leden. Grad 1–2 i viloläget vid smärta och grad 3 nära ytterläget för rörlighet. Glidet görs i samma grepp som ledtestet. Fallgrop: att greppa för långt ut på handen så att mellanhanden rör sig i stället.",
+   "kalla": "S0095H Hand US och beh VT26, Glidmobilisering för ökad palmarflexion (fig 10b)"
+  },
+  {
+   "id": "glid-ulnardev",
+   "q": "Nedsatt ulnardeviation. Åt vilket håll glider du karpus?",
+   "a": "Radialt, tummen nedåt.",
+   "varfor": "Motsatt rörelsen, eftersom karpus är konvex.",
+   "las": "För ökad ulnardeviation glider du karpus radialt (fig 11b). Handen ligger med tumsidan nedåt. För ökad radialdeviation glider du ulnart med tummen uppåt (fig 12b). Testa först med samma grepp (fig 11a och 12a). Fallgrop: att vända på riktningen mellan ulnar- och radialdeviation.",
+   "kalla": "S0095H Hand US och beh VT26, Glidmobilisering för ökad ulnardeviation och radialdeviation (fig 11b, 12b)"
+  },
+  {
+   "id": "lunatum-capitatum",
+   "q": "Nedsatt dorsalflex och 10-stegstestet visar stelt lunatum. Vad gör du?",
+   "a": "Glid lunatum volart, fixera radius mot kil.",
+   "varfor": "Behandlingen ska riktas mot just det ben där ledtestet visade fyndet.",
+   "las": "Dorsalflex sker både mellan radius och första raden och mellan raderna. Om lunatum är stelt mot radius glider du lunatum volart med radius fixerad mot kil (fig 14c). Om capitatum är stelt mot lunatum glider du capitatum volart med lunatum fixerat. Samma två grepp används som manipulation för ökad dorsalextension. Fallgrop: att bara behandla radiokarpalleden när stelheten sitter i mellanhanden.",
+   "kalla": "S0095H Hand US och beh VT26, Mobilisera os lunatum/capitatum volart (fig 14c) och Manipulation"
+  },
+  {
+   "id": "cmc1-flex",
+   "q": "Nedsatt flexion i tummens CMC 1. Åt vilket håll glider du MC 1?",
+   "a": "Ulnart. MC 1 är konkav där, glid samma håll.",
+   "varfor": "Tummen har olika regel för flex–ext och abd–add, en vanlig fälla.",
+   "las": "CMC 1 är en sadelled. I flex–ext är MC 1 konkav och glider åt samma håll som rörelsen. Därför ulnart för ökad flexion (fig 7d) och radialt för ökad extension (fig 7f). Vid extension ligger tumsidan nedåt och trapezium fixeras mot kil. Fallgrop: rutan Konvexregeln hos Jasmine och i US stämmer inte för flex–ext.",
+   "kalla": "S0095H Hand US och beh VT26, Behandling tummens CMC led (fig 7d, 7f); Pluggblad Handled och hand, s. 1"
+  },
+  {
+   "id": "cmc1-abd",
+   "q": "Nedsatt abduktion i tummens CMC 1. Åt vilket håll glider du MC 1?",
+   "a": "Dorsalt. MC 1 är konvex där, glid motsatt.",
+   "varfor": "Abd–add är det som tappas mest vid tumartros.",
+   "las": "I abd–add är MC 1 konvex mot trapezium. Därför glider du motsatt rörelsen: dorsalt för ökad abduktion (fig 7j) och palmart för ökad adduktion (fig 7h). Vid abduktion ligger handryggen mot britsen och trapezium stabiliseras. Grad 3 bara om ledtestet visat nedsatt glid och leden inte är aktiverad. Fallgrop: att använda konkavregeln här också.",
+   "kalla": "S0095H Hand US och beh VT26, Behandling tummens CMC led (fig 7h, 7j)"
+  },
+  {
+   "id": "dru-hand",
+   "q": "Nedsatt pronation efter radiusfraktur. Åt vilket håll glider du radius i DRU?",
+   "a": "Palmart. Radius är konkav i DRU, glid samma håll.",
+   "varfor": "Nedsatt rotation efter fraktur sitter ofta i DRU och inte bara i handleden.",
+   "las": "DRU ligger mellan radius och ulnas huvud vid handleden. Radius är konkav där, så glid åt samma håll som rörelsen. Pronation kräver glid palmart och supination glid dorsalt. Testa DRU med fig 17a. Fallgrop: att bara behandla radiokarpalleden när rotationen är nedsatt.",
+   "kalla": "Pluggblad Handled och hand, s. 1 Konvex/konkav; S0095H Hand US och beh VT26, Ledtest (fig 17a)"
+  },
+  {
+   "id": "traktion-riktning",
+   "q": "Hur ska traktion riktas?",
+   "a": "Vinkelrätt mot den konkava ytan.",
+   "varfor": "Fel riktning ger kompression eller glid i stället för traktion.",
+   "las": "Traktion separerar ledytorna. Behandlingsplanet ligger på den konkava ytan, så dragriktningen är vinkelrät mot den. I handleden är radius konkav och traktion ges i underarmens längsriktning. Traktion används både för smärtlindring och rörelseökning. Fallgrop: att dra i handens riktning när handleden står i deviation.",
+   "kalla": "Pluggblad Handled och hand, s. 1 Konvex/konkav; S0095H Hand US och beh VT26, Traktion (fig 8a–d)"
+  },
+  {
+   "id": "tiosteg-capitatum",
+   "q": "10-stegstestet: du fixerar capitatum. Vilka ben rör du?",
+   "a": "Trapezoideum, scaphoideum och lunatum. Byt hand: hamatum.",
+   "varfor": "10-stegstestet visar exakt vilket ben i mellanhanden som är stelt.",
+   "las": "Kaltenborns 10-stegstest går systematiskt igenom ledspelet mellan handlovsbenen. Capitatum är mittpunkten och fixeras först. Mot det rör du trapezoideum, scaphoideum och lunatum och sedan hamatum med andra handen. Ett stelt eller ömt par blir målet för behandlingen. Fallgrop: att fixera fel ben och känna rörelse i fel led.",
+   "kalla": "S0095H Hand US och beh VT26, Specifik rörlighet mellanhand (Kaltenborns 10-stegstest)"
+  },
+  {
+   "id": "tiosteg-radius",
+   "q": "10-stegstestet: du fixerar radius. Vilka ben rör du?",
+   "a": "Scaphoideum och lunatum.",
+   "varfor": "Det är dessa leder som bär dorsalflex mot underarmen.",
+   "las": "Radius ledar mot scaphoideum och lunatum i första raden. Stelt lunatum mot radius är skäl att glida lunatum volart för ökad dorsalflex. Efter radiusfraktur är just detta ofta nedsatt. Jämför alltid med andra handen. Fallgrop: att tro att ulna ledar direkt mot karpus, den har disken emellan.",
+   "kalla": "S0095H Hand US och beh VT26, Kaltenborns 10-stegstest"
+  },
+  {
+   "id": "tiosteg-ulna",
+   "q": "10-stegstestet: du fixerar ulna och disken. Vilket ben rör du?",
+   "a": "Triquetrum.",
+   "varfor": "Ulnar smärta efter fall kan sitta här och i TFCC.",
+   "las": "Ulna ledar mot triquetrum via disken (TFCC). Därför fixeras ulna och disken tillsammans. Smärta och nedsatt ledspel här kan ge dorsoulnar smärta vid grepp. TFCC-skada diffas med foveal sign och press test. Fallgrop: att missa ulnarsidan när fallet nämner smärta vid rotation.",
+   "kalla": "S0095H Hand US och beh VT26, Kaltenborns 10-stegstest; Pluggblad Handled och hand, s. 5"
+  },
+  {
+   "id": "tiosteg-triquetrum",
+   "q": "10-stegstestet: du fixerar triquetrum. Vilka ben rör du?",
+   "a": "Hamatum och pisiforme, handen lätt palmarflekterad.",
+   "varfor": "Det är ulnarsidans leder i mellanhanden.",
+   "las": "Triquetrum fixeras och du rör hamatum och pisiforme mot det. Handen ska vara lätt palmarflekterad så att pisiforme är rörligt. Pisiforme och hamatum avgränsar också Guyons kanal. Ömt här kan alltså även vara n. ulnaris. Fallgrop: att testa pisiforme med handen dorsalflekterad.",
+   "kalla": "S0095H Hand US och beh VT26, Kaltenborns 10-stegstest"
+  },
+  {
+   "id": "tiosteg-scaphoideum",
+   "q": "10-stegstestet: du fixerar scaphoideum. Vilka ben rör du?",
+   "a": "Trapezium och trapezoideum.",
+   "varfor": "Här gäller konkavregeln i stället för konvexregeln.",
+   "las": "Trapezium och trapezoideum har konkava ytor mot scaphoideum. Därför är detta undantaget från handledens konvexregel. Leden ligger nära tumbasen och kan ge smärta som liknar CMC 1-artros. Testa båda. Fallgrop: att glida åt fel håll eftersom regeln är omvänd här.",
+   "kalla": "S0095H Hand US och beh VT26, Kaltenborns 10-stegstest och Konvex/konkav"
+  },
+  {
+   "id": "parla-traktion",
+   "q": "Stor rörelseinskränkning och mycket smärta. Vilken ledteknik väljer du?",
+   "a": "Traktion.",
+   "varfor": "Det är kursens kliniska pärla och ett bra svar på varför-frågan.",
+   "las": "Traktion i viloläget tar bort trycket i leden utan att belasta i ytterläget. Det lindrar smärta och kan ändå öka rörligheten. Glid nära ytterläget gör ofta för ont när leden är irriterad. När smärtan minskat kan du gå vidare till glid grad 3. Fallgrop: att börja med glid grad 3 på en smärtsam led.",
+   "kalla": "S0095H Hand US och beh VT26, Kliniska pärlor"
+  },
+  {
+   "id": "mellanhand",
+   "q": "Var sitter en stor del av handledens rörlighet?",
+   "a": "I mellanhanden.",
+   "varfor": "Generell mobilisering av mellanhanden ger ofta god effekt.",
+   "las": "Handledsrörelsen delas mellan radiokarpalleden och leden mellan karpalraderna. Därför räcker det inte att behandla radiokarpalleden. 10-stegstestet visar var det är stelt. Generell mobilisering av mellanhanden ger ofta god effekt enligt kursen. Fallgrop: att missa mellanhanden efter gips.",
+   "kalla": "S0095H Hand US och beh VT26, Kliniska pärlor"
+  },
+  {
+   "id": "hemtraning-fraktur",
+   "q": "Vad är lika viktigt som mobiliseringen efter fraktur?",
+   "a": "Instruktion för hemträning.",
+   "varfor": "Utan hemträning tappar patienten det du vunnit på britsen.",
+   "las": "Rörelseinskränkning i handled och underarm är mycket vanligt efter fraktur. Passiv mobilisering ger en tillfällig ökning. Patienten måste själv röra handleden, underarmen och fingrarna flera gånger per dag. Lägg till pumpövningar och högläge vid svullnad. Fallgrop: att bara beskriva manuella tekniker.",
+   "kalla": "S0095H Hand US och beh VT26, Kliniska pärlor; Pluggblad Handled och hand, s. 5"
+  },
+  {
+   "id": "mcp-ledspringa",
+   "q": "Var hittar du MCP-ledens ledspringa?",
+   "a": "Ca 1 cm distalt om knogen med knuten hand.",
+   "varfor": "Du måste hitta springan för att kunna ge lednära traktion.",
+   "las": "MCP är en modifierad gångjärnsled som rör sig i flex–ext och abd–add. Knogen är metakarpalhuvudet och leden ligger en bit ut. Med knuten hand hittar du springan ca 1 cm distalt om knogen. Traktionen ska ges nära leden. Fallgrop: att greppa på knogen och dra i hela fingret.",
+   "kalla": "S0095H Hand US och beh VT26, Aktiv/passiv rörlighet (OBS MCP)"
+  },
+  {
+   "id": "finkelstein",
+   "q": "Hur gör du Finkelsteins test?",
+   "a": "Tummen in i handflatan, för sedan handleden i ulnardeviation.",
+   "varfor": "Det är huvudtestet när fallet beskriver smärta radialt vid tumgrepp.",
+   "las": "Testet sträcker senorna i första dorsala senfacket över styloideus radii. Patientens egen smärta där är positivt. FCR-tendinopati kan också ge smärta, så palpera även FCR. Kombinera med svullnad och ömhet över facket. Fallgrop: att räkna vanligt obehag som positivt, det kan finnas hos friska.",
+   "kalla": "S0095H Hand US och beh VT26, Specifika test (Finkelsteins test); Pluggblad Handled och hand, s. 2"
+  },
+  {
+   "id": "dq-senor",
+   "q": "Vilka senor drabbas vid de Quervains tenosynovit?",
+   "a": "Abductor pollicis longus och extensor pollicis brevis.",
+   "varfor": "Strukturfrågan kräver att du kan säga exakt vilka senor.",
+   "las": "De två senorna går i första dorsala senfacket där de passerar styloideus radii. Repetitivt tumgrepp med ulnardeviation irriterar senskidan. Det ger smärta och svullnad radialt. Smärttypen är nociceptiv inflammatorisk och mekanisk. Fallgrop: att säga EPL, den bildar snusgropens andra kant.",
+   "kalla": "S0095H Hand US och beh VT26, Specifika test; Pluggblad Handled och hand, s. 1–2 (De Quervain)"
+  },
+  {
+   "id": "dq-vs-artros",
+   "q": "Smärta vid tumbasen. Hur skiljer du de Quervain från CMC 1-artros?",
+   "a": "De Quervain: Finkelstein positiv, normalt ledspel. Artros: kapselmönster abd–add, ont vid traktion.",
+   "varfor": "Diffen avgör om du ska ge ledbehandling eller inte.",
+   "las": "De Quervain ger smärta högre upp över styloideus radii och ses ofta hos yngre med ny belastning. Artros ger smärta distalt vid tumbasen hos någon över 50 med smygande start. Ledtestet av CMC 1 är normalt vid de Quervain och nedsatt eller ömt vid artros. Finkelstein kan göra ont även vid artros, så ledtestet är viktigt. Fallgrop: att lita på ett enda test.",
+   "kalla": "Pluggblad Handled och hand, s. 2 och s. 4 (diff)"
+  },
+  {
+   "id": "dq-behandling",
+   "q": "Får du ge ledbehandling vid de Quervain?",
+   "a": "Nej, inte så länge ledtestet är normalt.",
+   "varfor": "Ledbehandling utan ledfynd är ett klassiskt underkännande.",
+   "las": "De Quervain är en senskideirritation och inte ett ledproblem. Behandla med avlastning, tjockare handtag och eventuellt tumskena. Träning med låg belastning och många reps, inte sämre dagen efter. Remiss vid utebliven effekt för eventuell kortison. Fallgrop: att föreslå mobilisering av CMC 1 för att det gör ont nära leden.",
+   "kalla": "Pluggblad Handled och hand, s. 2 (De Quervain, fråga 7)"
+  },
+  {
+   "id": "phalen",
+   "q": "Hur gör du Phalens test och när är det positivt?",
+   "a": "Omvänd Lucia i ca 30 s. Parestesier i medianus område är positivt.",
+   "varfor": "Phalen provocerar karpaltunneln och skiljer den från rot.",
+   "las": "Patienten böjer båda handlederna maximalt med handryggarna mot varandra. Det ökar trycket i karpaltunneln. Pirr i dig I–III inom ca 30 s talar för karpaltunnelsyndrom. Phalen räcker inte ensamt, kolla även handflatans känsel och screena nacken. Fallgrop: att säga positivt på smärta i handleden utan pirr.",
+   "kalla": "S0095H Hand US och beh VT26, Specifika test (Phalens test); Pluggblad Handled och hand, s. 3"
+  },
+  {
+   "id": "tinel-cts",
+   "q": "Var knackar du Tinel för karpaltunneln?",
+   "a": "Mellan scaphoideum/trapezium radialt och pisiforme/hamatumkroken ulnart.",
+   "varfor": "Pirr distalt som patienten känner igen stöder CTS.",
+   "las": "Karpaltunneln avgränsas av scaphoideum och trapezium på radialsidan och pisiforme och hamatumkroken på ulnarsidan. Retinaculum flexorum bildar taket. Knacka lätt mellan thenar och hypothenar. Positivt är pirr distalt som patienten känner igen. Fallgrop: att knacka för långt proximalt.",
+   "kalla": "S0095H Hand US och beh VT26, Specifika test (Tinel); S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus"
+  },
+  {
+   "id": "cts-handflata",
+   "q": "Pirr i dig I–III men normal känsel i handflatan. Varför talar det för CTS?",
+   "a": "Handflatans gren av n. medianus går utanför karpaltunneln.",
+   "varfor": "Bevarad handflata skiljer CTS från rot och pronatorsyndrom.",
+   "las": "Grenen som ger känsel i handflatan avgår ovanför karpaltunneln. Därför påverkas den inte vid kläm i tunneln. Vid C6- eller C7-rot och pronatorsyndrom påverkas även handflatan. Testa därför känseln i fingrarna och jämför med handflatan. Fallgrop: att bara testa fingertopparna.",
+   "kalla": "ULTT och palpation nerver vt 2026, Palpera n medianus; S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus (Karpaltunnelsyndrom)"
+  },
+  {
+   "id": "cts-tidigt",
+   "q": "Vilket är första symtomet vid karpaltunnelsyndrom?",
+   "a": "Domningar nattetid i dig I–III.",
+   "varfor": "Nattliga domningar motiverar nattortos.",
+   "las": "Tidigt kommer domningar på natten i dig I, II, III och halva IV. Patienten vaknar och skakar handen. Senare kommer domningar dagtid, svaghet och fumlighet. Sist tillkommer värk och thenaratrofi som är skäl till remiss. Fallgrop: att missa att värk är ett sent tecken.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus (Karpaltunnelsyndrom)"
+  },
+  {
+   "id": "cts-vs-c6",
+   "q": "Hur skiljer du karpaltunnelsyndrom från C6-rot?",
+   "a": "CTS: handflatan bevarad, normala reflexer, ingen nacksmärta.",
+   "varfor": "Rot mot perifer nerv är den viktigaste diffen vid pirr i handen.",
+   "las": "C6-rot ger dermatom i tumme och pekfinger inklusive handflatan. Den ger också nedsatt brachioradialisreflex och svag armbågsflex. CTS ger normala reflexer och positiv Phalen och Tinel. Screena nacken och gör foramenförsnävning. Fallgrop: att stanna vid Phalen och missa nacken.",
+   "kalla": "Pluggblad Handled och hand, s. 3 (CTS, diff); S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot"
+  },
+  {
+   "id": "pronator-vs-cts",
+   "q": "Pirr i medianus område även i handflatan. Vad misstänker du?",
+   "a": "Pronatorsyndrom snarare än karpaltunnel.",
+   "varfor": "Handflatans känsel avslöjar att klämman sitter ovanför handleden.",
+   "las": "Vid pronatorsyndrom kläms n. medianus vid pronator teres, ovanför grenen till handflatan. Därför påverkas även handflatan. Testa isometrisk pronation med armbågen i 90°. Svaga muskler är pronator teres och FCR. Fallgrop: att kalla all medianuspåverkan karpaltunnel.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus (Pronatorsyndrom)"
+  },
+  {
+   "id": "ok-tecken",
+   "q": "Vilket test använder du för n. medianus motorik i handen?",
+   "a": "OK-tecknet.",
+   "varfor": "Svagt OK-tecken visar motorisk medianuspåverkan.",
+   "las": "Patienten formar ett runt O med tumme och pekfinger. Det kräver flexor pollicis longus och FDP till pekfingret. Svagt eller platt O tyder på medianus, särskilt n. interosseus anterior. Kombinera med tumabduktion (APB) vid karpaltunnel. Fallgrop: att blanda ihop med Froment som testar ulnaris.",
+   "kalla": "S0095H Hand US och beh VT26, Neurologi; S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N medianus (AIN)"
+  },
+  {
+   "id": "froment",
+   "q": "Vilket test använder du för n. ulnaris i handen?",
+   "a": "Froments tecken.",
+   "varfor": "Positivt Froment pekar på ulnaris, t.ex. Guyons kanal eller cubitaltunnel.",
+   "las": "Patienten håller ett papper mellan tumme och pekfinger medan du drar. Adductor pollicis och flexor pollicis brevis är ulnarisinnerverade. Är de svaga klarar patienten inte att hålla emot och testet är positivt. Fallgrop: att tro att Froment avgör var på nerven klämman sitter, det gör känseln dorsalt.",
+   "kalla": "S0095H Hand US och beh VT26, Neurologi"
+  },
+  {
+   "id": "radialis-hand",
+   "q": "Hur testar du n. radialis motorik i handen?",
+   "a": "Handledens extensorer: ECRL, ECRB och ECU.",
+   "varfor": "Svag dorsalflex pekar på kläm högt upp på n. radialis.",
+   "las": "N. radialis innerverar handledens och fingrarnas extensorer. Testa dorsalflex mot motstånd. Svag dorsalflex med dropphand betyder kläm ovanför armbågen. Den ytliga grenen ger bara känsel dorsoradialt på handen. Fallgrop: att testa radialis med grepp, det är flexorer.",
+   "kalla": "S0095H Hand US och beh VT26, Neurologi; Pluggblad Handled och hand, s. 1 Nerver"
+  },
+  {
+   "id": "thenar-hypothenar",
+   "q": "Hypothenar är atrofierad. Vilken nerv?",
+   "a": "N. ulnaris.",
+   "varfor": "Atrofi är ett sent tecken som ska leda till remiss.",
+   "las": "Hypothenar innerveras av n. ulnaris. Thenar innerveras av både n. medianus och n. ulnaris. Atrofi i thenar ses vid sent karpaltunnelsyndrom. Inspektera alltid muskulaturen i vila. Fallgrop: att säga att thenar bara är medianus.",
+   "kalla": "S0095H Hand US och beh VT26, Inspektion (Muskulatur)"
+  },
+  {
+   "id": "guyon",
+   "q": "Pirr bara volart i dig V och halva IV, handryggen normal. Var sitter klämman?",
+   "a": "Guyons kanal, mellan pisiforme och hamatum.",
+   "varfor": "Normal handrygg skiljer Guyon från cubitaltunneln.",
+   "las": "Den dorsala känselgrenen av n. ulnaris avgår innan nerven går in i Guyons kanal. Därför är handryggen normal vid kläm i kanalen. Vid cubitaltunnel är även handryggen påverkad. Cyklister med tryck i handflatan är typiska. Fallgrop: att glömma att testa känsel på handryggen.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt N ulnaris (Guyons kanal)"
+  },
+  {
+   "id": "snusgrop-grans",
+   "q": "Vad begränsar snusgropen?",
+   "a": "EPL på ena sidan, EPB och APL på andra.",
+   "varfor": "I snusgropen palperar du scaphoideum vid misstänkt fraktur.",
+   "las": "Snusgropen syns när tummen extenderas. Ulnart begränsas den av extensor pollicis longus. Radialt begränsas den av extensor pollicis brevis och abductor pollicis longus. I botten ligger scaphoideum och ytliga n. radialis. Fallgrop: att blanda ihop med första senfacket som bara är EPB och APL.",
+   "kalla": "S0095H Hand US och beh VT26, Palpation (Snusgropen); ULTT och palpation nerver vt 2026, Palpation n radialis"
+  },
+  {
+   "id": "palp-medianus-handled",
+   "q": "Var palperar du n. medianus vid handleden?",
+   "a": "Precis radialt om palmaris longus.",
+   "varfor": "Där knackar du Tinel och palperar vid misstänkt CTS.",
+   "las": "Vid handleden är medianus svår att palpera men den ligger precis radialt om palmaris longus-senan. Senan syns när patienten för ihop tumme och lillfinger och böjer lätt. Sedan går nerven in i karpaltunneln. Ömhet och pirr vid tryck stöder nervpåverkan. Fallgrop: att leta ulnart om senan.",
+   "kalla": "ULTT och palpation nerver vt 2026, Palpera n medianus"
+  },
+  {
+   "id": "slider-cts",
+   "q": "Hur gör du en slider vid karpaltunnelsyndrom?",
+   "a": "Handleden still, rör fingrar och armbåge. Låg dos, smärtfritt.",
+   "varfor": "Positiv Phalen eller MNT 1 motiverar slider som behandling.",
+   "las": "Huvudregeln är att stället för entrapment hålls still. Här är det handleden. Fingrar och armbåge rör sig så att nerven glider utan ökad spänning. Det ökar cirkulationen i nerven. Prova alltid på rummet, kursen anger inget antal. Fallgrop: att föreslå tensioner som är mycket mer potent.",
+   "kalla": "Behandling nerv vt 26, avsnitt Sliders"
+  },
+  {
+   "id": "mnt1",
+   "q": "I vilken ordning gör du MNT 1?",
+   "a": "Abd 90° och UR, armbåge 90°, supination, dorsalext handled och fingrar, sist armbågsext.",
+   "varfor": "MNT 1 visar om n. medianus är mekanosensitiv.",
+   "las": "Du kontrollerar skuldran och har tummen neutral. Armbågen sträcks sist så att du kan mäta vinkeln. Normal respons är stopp ca 60° från full extension med obehag volart mot tummen. Patientens egna symtom och ändring vid strukturell differentiering är positivt. Fallgrop: att använda lateralflexion mot som strukturell differentiering, det gör kursen inte.",
+   "kalla": "ULTT och palpation nerver vt 2026, avsnitt MNT1"
+  },
+  {
+   "id": "myotom-c7-hand",
+   "q": "Svag handledsflexion och fingerextension. Vilken rot?",
+   "a": "C7.",
+   "varfor": "Rotens myotom skiljer den från en perifer nerv vid handleden.",
+   "las": "C7:s huvudmuskel är triceps, men handledsflexorer och fingerextensorer ingår också. Dermatomet är långfingret och reflexen triceps. En perifer kläm i handen ger inte svag triceps. Testa alltid hela myotomet. Fallgrop: att stanna vid handen när fyndet kan sitta i nacken.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot"
+  },
+  {
+   "id": "myotom-th1",
+   "q": "Svag abduktion och adduktion av fingrarna. Vilken rot?",
+   "a": "Th1.",
+   "varfor": "Interossei är både Th1 och n. ulnaris, så kolla nacke och känsel.",
+   "las": "Th1 testas med fingrarnas abduktion och adduktion vid dig V. Interossei innerveras också av n. ulnaris. Ulnaris ger dessutom känselbortfall i dig V och halva IV. Screena nacken och gör foramenförsnävning. Fallgrop: att säga ulnaris utan att ha tänkt på roten.",
+   "kalla": "S0095H Palpation nerver och entrapment övre extremitet HT26, avsnitt Nervrot"
+  },
+  {
+   "id": "dermatom-c7",
+   "q": "Pirr i långfingret. Vilket dermatom?",
+   "a": "C7.",
+   "varfor": "Dermatom skiljer rot från perifer nerv.",
+   "las": "Dermatom är huden som en nervrot försörjer. C6 är tumme och pekfinger, C7 långfinger och C8 lill- och ringfinger. Medianus ger dig I–III och halva IV, men inte handflatan vid CTS. Testa med bomull och stick och jämför sidorna. Fallgrop: att blanda ihop C7-dermatom med medianus.",
+   "kalla": "Pluggblad Handled och hand, s. 1 Myotom, dermatom, reflex"
+  },
+  {
+   "id": "dermatom-c6",
+   "q": "Pirr i tummen. Vilket dermatom?",
+   "a": "C6.",
+   "varfor": "Pirr i tummen kan vara C6, CTS eller ytliga radialis, så du måste diffa.",
+   "las": "C6 ger känsel i tumme och pekfinger inklusive handflatan. CTS ger pirr volart i dig I–III men bevarad handflata. Ytliga n. radialis ger känselstörning dorsoradialt. Avgör med känsel, reflex och nackscreening. Fallgrop: att säga C6 direkt utan diff.",
+   "kalla": "Pluggblad Handled och hand, s. 1 och s. 2 (diff Wartenberg)"
+  },
+  {
+   "id": "arftlighet",
+   "q": "Vilka sjukdomar frågar du om ärftlighet för vid handbesvär?",
+   "a": "RA och osteoporos.",
+   "varfor": "Ärftlighet kan ändra både diagnos och vilken behandling som är säker.",
+   "las": "RA kan börja i handens småleder med svullnad i flera leder på båda sidor. Osteoporos ökar risken för radiusfraktur och är KI för kraftig mobilisering. Kursen har med ärftlighet i anamnesen för handen. Fråga även om andra sjukdomar och mediciner. Fallgrop: att missa ärftlighet när fallet nämner en mamma med RA.",
+   "kalla": "S0095H Hand US och beh VT26, Anamnes"
+  },
+  {
+   "id": "scaphoid-rf",
+   "q": "Fall på utsträckt hand och ömt i snusgropen. Vad gör du?",
+   "a": "Misstänk scaphoideumfraktur. Remiss för röntgen samma dag.",
+   "varfor": "Missad fraktur kan ge nekros, utebliven läkning och artros.",
+   "las": "Scaphoideumfraktur kommer ofta av fall på utsträckt hand hos unga och aktiva. Smärtan kan lägga sig snabbt så patienten söker sent. Ömhet i snusgropen och smärta vid axial kompression av tummen är tecken. Gör ingen ledbehandling och inga provokationstest. Fallgrop: att tro att det är en stukning för att det inte gör så ont.",
+   "kalla": "Pluggblad Handled och hand, s. 5–6 (Scaphoideumfraktur); Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 8"
+  },
+  {
+   "id": "scaphoid-rtg",
+   "q": "Röntgen är normal men det är fortfarande ömt i snusgropen. Är fraktur utesluten?",
+   "a": "Nej, normal röntgen utesluter inte scaphoideumfraktur.",
+   "varfor": "Klinisk misstanke ska leda till vidare utredning trots normal röntgen.",
+   "las": "Scaphoideumfrakturer syns ofta inte på första röntgen. Kvarstår kliniska tecken behövs CT eller MR eller ny röntgen. Under tiden ska handen skyddas. Läkaren ansvarar för det, du ska remittera. Fallgrop: att börja mobilisera när röntgen var normal.",
+   "kalla": "Pluggblad Handled och hand, s. 1 Röda flaggor och s. 6 (fokus i undersökningen)"
+  },
+  {
+   "id": "scaphoid-nekros",
+   "q": "Varför är scaphoideumfraktur farlig?",
+   "a": "Blodet kommer distalt ifrån, så proximala polen kan få nekros.",
+   "varfor": "Det är skälet till att du remitterar samma dag.",
+   "las": "Scaphoideums blodförsörjning går in i den distala delen. Bryts benet i midjan kan den proximala delen bli utan blod. Då läker frakturen inte och benet kan dö. Det leder till artros på sikt. Fallgrop: att inte kunna förklara varför just denna fraktur är bråttom.",
+   "kalla": "Pluggblad Handled och hand, s. 5 (Scaphoideumfraktur, fråga 1)"
+  },
+  {
+   "id": "watson",
+   "q": "Dorsal smärta och klick i handleden efter fall. Fraktur är utesluten. Vilket test?",
+   "a": "Watsons test för skafolunär ligamentskada.",
+   "varfor": "Watson görs först när fraktur är utesluten.",
+   "las": "Skafolunära ligamentet kan skadas vid fall med dorsalflex och ulnardeviation. Symtom är dorsal smärta, klick och att greppet släpper. Röntgen kan vara normal. Obehandlad skada kan leda till karpal kollaps och artros. Fallgrop: att göra Watson när fraktur inte är utesluten.",
+   "kalla": "Pluggblad Handled och hand, s. 5–6 (diff Skafolunär ligamentskada)"
+  },
+  {
+   "id": "skidakartumme",
+   "q": "Trauma mot tummen och ömt ulnart över MCP 1. Vad misstänker du?",
+   "a": "Skidåkartumme, skada på ulnara kollateralligamentet. Testa med vacklingstest.",
+   "varfor": "Instabil tumme ska till röntgen och ofta operation.",
+   "las": "Ulnara kollateralligamentet i tummens MCP-led stabiliserar nyp- och pincettgrepp. Skadan ger smärta och instabilitet vid grepp. Vacklingstestet visar ökad glipa vid skada. Instabil tumme är röd flagga och ska till läkare. Fallgrop: att missa testet och behandla som stukning.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 8 Stukning av tummens MCP-led; Pluggblad Handled och hand, s. 1 Röda flaggor"
+  },
+  {
+   "id": "heberden",
+   "q": "Knutor på fingrarnas ytterleder. Vad heter de?",
+   "a": "Heberdens knutor (artros i DIP). Bouchard i PIP.",
+   "varfor": "Knutor tyder på artros och kan stödja en CMC 1-artros i fallet.",
+   "las": "Heberdens knutor är hårda benutväxter vid DIP-lederna. Bouchards knutor sitter vid PIP-lederna. Båda är artrosförändringar. Behandlingen är handträning, rörlighet och aktivitetsanpassning. Fallgrop: att blanda ihop dem med RA som ger mjuk svullnad och värme.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 9 Heberdens och Bouchards knutor"
+  },
+  {
+   "id": "dupuytren",
+   "q": "Förtjockad bindväv i handflatan drar fingrarna i flexion. Vad är det?",
+   "a": "Dupuytrens kontraktur.",
+   "varfor": "Det är bindväven och inte leden, så ledmobilisering är inte svaret.",
+   "las": "Dupuytren är en förtjockning och förkortning av bindväven i handflatan. Fingrarna böjs gradvis in mot handflatan. Behandlingen är vid behov kirurgi följt av handrehabilitering. Det skiljer sig från kapselmönster där flexion begränsas mest. Fallgrop: att föreslå glid för att öka fingerextension.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 9 Dupuytrens kontraktur"
+  },
+  {
+   "id": "raynaud",
+   "q": "Fingrarna blir vita, blå och röda vid kyla. När remitterar du?",
+   "a": "Vid sår, då kan det vara sekundärt Raynaud.",
+   "varfor": "Sår är röd flagga för en bakomliggande sjukdom.",
+   "las": "Raynauds fenomen är kärlkramp i fingrarnas små blodkärl vid kyla eller stress. Färgen skiftar vitt, blått och rött och det kan domna och göra ont. Behandlingen är att hålla händerna varma. Sår på fingrarna talar för sekundär form och ska till läkare. Fallgrop: att tolka domningarna som nervkläm.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 9 Raynauds fenomen; Pluggblad Handled och hand, s. 1 Röda flaggor"
+  },
+  {
+   "id": "crps",
+   "q": "Oproportionerlig smärta, svullnad och färgförändringar efter gips. Vad tänker du?",
+   "a": "CRPS. Kontakta läkare.",
+   "varfor": "CRPS kräver annat upplägg än vanlig stel handled.",
+   "las": "CRPS är ett långvarigt smärttillstånd som kan komma efter skada eller operation. Tecken är smärta som inte står i proportion till skadan, svullnad och temperatur- och färgskillnader. Även beröring kan göra ont. Behandlingen är tidig gradvis rörelse, funktionell träning och smärthantering. Fallgrop: att mobilisera hårt som vid vanlig stelhet.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 9 CRPS; Pluggblad Handled och hand, s. 4"
+  },
+  {
+   "id": "ganglion",
+   "q": "Vätskefylld knöl på handryggen. Vad är det troligen?",
+   "a": "Ganglion, en cysta från ledkapsel eller senskida.",
+   "varfor": "Ofta ofarligt och behandlas med avvaktan.",
+   "las": "Ganglion är vanligast på handryggen eller handledens ovansida. Det kan ge en knöl, tryckömhet och ibland rörelsebesvär. Vid lindriga besvär avvaktar man. Annars medicinsk behandling. Fallgrop: att misstolka knölen som en fraktur eller tumör utan att fråga om förloppet.",
+   "kalla": "Diagnoser skuldra-armbåge-underarm-handled-hand (Diagnoskunskap), s. 9 Ganglion"
+  },
+  {
+   "id": "perilunar",
+   "q": "Akuta CTS-symtom efter ett högenergitrauma. Vad misstänker du?",
+   "a": "Perilunär luxation. Akut remiss.",
+   "varfor": "Akut nervpåverkan efter trauma är röd flagga.",
+   "las": "Vid perilunär luxation hamnar handlovsbenen ur läge runt lunatum. Det kan trycka på n. medianus och ge akuta CTS-symtom. Ofta syns deformitet. Det ska direkt till akuten. Kursen ger inte tydligt stöd, så säg det med försiktighet. Fallgrop: att behandla som vanligt karpaltunnelsyndrom.",
+   "kalla": "Pluggblad Handled och hand, s. 1 Röda flaggor och s. 3",
+   "osaker": true
+  },
+  {
+   "id": "kaltenborn-hand",
+   "q": "Hur doserar du ledmobilisering i handen enligt kursen?",
+   "a": "10–15 s × 8–10, totalt 5–10 min, sedan retest.",
+   "varfor": "Dos är en del av behandlingsfrågan och ska sägas konkret.",
+   "las": "Grad 1–2 ges i viloläget för smärtlindring. Grad 3 ges nära ytterläget för rörelseökning. Varje drag hålls 10–15 s och upprepas 8–10 gånger. Retesta efteråt och håll det smärtfritt. Fallgrop: att ge ledbehandling utan ledfynd.",
+   "kalla": "Pluggblad Handled och hand, s. 1 Kaltenborn-dos"
+  },
+  {
+   "id": "fingerleder",
+   "q": "Hur behandlar du nedsatt rörlighet i MCP, PIP eller DIP?",
+   "a": "Lednära traktion, nära ytterläget om smärtan tillåter.",
+   "varfor": "Samma princip som i större leder men med lednära grepp.",
+   "las": "Greppa så nära leden som möjligt på båda sidor. Traktion i viloläget ger smärtlindring. Vid rörelseökning ställer du in leden nära aktuellt ytterläge om smärtan tillåter. Intermetakarpalt glid används för mellanhanden (fig 4b och 5b). Fallgrop: att dra långt ut på fingret och belasta flera leder.",
+   "kalla": "S0095H Hand US och beh VT26, Mobilisering hand och fingrar"
+  },
+  {
+   "id": "radiusfraktur-ki",
+   "q": "Stel handled efter radiusfraktur. När är ledmobilisering kontraindicerat?",
+   "a": "När frakturen inte är läkt.",
+   "varfor": "Fråga alltid om läkarens besked innan du föreslår glid.",
+   "las": "Efter gips är handleden ofta stel med kapselmönster. Mobilisering är bara aktuell när frakturen är läkt och ledtestet visar nedsatt ledspel. Osteoporos är också KI för grad 3. Instabilitet i en riktning betyder att du inte mobiliserar åt det hållet. Fallgrop: att mobilisera direkt efter gipset utan att fråga om läkningen.",
+   "kalla": "Pluggblad Handled och hand, s. 4–5 (Stel handled efter distal radiusfraktur, fråga 7)"
+  },
+  {
+   "id": "tfcc",
+   "q": "Dorsoulnar smärta vid grepp och rotation efter fraktur. Vilka test gör du?",
+   "a": "Foveal sign, press test och DRU-glid.",
+   "varfor": "De diffar TFCC-skada och DRU-instabilitet från vanlig stelhet.",
+   "las": "TFCC är disken och ligamenten mellan ulna och karpus. Skada ger smärta på ulnarsidan vid grepp och rotation. Foveal sign är exakt ömhet i ulnara fovean. Press test är smärta när patienten trycker upp sig ur stolen. Fallgrop: att mobilisera DRU när den är instabil.",
+   "kalla": "Pluggblad Handled och hand, s. 5 (Stel handled, diff TFCC)"
+  }
+ ],
+ "fall": [
+  {
+   "id": "hand-1",
+   "text": "Kvinna, 29 år, kock. Ont på tumsidan av höger handled sedan 3 veckor. Började när hon hackade och lyfte tunga kastruller mer än vanligt. Gör ont när hon greppar, vrider ur en disktrasa och lyfter med tummen. Svullet på tumsidan av handleden. Inget fall eller trauma. Inga domningar i fingrarna.",
+   "diagnos": "De Quervains tenosynovit",
+   "facit": {
+    "struktur": "Senskidan i 1:a dorsala senfacket (APL + EPB) eftersom smärtan och svullnaden sitter på tumsidan och kommer vid grepp och tumrörelser",
+    "smarttyp": "Nociceptiv inflammatorisk eftersom det är svullet, + mekanisk eftersom den kommer förutsägbart vid grepp. Inte neuropatisk eftersom domningar saknas",
+    "patokin": "Kinesiopatologi eftersom ökat repetitivt grepp (hackning, kastruller) har överbelastat senan",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "hackade och lyfte mer än vanligt",
+      "varfor": "ökad repetitiv belastning av tumsenorna"
+     },
+     {
+      "fynd_i_fallet": "vrider ur disktrasa",
+      "varfor": "tumgrepp + ulnardev belastar 1:a facket"
+     },
+     {
+      "fynd_i_fallet": "kock",
+      "varfor": "yrket gör att belastningen fortsätter"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Artros CMC 1",
+      "diffa_bort_med": "29 år och ny belastning talar emot, ledtest CMC 1 normalt"
+     },
+     {
+      "diagnos": "Scaphoideumfraktur",
+      "diffa_bort_med": "inget fall i fallet"
+     },
+     {
+      "diagnos": "FCR-tendinopati",
+      "diffa_bort_med": "palpation FCR, resisterad palmarflex + radialdev"
+     },
+     {
+      "diagnos": "Wartenberg",
+      "diffa_bort_med": "inga domningar, sensibilitet dorsoradialt"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion",
+      "test": "svullnad över styloideus radii",
+      "varfor": "bekräfta"
+     },
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "pincettgrepp, handstyrka",
+      "varfor": "mått"
+     },
+     {
+      "steg": "Ledtest",
+      "test": "CMC 1 + radiokarpal",
+      "varfor": "utesluta ledfynd"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Finkelstein",
+      "varfor": "provocera 1:a facket"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "resisterad tumext/abd",
+      "varfor": "senan"
+     },
+     {
+      "steg": "Palpation",
+      "test": "1:a senfacket, snusgropen",
+      "varfor": "lokalisera"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Avlasta: undvik utlösande grepp, tjockare knivhandtag, pauser",
+      "motivering": "överbelastning är orsaken",
+      "dos": "löpande",
+      "ki": "-"
+     },
+     {
+      "atgard": "Tumskena, ev. natt",
+      "motivering": "svullnad + smärta",
+      "dos": "vid överbelastning",
+      "ki": "-"
+     },
+     {
+      "atgard": "Träning tumext/abd och grepp",
+      "motivering": "senan behöver belastning",
+      "dos": "låg belastning många reps, inte sämre dagen efter",
+      "ki": "sämre dagen efter"
+     }
+    ],
+    "fallgropar": [
+     "ledbehandling utan ledfynd",
+     "säga artros hos en 29-åring",
+     "säga scaphoideum trots att fallet säger inget trauma"
+    ]
+   },
+   "kalla": "Jonatans tentaträning (egen konstruktion)"
+  },
+  {
+   "id": "hand-2",
+   "text": "Kvinna, 48 år, kontorist som skriver mycket vid dator. Har diabetes typ 2. Sedan 3 månader vaknar hon på natten med domningar i tummen, pek- och långfingret i höger hand och skakar handen för att det ska släppa. Tappar ibland kaffekoppen. Ingen nacksmärta.",
+   "diagnos": "Karpaltunnelsyndrom",
+   "facit": {
+    "struktur": "N. medianus i karpaltunneln eftersom domningarna sitter i dig I–III och är värst nattetid",
+    "smarttyp": "Perifer neuropatisk eftersom parestesierna följer n. medianus. Ischemiskt inslag eftersom det lättar när hon skakar handen",
+    "patokin": "Kinesiopatologi eftersom långvarig böjd handled och datorarbete ökar trycket i tunneln",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "diabetes typ 2",
+      "varfor": "riskfaktor för CTS"
+     },
+     {
+      "fynd_i_fallet": "mycket datorarbete",
+      "varfor": "långvarig handledsposition"
+     },
+     {
+      "fynd_i_fallet": "nattliga symtom",
+      "varfor": "sover troligen med böjd handled, fråga"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Cervikal radikulopati C6/C7",
+      "diffa_bort_med": "ingen nacksmärta, kontrollera handflatans känsel och reflexer, foramenförsnävning"
+     },
+     {
+      "diagnos": "Pronatorsyndrom",
+      "diffa_bort_med": "isometrisk pronation, känsel i handflatan"
+     },
+     {
+      "diagnos": "Perifer neuropati (diabetes)",
+      "diffa_bort_med": "bilateralt, även fötterna"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion",
+      "test": "thenaratrofi",
+      "varfor": "stadium"
+     },
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "pincettgrepp, handstyrka",
+      "varfor": "fumlighet"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Phalen 30 s, Tinel",
+      "varfor": "provocera tunneln"
+     },
+     {
+      "steg": "Neurologi",
+      "test": "känsel dig I–III mot handflatan, APB, OK-tecken, reflexer, MNT 1",
+      "varfor": "medianus distalt mot rot"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Nattortos med rak handled",
+      "motivering": "nattliga symtom",
+      "dos": "natt",
+      "ki": "-"
+     },
+     {
+      "atgard": "Sliders n. medianus",
+      "motivering": "positiv Phalen/MNT 1",
+      "dos": "låg, smärtfritt, prova på rummet",
+      "ki": "tensioners"
+     },
+     {
+      "atgard": "Ergonomi, pauser, diabeteskontroll hos läkare",
+      "motivering": "tryck och riskfaktor",
+      "dos": "löpande",
+      "ki": "-"
+     },
+     {
+      "atgard": "Remiss vid atrofi/konstant bortfall",
+      "motivering": "neurografi, ev. op",
+      "dos": "-",
+      "ki": "-"
+     }
+    ],
+    "fallgropar": [
+     "ställa diagnos på Phalen eller Tinel ensamt",
+     "glömma att kolla handflatans känsel",
+     "ledbehandling utan ledfynd"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  },
+  {
+   "id": "hand-3",
+   "text": "Kvinna, 62 år, har arbetat som städare i 30 år. Sedan ett år tilltagande värk vid tumbasen i höger hand. Gör ont att öppna burkar, vrida om nyckeln och nypa. Stel i tummen på morgonen en kort stund. Har knölar på några fingrars ytterleder. Inget trauma.",
+   "diagnos": "Artros i tummens CMC-led",
+   "facit": {
+    "struktur": "Ledbrosk och kapsel i tummens CMC 1-led eftersom smärtan sitter vid tumbasen och kommer vid nyp- och vridgrepp hos en äldre",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan är greppberoende och morgonstelheten är kort",
+    "patokin": "Patokinesiologi eftersom ledsjukdomen ger nedsatt rörlighet och ändrat grepp. Kinesiopatologi kan ha bidragit (30 år av grepp)",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "62 år",
+      "varfor": "artros ökar med ålder"
+     },
+     {
+      "fynd_i_fallet": "städare i 30 år",
+      "varfor": "tunga repetitiva grepp"
+     },
+     {
+      "fynd_i_fallet": "knölar på ytterlederna",
+      "varfor": "Heberden = artrosbenägenhet"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "De Quervain",
+      "diffa_bort_med": "Finkelstein, lokalisation styloideus radii"
+     },
+     {
+      "diagnos": "RA",
+      "diffa_bort_med": "kort morgonstelhet, inga svullna leder bilateralt, fråga ärftlighet"
+     },
+     {
+      "diagnos": "Cervikal C6",
+      "diffa_bort_med": "ingen utstrålning/pirr, neurologi"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion",
+      "test": "svullnad tumbas, knutor",
+      "varfor": "artrostecken"
+     },
+     {
+      "steg": "Aktiv/passiv rörlighet handled",
+      "test": "CMC 1",
+      "varfor": "kapselmönster abd–add"
+     },
+     {
+      "steg": "Ledtest",
+      "test": "traktion + glid CMC 1 i fyra riktningar",
+      "varfor": "vilket håll är nedsatt"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Finkelstein",
+      "varfor": "diff de Quervain"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Traktion CMC 1 grad 1–2",
+      "motivering": "smärtsam traktion i ledtestet",
+      "dos": "10–15 s × 8–10",
+      "ki": "skov med värme/svullnad → bara grad 1–2"
+     },
+     {
+      "atgard": "Glid grad 3 åt nedsatt håll (t.ex. MC 1 dorsalt för ökad abd)",
+      "motivering": "nedsatt glid i ledtestet",
+      "dos": "10–15 s × 8–10",
+      "ki": "instabil tumme"
+     },
+     {
+      "atgard": "Grepp- och tumträning, ortos vid behov",
+      "motivering": "belastning motverkar försämring",
+      "dos": "låg belastning många reps",
+      "ki": "-"
+     }
+    ],
+    "fallgropar": [
+     "blanda ihop konvex/konkav i CMC 1",
+     "kalla det RA utan stöd i fallet"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  },
+  {
+   "id": "hand-4",
+   "text": "Kvinna, 71 år. Halkade och tog emot sig med handen för 8 veckor sedan och bröt handleden (distala radius). Gipsad i 5 veckor, läkt enligt röntgen. Nu stel i handleden, kan inte vända handflatan upp och har svårt att stödja sig på handen när hon reser sig ur stolen. Lite svullen. Har inte tränat hemma eftersom hon är rädd att det ska gå sönder igen.",
+   "diagnos": "Stel handled efter distal radiusfraktur",
+   "facit": {
+    "struktur": "Förkortad kapsel och ligament i radiokarpal-, midkarpal- och DRU-leden efter fraktur och gips",
+    "smarttyp": "Nociceptiv mekanisk eftersom det är stelhet och smärta vid belastning. Kvarvarande inflammatoriskt inslag (svullnad)",
+    "patokin": "Patokinesiologi eftersom frakturen och gipset har gett nedsatt rörlighet och styrka",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "71 år, fall",
+      "varfor": "osteoporos troligt → försiktig dos"
+     },
+     {
+      "fynd_i_fallet": "gips 5 veckor",
+      "varfor": "immobilisering förkortar kapseln"
+     },
+     {
+      "fynd_i_fallet": "rädd, har inte tränat hemma",
+      "varfor": "rörelserädsla bevarar stelheten"
+     },
+     {
+      "fynd_i_fallet": "svullen",
+      "varfor": "svullnad begränsar rörlighet"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "TFCC/DRU-instabilitet",
+      "diffa_bort_med": "foveal sign, ökat DRU-glid"
+     },
+     {
+      "diagnos": "Sekundärt CTS",
+      "diffa_bort_med": "fråga om nattliga domningar, Phalen"
+     },
+     {
+      "diagnos": "CRPS",
+      "diffa_bort_med": "ingen oproportionerlig smärta eller färgskiftning i fallet"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i rörelse, funktionella test",
+      "test": "handstyrka, stöd",
+      "varfor": "mått"
+     },
+     {
+      "steg": "Aktiv/passiv rörlighet handled",
+      "test": "handled, pro/sup, fingrar, armbåge, skuldra",
+      "varfor": "omfång och omkringliggande leder"
+     },
+     {
+      "steg": "Ledtest",
+      "test": "radiokarpal, DRU, 10-steg",
+      "varfor": "ledfynd motiverar mobilisering"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Traktion radiokarpal grad 1–2",
+      "motivering": "smärta + stor inskränkning",
+      "dos": "10–15 s × 8–10",
+      "ki": "osteoporos → försiktigt"
+     },
+     {
+      "atgard": "DRU-glid dorsalt för supination",
+      "motivering": "nedsatt sup + nedsatt DRU-glid (radius konkav → samma håll)",
+      "dos": "grad 3, 10–15 s × 8–10",
+      "ki": "instabilitet"
+     },
+     {
+      "atgard": "Information + hemträning aktiv rörlighet, pumpövningar, högläge",
+      "motivering": "rädsla och svullnad",
+      "dos": "flera ggr/dag",
+      "ki": "-"
+     },
+     {
+      "atgard": "Successiv belastning, greppstyrka",
+      "motivering": "svårt att stödja",
+      "dos": "låg last många reps",
+      "ki": "-"
+     }
+    ],
+    "fallgropar": [
+     "glömma hemträning och rädslan",
+     "glömma omkringliggande leder",
+     "mobilisera utan ledtest"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  },
+  {
+   "id": "hand-5",
+   "text": "Man, 22 år, åker snowboard. Föll framåt och tog emot sig med utsträckt hand för 10 dagar sedan. Var öm och svullen först men det har lagt sig, så han sökte inte. Nu ont på tumsidan av handleden när han gör armhävningar och vrider på gasen på mopeden. Inga domningar.",
+   "diagnos": "Misstänkt scaphoideumfraktur",
+   "facit": {
+    "struktur": "Os scaphoideum eftersom han föll på utsträckt hand och har ont radialt i handleden",
+    "smarttyp": "Nociceptiv mekanisk + inflammatorisk eftersom det är en vävnadsskada med smärta vid belastning",
+    "patokin": "Patokinesiologi eftersom skadan ger smärta vid stöd och grepp",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "fall på utsträckt hand",
+      "varfor": "typisk mekanism"
+     },
+     {
+      "fynd_i_fallet": "smärtan lade sig, sökte inte",
+      "varfor": "risk för missad fraktur"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Skafolunär ligamentskada",
+      "diffa_bort_med": "Watson först när fraktur är utesluten"
+     },
+     {
+      "diagnos": "Distal radiusfraktur",
+      "diffa_bort_med": "palpation distala radius, ung ålder"
+     },
+     {
+      "diagnos": "De Quervain",
+      "diffa_bort_med": "trauma talar emot"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion",
+      "test": "svullnad snusgropen",
+      "varfor": "fraktur"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "axial kompression av tummen",
+      "varfor": "fraktur"
+     },
+     {
+      "steg": "Palpation",
+      "test": "snusgropen, tuberculum scaphoideum",
+      "varfor": "fraktur"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Remiss för röntgen samma dag",
+      "motivering": "ömt i snusgropen efter fall → nekrosrisk om missad",
+      "dos": "-",
+      "ki": "ingen ledbehandling, ingen Watson"
+     },
+     {
+      "atgard": "Efter ev. gips: rörlighet, hemträning, successiv belastning",
+      "motivering": "stelhet efter immobilisering",
+      "dos": "flera ggr/dag",
+      "ki": "ej läkt fraktur"
+     }
+    ],
+    "fallgropar": [
+     "börja mobilisera",
+     "tro att normal röntgen utesluter fraktur",
+     "göra provokationstest före röntgen"
+    ]
+   },
+   "kalla": "egen konstruktion"
+  }
+ ]
+}

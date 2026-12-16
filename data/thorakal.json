@@ -1,0 +1,1284 @@
+{
+ "id": "thorakal",
+ "namn": "Bröstrygg (thorakal)",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "2.-Thorakal.pdf s. 1–2",
+   "punkter": [
+    {
+     "vad": "Röd flagga angina pectoris: ansträngningsutlöst, vid kyla och blåst, emotionellt, efter måltid",
+     "varfor": "Hjärtat kan likna besvär från bröstryggen"
+    },
+    {
+     "vad": "Djupandning?",
+     "varfor": "Talar för costa"
+    },
+    {
+     "vad": "Besvär mot arm eller hals, vid armlyft?",
+     "varfor": "Cervikalt ursprung eller nerv"
+    },
+    {
+     "vad": "Dygnsvariation",
+     "varfor": "Inflammatorisk systemsjukdom som pelvospondylit"
+    },
+    {
+     "vad": "Besvär kopplade till rörelse eller ansträngning",
+     "varfor": "Mekaniskt eller inte"
+    },
+    {
+     "vad": "Nära relationer",
+     "varfor": "Psykosociala faktorer"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "2.-Thorakal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Scapulas position och rörelse",
+     "varfor": "Skuldran påverkar bröstryggen"
+    },
+    {
+     "vad": "Kyfos (ökad vid Scheuermann?) och lordos",
+     "varfor": "Hållning och tecken på sjukdom"
+    },
+    {
+     "vad": "Rotationer, costa och bröstkorgens form (omvänd V, 90 grader mot sternum)",
+     "varfor": "Asymmetri"
+    },
+    {
+     "vad": "Huvud och nacke, hyper- eller hypotrofier, sittande hållning",
+     "varfor": "Helheten"
+    }
+   ]
+  },
+  {
+   "steg": "Närliggande led",
+   "kalla": "2.-Thorakal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Nacke",
+     "varfor": "Utstrålning från C6–C8"
+    },
+    {
+     "vad": "Axel och skuldra",
+     "varfor": "Kan ge smärta mellan skulderbladen"
+    },
+    {
+     "vad": "Ländrygg vid lågthorakala symtom",
+     "varfor": "T/L-övergången"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i rörelse, funktionella test",
+   "kalla": "2.-Thorakal.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Andningsmönster",
+     "varfor": "Avvikande mönster belastar bröstryggen och costa"
+    },
+    {
+     "vad": "Ott (aktiv flexion och extension)",
+     "varfor": "Mäter rörligheten"
+    },
+    {
+     "vad": "Andningsexcursion (6–10 cm)",
+     "varfor": "Nedsatt vid t.ex. Bechterew"
+    },
+    {
+     "vad": "Patientens besvärsrörelse, t.ex. golfsving eller djupa andetag",
+     "varfor": "Återskapar besväret"
+    },
+    {
+     "vad": "Humeroskapulära rytmen, hand motsatt axel, hand i nacke, hand bakom rygg, lucia",
+     "varfor": "Utesluter axel och skuldra"
+    }
+   ]
+  },
+  {
+   "steg": "Skolios",
+   "kalla": "2.-Thorakal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Funktionell: benlängd, smärtskolios (antalgisk) eller motorisk kontroll",
+     "varfor": "Försvinner vid lägesändring"
+    },
+    {
+     "vad": "Reell: kongenital, idiopatisk eller faktisk benlängdsskillnad",
+     "varfor": "Krökarna försvinner inte. Undersök alltid noga"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv–passiv rörlighet sittande",
+   "kalla": "2.-Thorakal.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Flexion och extension: först aktivt, sedan overpressure och segmentellt interspinalt",
+     "varfor": "Omfång, smärta och end feel"
+    },
+    {
+     "vad": "Lateral flexion: palpera spinalutskotten på motsatt sida",
+     "varfor": "Segmentell rörlighet"
+    },
+    {
+     "vad": "Rotation: palpera spinalutskotten, även i sidliggande",
+     "varfor": "Segmentell rörlighet"
+    },
+    {
+     "vad": "Costa 1: svikt och provokationstest, specifik rotation (örat mot sternum)",
+     "varfor": "Stel costa 1"
+    }
+   ]
+  },
+  {
+   "steg": "Specifika tester, diff-tester",
+   "kalla": "2.-Thorakal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Ledspelstest: tryck posteriort genom armarna",
+     "varfor": "Smärta eller nedsatt svikt"
+    },
+    {
+     "vad": "Kompression",
+     "varfor": "Ökar smärtan = led eller disk"
+    },
+    {
+     "vad": "Traktion lågt och högt thorakalt",
+     "varfor": "Lättar = led eller disk"
+    },
+    {
+     "vad": "Smärtprovokation enligt Gloeck i flexion och extension",
+     "varfor": "Bestämmer smärtande nivå"
+    }
+   ]
+  },
+  {
+   "steg": "Diff-test cervikal–thorakal",
+   "kalla": "2.-Thorakal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Hur långt ner i ryggen sker rörelsen vid nackrörelser (C0–Th3/4)?",
+     "varfor": "Screening om besvären kommer från nacken eller bröstryggen"
+    }
+   ]
+  },
+  {
+   "steg": "Neurodynamik",
+   "kalla": "2.-Thorakal.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "SLUMP",
+     "varfor": "Provoceras eller avlastas de aktuella symtomen?"
+    },
+    {
+     "vad": "Ulnaris tension test (C8–Th1)",
+     "varfor": "Nervpåverkan mot armen"
+    },
+    {
+     "vad": "Utstrålning n. intercostalis utmed costa",
+     "varfor": "Kan kännas som ett brännmärke ventralt"
+    },
+    {
+     "vad": "TOS-screening",
+     "varfor": "Plexus brachialis påverkan"
+    }
+   ]
+  },
+  {
+   "steg": "Ryggliggande: inspektion och rörlighet",
+   "kalla": "2.-Thorakal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Andning och bröstkorgens form, känn mellan revbenen",
+     "varfor": "Chicken chest kan betyda svag obliquus externus"
+    },
+    {
+     "vad": "Svikt på övre costa i ryggliggande",
+     "varfor": "Stel eller öm costa"
+    },
+    {
+     "vad": "Svikt på nedre costa i sidliggande",
+     "varfor": "Stel eller öm costa"
+    }
+   ]
+  },
+  {
+   "steg": "Muskeltester",
+   "kalla": "2.-Thorakal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Styrka i obliquus externus och internus samt rectus abdominis",
+     "varfor": "Svag obliquus externus ger ventralt ställd nedre bröstkorg"
+    },
+    {
+     "vad": "Pectoralis major och minor",
+     "varfor": "Längd och smärta"
+    },
+    {
+     "vad": "Längd latissimus dorsi och teres major i ryggliggande",
+     "varfor": "Latissimus dorsi är främst C8 och kan stråla till dig V"
+    },
+    {
+     "vad": "Rhomboideer, trapezius per portion och andningsmuskler (t.ex. scaleni)",
+     "varfor": "Styrka, längd och myofasciell smärta"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstest magliggande",
+   "kalla": "2.-Thorakal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Springing test med fingrar eller kil (provokationstest)",
+     "varfor": "Svikt och smärta per segment"
+    },
+    {
+     "vad": "Svikt costotransversalleder i trapezius längsriktning",
+     "varfor": "Smärta eller nedsatt svikt i CT-led"
+    },
+    {
+     "vad": "Svikt costovertebralleder i costas riktning",
+     "varfor": "Smärta eller nedsatt svikt i CV-led"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "2.-Thorakal.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Spinalt och interspinalt",
+     "varfor": "Öm nivå"
+    },
+    {
+     "vad": "Muskulatur",
+     "varfor": "Öm muskel eller TrP"
+    },
+    {
+     "vad": "CT-leder",
+     "varfor": "Öm CT-led"
+    },
+    {
+     "vad": "Hud och fascia: Kibler, rulla skinnet nedifrån och upp",
+     "varfor": "Ändrad vävnad över nivån"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Segmentell dysfunktion / facettledsdysfunktion thorakalt (ofta Th4–Th6)",
+   "kanns_igen_pa": [
+    "Lokal smärta mellan skulderbladen, ofta ensidig",
+    "Ont vid rotation och extension",
+    "Andning fri",
+    "Stillasittande arbete, ökad kyfos"
+   ],
+   "struktur": "Facettleden i ett thorakalt segment",
+   "smarttyp": "Nociceptiv mekanisk (+ ischemisk om spända muskler)",
+   "patokin": "Kinesiopatologi: långvarig flekterad hållning ger stelt segment och överbelastning",
+   "bidragande_leta_efter": [
+    "Ökad kyfos",
+    "Stillasittande, statiskt arbete",
+    "Strama pectoralis, svaga scapulamuskler"
+   ],
+   "diff": [
+    {
+     "diagnos": "CT/CV-led (costa)",
+     "skiljer_sig": "Ont vid djupandning, lat.flex + inandning",
+     "diffa_bort_med": "Andning och lat.flex + inandning fria, CT/CV-svikt normal"
+    },
+    {
+     "diagnos": "Refererat från nacken (C6–C8)",
+     "skiljer_sig": "Nacktest provocerar",
+     "diffa_bort_med": "Diff cervikal–thorakal, nackscreening"
+    },
+    {
+     "diagnos": "Hjärta, lunga",
+     "skiljer_sig": "Ansträngning, andfåddhet, inte rörelserelaterat",
+     "diffa_bort_med": "Anamnesen"
+    },
+    {
+     "diagnos": "Bechterew",
+     "skiljer_sig": "Ung man, lång morgonstelhet, bättre av rörelse",
+     "diffa_bort_med": "Anamnesen, andningsexcursion"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv–passiv rörlighet sittande",
+     "test": "Rot och ext sittande",
+     "positivt_betyder": "Lokal smärta, nedsatt"
+    },
+    {
+     "steg": "Specifika tester, diff-tester",
+     "test": "Gloeck flex/ext",
+     "positivt_betyder": "Nivå"
+    },
+    {
+     "steg": "Ledspelstest magliggande",
+     "test": "Springing, segmentell rotation",
+     "positivt_betyder": "Nedsatt/smärtsamt segment"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Kil-mobilisering / springing i extension",
+     "motivering": "Nedsatt ext och springing på nivån",
+     "dos": "Grad 3, 10–15 s × 8–10, retesta",
+     "ki": "Röda flaggor, osteoporos, Bechterew/inflammation, fraktur, hypermobilitet, hårt endfeel, ökad smärta/spasm, vaskulär sjukdom, blödarsjuka, hudåkomma, pat vill inte"
+    },
+    {
+     "atgard": "MET rotation / Mulligan rotation / NAGs",
+     "motivering": "Nedsatt rotation",
+     "dos": "MET 8–10 s minst 3 ggr. Mulligan 10 ggr",
+     "ki": "Ska vara smärtfritt"
+    },
+    {
+     "atgard": "Extensionsövning över handduksrulle/stolsrygg, skruven",
+     "motivering": "Bibehålla rörligheten hemma",
+     "dos": "10 × 2–3 ggr/dag",
+     "ki": ""
+    },
+    {
+     "atgard": "Rodd, scapulaträning, töjning pectoralis",
+     "motivering": "Kyfos och svaga scapulamuskler",
+     "dos": "2–3 × 10–12",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Costovertebral- / costotransversalledsdysfunktion (revbensled)",
+   "kanns_igen_pa": [
+    "Plötslig ensidig smärta vid vridning",
+    "Ont vid djup inandning, hosta",
+    "Ont vid lat.flex bort + inandning",
+    "Ibland strålar runt längs revbenet"
+   ],
+   "struktur": "CT- eller CV-led (revbenet mot kotan)",
+   "smarttyp": "Nociceptiv mekanisk + inflammatorisk (akut)",
+   "patokin": "Patokinesiologi: en kraftig rotation överbelastar leden, sedan skyddsspänning och ytlig andning",
+   "bidragande_leta_efter": [
+    "Rotationsidrott (golf)",
+    "Stillasittande, stel bröstrygg",
+    "Spända intercostaler"
+   ],
+   "diff": [
+    {
+     "diagnos": "Facettled",
+     "skiljer_sig": "Andning fri",
+     "diffa_bort_med": "Djupandning och lat.flex + inandning, CT/CV-svikt"
+    },
+    {
+     "diagnos": "Revbensfraktur",
+     "skiljer_sig": "Trauma, mycket punktöm, osteoporos",
+     "diffa_bort_med": "Anamnes, kompression av bröstkorgen → remiss"
+    },
+    {
+     "diagnos": "Bältros",
+     "skiljer_sig": "Band ena sidan, brännande, blåsor efter 1–3 dagar",
+     "diffa_bort_med": "Huden, smärtkaraktär"
+    },
+    {
+     "diagnos": "Hjärta/lunga",
+     "skiljer_sig": "Ansträngning, andfåddhet, feber",
+     "diffa_bort_med": "Anamnesen"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv–passiv rörlighet sittande",
+     "test": "Lat.flex bort + djupandning",
+     "positivt_betyder": "Smärta → costa"
+    },
+    {
+     "steg": "Specifika tester, diff-tester",
+     "test": "Kompression/traktion sittande",
+     "positivt_betyder": "Kompression ökar, traktion lättar"
+    },
+    {
+     "steg": "Ledspelstest magliggande",
+     "test": "CT-svikt längs trapezius, CV-svikt i costas riktning, svikt med andning",
+     "positivt_betyder": "Smärta eller nedsatt svikt på costan"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Revben, intercostaler",
+     "positivt_betyder": "Öm costa"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Mobilisering av revbenet (korsat grepp, ventralt-lateralt) på utandning",
+     "motivering": "Smärtsam/nedsatt svikt på costan",
+     "dos": "Grad 2–3, 10–15 s × 8–10",
+     "ki": "Röda flaggor, osteoporos, Bechterew/inflammation, fraktur, hypermobilitet, hårt endfeel, ökad smärta/spasm, vaskulär sjukdom, blödarsjuka, hudåkomma, pat vill inte"
+    },
+    {
+     "atgard": "Svikt costae + andning",
+     "motivering": "Revbenet följer inte andningen",
+     "dos": "4–5 s × 5",
+     "ki": ""
+    },
+    {
+     "atgard": "Djupandning och rotationsövning",
+     "motivering": "Återfå rörlighet",
+     "dos": "10 × 3 ggr/dag",
+     "ki": "Inom smärtfritt"
+    },
+    {
+     "atgard": "Råd: undvik provocerande rotation (golf) akut",
+     "motivering": "Utlösande rörelse",
+     "dos": "Någon vecka",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Muskulär sträckning bröstrygg (myofasciellt)",
+   "kanns_igen_pa": [
+    "Akut efter lyft med vridning",
+    "Ont vid isometri och töjning",
+    "Öm muskel, inte led"
+   ],
+   "struktur": "Muskler (erector spinae, rhomboideer, intercostaler)",
+   "smarttyp": "Nociceptiv mekanisk + ischemisk",
+   "patokin": "Patokinesiologi: överbelastning vid lyft och vridning",
+   "bidragande_leta_efter": [
+    "Tunga lyft med rotation",
+    "Trötthet, dålig lyftteknik"
+   ],
+   "diff": [
+    {
+     "diagnos": "CT/CV, facett",
+     "skiljer_sig": "Ledspel och svikt smärtsamma",
+     "diffa_bort_med": "Springing, CT/CV-svikt"
+    },
+    {
+     "diagnos": "Fraktur, disk",
+     "skiljer_sig": "Trauma/osteoporos, host/nys",
+     "diffa_bort_med": "Anamnes, kompression"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Muskeltester",
+     "test": "Isometri, längd",
+     "positivt_betyder": "Smärta → muskel"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Muskler, TrP",
+     "positivt_betyder": "Öm muskel"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "TrP-behandling, mjukdelsbehandling",
+     "motivering": "Öm muskel",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "Successiv rörelse och belastning",
+     "motivering": "Läkning",
+     "dos": "Dagligen",
+     "ki": "Inte mot skarp smärta"
+    }
+   ]
+  },
+  {
+   "namn": "Morbus Bechterew (ankyloserande spondylit), inflammatorisk",
+   "kanns_igen_pa": [
+    "Ung man, debut före 45",
+    "Lång morgonstelhet, värk efternatten",
+    "Bättre av rörelse, sämre av vila",
+    "Nedsatt andningsexcursion"
+   ],
+   "struktur": "Inflammation i ryggens leder och ligamentfästen (sakroiliakaleder, CV-leder)",
+   "smarttyp": "Nociceptiv inflammatorisk",
+   "patokin": "Patokinesiologi: inflammationen ger stelhet och sedan förlorad rörlighet",
+   "bidragande_leta_efter": [],
+   "diff": [
+    {
+     "diagnos": "Mekanisk bröstryggssmärta",
+     "skiljer_sig": "Bättre av vila, kort stelhet",
+     "diffa_bort_med": "Anamnesen"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i rörelse, funktionella test",
+     "test": "Andningsexcursion, Ott, C7-vägg",
+     "positivt_betyder": "Nedsatt"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Remiss läkare, rörelseträning och andningsövningar",
+     "motivering": "Inflammatoriskt tillstånd",
+     "dos": "Dagligen",
+     "ki": "Ingen manipulation eller grad III-mobilisering"
+    }
+   ]
+  },
+  {
+   "namn": "Costa 1 / övre thorax (TOS-bild)",
+   "kanns_igen_pa": [
+    "Smärta nacke/skuldra, domningar i armen diffust",
+    "Värre med armarna över huvudet",
+    "Stelt eller uppdrivet costa 1"
+   ],
+   "struktur": "Costa 1 och scalener som kan klämma plexus brachialis",
+   "smarttyp": "Nociceptiv mekanisk ± perifer neuropatisk",
+   "patokin": "Kinesiopatologi: övre bröstandning och protraherad hållning spänner scalenerna och lyfter costa 1",
+   "bidragande_leta_efter": [
+    "Övre bröstandning",
+    "Protraherat huvud",
+    "Strama scalener"
+   ],
+   "diff": [
+    {
+     "diagnos": "Cervikal nervrot",
+     "skiljer_sig": "Dermatom, myotom, reflex",
+     "diffa_bort_med": "Neurologi, foramenförsnävning"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Aktiv–passiv rörlighet sittande",
+     "test": "Costa 1 svikt, rot motsatt + örat mot sternum",
+     "positivt_betyder": "Stelt costa 1"
+    },
+    {
+     "steg": "Neurodynamik",
+     "test": "Adson, Wright, costoclavicular",
+     "positivt_betyder": "TOS"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Mobilisering costa 1 ventralt-kaudalt / MET",
+     "motivering": "Stelt costa 1",
+     "dos": "MET 4–5 ggr",
+     "ki": "Röda flaggor, osteoporos, Bechterew/inflammation, fraktur, hypermobilitet, hårt endfeel, ökad smärta/spasm, vaskulär sjukdom, blödarsjuka, hudåkomma, pat vill inte"
+    },
+    {
+     "atgard": "Töjning scalener, andningsträning",
+     "motivering": "Strama scalener, övre bröstandning",
+     "dos": "Dagligen",
+     "ki": ""
+    }
+   ],
+   "osaker": true
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "CT/CV-led (costa)",
+   "b": "Facettled thorakalt",
+   "skiljer": [
+    "Costa: ont vid djup inandning och hosta",
+    "Costa: lat.flex bort + inandning gör ont",
+    "Costa: CT/CV-svikt smärtar, revbenet följer inte andningen",
+    "Facett: andning fri, ont vid rot och ext, springing/segmentell rörelse smärtar"
+   ]
+  },
+  {
+   "a": "Mekanisk bröstryggssmärta",
+   "b": "Hjärta / lunga / visceralt",
+   "skiljer": [
+    "Mekaniskt: ändras med rörelse och läge, går att återskapa",
+    "Angina: ansträngning, kyla, blåst, känslor, efter måltid, ut i vänster arm/hals",
+    "Lunga: andfåddhet, feber, hosta",
+    "Inte rörelserelaterat → remiss"
+   ]
+  },
+  {
+   "a": "Mekanisk stelhet",
+   "b": "Bechterew (inflammatoriskt)",
+   "skiljer": [
+    "Bechterew: ung man, debut före 45, lång morgonstelhet, värk efternatten, bättre av rörelse",
+    "Mekaniskt: kort stelhet, bättre av vila",
+    "Bechterew: nedsatt andningsexcursion → remiss, ingen manipulation"
+   ]
+  },
+  {
+   "a": "Thorakalt ursprung",
+   "b": "Refererat från nedre nacken (C6–C8)",
+   "skiljer": [
+    "Nacktest (rotation, foramen) ger smärta mellan skulderbladen → nacken",
+    "Diff cervikal–thorakal: stabilisera ena delen och rör den andra"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "djupandning",
+   "q": "Djupandning gör ont i bröstryggen. Costa eller facett?",
+   "a": "Costa (CT/CV). Facett ger fri andning.",
+   "varfor": "Andningen är det snabbaste sättet att skilja revbensled från facett.",
+   "las": "Revbenen rör sig vid varje andetag i costotransversal- och costovertebralleden. Är någon av dem irriterad gör djup inandning och hosta ont. En facettled rör sig inte med andningen, så där är andningen fri och smärtan kommer vid rotation och extension. Fråga om djupandning redan i anamnesen.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Anamnes och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 3 (Costotransversal- och costovertebralledsdysfunktion)"
+  },
+  {
+   "id": "springing-facett",
+   "q": "Andningen och lat.flex med andning är fria men springing på Th5–6 är nedsatt. Tolkning?",
+   "a": "Segmentell dysfunktion (facettled) på Th5–6.",
+   "varfor": "Fri andning diffar bort costa.",
+   "las": "Det här är kursens kassörskefall. Lateralflexion åt båda håll med andning gjorde inte ont, alltså inte costa. Extension var nedsatt och smärtsam och springing visade nedsatt ledspel i Th5–Th6. Diagnosen blev segmentell dysfunktion i bröstryggen och behandlingen mobilisering med kil för extension.",
+   "kalla": "Kassörska led-muskel cervikal-thorakal.docx (patientfall), avsnitt Status"
+  },
+  {
+   "id": "latflex-inandning",
+   "q": "Lat.flex bort från smärtsidan med inandning gör ont. Tolkning?",
+   "a": "Costa (CT/CV).",
+   "varfor": "Inandning drar i revbenet och provocerar CT/CV.",
+   "las": "När du lateralflekterar bort från smärtsidan och andas in sträcks revbenen på den sidan. Det belastar CT- och CV-lederna. Gör det ont pekar det mot costa. Är det smärtfritt, som i kassörskefallet, kan du skriva att costa är bortdiffat.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Smärta mellan skulderbladen och Kassörska led-muskel cervikal-thorakal.docx (patientfall), avsnitt Status"
+  },
+  {
+   "id": "ct-svikt",
+   "q": "Hur svikttestar du CT-leden?",
+   "a": "Magliggande, tryck i trapezius längsriktning.",
+   "varfor": "Positiv svikt pekar ut revbensleden som struktur.",
+   "las": "Costotransversalleden ligger där revbenet möter tvärutskottet. Du trycker i trapezius längsriktning med en stabiliserande hand på andra sidan columna. Känn på svikten och notera smärta. Smärtsam eller nedsatt svikt på ett revben motiverar mobilisering av just den costan.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Ledspelstest"
+  },
+  {
+   "id": "cv-svikt",
+   "q": "Hur svikttestar du CV-leden?",
+   "a": "Magliggande, tryck i costas riktning.",
+   "varfor": "Positiv svikt pekar ut revbensleden som struktur.",
+   "las": "Costovertebralleden ligger där revbenet möter kotkroppen. Du trycker i revbenets riktning hela vägen med en stabiliserande hand på motsatt sida. Jämför sidor och nivåer. Smärta eller dålig svikt pekar på den leden.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Ledspelstest"
+  },
+  {
+   "id": "svikt-ovre-nedre",
+   "q": "Var testar du svikt av övre och nedre revben?",
+   "a": "Övre ryggliggande, nedre sidliggande.",
+   "varfor": "Rätt läge behövs för att kunna testa revbenen.",
+   "las": "Övre revben sviktar du i ryggliggande med din hand eller patientens hand. Nedre revben sviktar du i sidliggande. Känn också mellan revbenen hur de rör sig med andningen. Samma grepp kan användas som behandling ihop med andning.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Ryggliggande (Figur 28a, 30a) och Jasmines lathund 2.-Thorakal.pdf, s. 5"
+  },
+  {
+   "id": "springing-th2th5",
+   "q": "Du gör springing på Th3. Vad ska du tänka på?",
+   "a": "Spinosus pekar nedåt, så trycket hamnar på kotan nedanför.",
+   "varfor": "Annars pekar du ut fel nivå.",
+   "las": "Mellan Th2 och Th5 lutar spinalutskotten kraftigt nedåt. Trycker du på ett spinalutskott hamnar kraften därför på kotan under. Du behöver gå upp ca ett segment för att nå rätt tvärutskott. Använd kudde under bröstet vid behov.",
+   "kalla": "Undersökningsschema Thoracal vt20.pdf, s. 2 (Springing test)"
+  },
+  {
+   "id": "kompression-traktion",
+   "q": "Kompression ökar och traktion lättar thorakalt. Tolkning?",
+   "a": "Disk eller led (mekaniskt).",
+   "varfor": "Traktion som lättar kan också bli behandlingen.",
+   "las": "Kompression ger du via axlarna i sittande med god hållning och traktion med hög eller låg fattning. Ökar kompression smärtan tänk disk och vid trauma eller osteoporos även kotkompression. Lättar traktion är besväret mekaniskt och traktion kan användas som behandling. Retesta efter behandlingen.",
+   "kalla": "Undersökningsschema Thoracal vt20.pdf, s. 1 (Screening tester) och Jonatans lathund Bröstrygg (thorakal).docx, Specifika tester"
+  },
+  {
+   "id": "thorakal-disk",
+   "q": "Bandformad smärta som ökar vid host och kompression. Vad tänker du?",
+   "a": "Thorakalt diskbråck.",
+   "varfor": "Host och kompression pekar mot disk, inte facett.",
+   "las": "Ett thorakalt diskbråck kan irritera nervroten och ge smärta som går runt bröstkorgen som ett band. Host, nys och kompression ökar trycket i disken. Diskbråck i bröstryggen är ovanligt med symtom men prolaps finns oftare än man trott. Testa också SLUMP och tänk på bältros om smärtan är brännande och ensidig.",
+   "kalla": "Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 3 (Thorakalt diskbråck) och s. 4 (Thorakal radikulopati)"
+  },
+  {
+   "id": "slump",
+   "q": "SLUMP provocerar bröstryggssymtomen och de ändras när du ändrar nackens läge. Tolkning?",
+   "a": "Neural komponent.",
+   "varfor": "Testar nervvävnaden när smärtan är bandformad eller strålar.",
+   "las": "SLUMP sträcker hela nervsystemet från nacke till fot. Om testet provocerar patientens symtom och de avlastas när du släpper en del, till exempel nacken, finns en neural komponent. Kursen använder SLUMP i neurodynamiken för bröstryggen. N. intercostalis kan ge smärta utmed revbenet som känns som ett brännmärke ventralt.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Neurodynamik"
+  },
+  {
+   "id": "kibler",
+   "q": "Kibler-test: vad betyder öm eller tjock hud på ena sidan?",
+   "a": "Segmentell irritation på den nivån.",
+   "varfor": "Hjälper dig hitta nivån.",
+   "las": "Du lyfter ett hudveck och rullar det nedifrån och upp. Hud och fascia blir ömmare eller tjockare där ett segment är irriterat. Jämför alltid sidorna. Testet används bland annat vid Maigne-syndrom.",
+   "kalla": "Jasmines lathund 2.-Thorakal.pdf, s. 5 (Palpation) och Jonatans lathund Bröstrygg (thorakal).docx, Palpation"
+  },
+  {
+   "id": "th4-hypomobil",
+   "q": "Vilket thorakalt segment är oftast hypomobilt?",
+   "a": "Th4",
+   "varfor": "Ett bra ställe att börja leta vid stel bröstrygg.",
+   "las": "Kursen listar hypomobilitet och facettledssyndrom ofta vid T4 bland orsakerna till besvär i bröstryggen. Det betyder inte att du ska gissa Th4 utan fynd. Använd springing och segmentell rörlighet för att hitta nivån. Säg alltid vilken nivå dina test visade.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Orsaker till besvär från thorakalcolumna"
+  },
+  {
+   "id": "th4-syndrom",
+   "q": "Domning i händerna som en handske, öm och stel kring Th4. Vad tänker du?",
+   "a": "Th4-syndrom, en uteslutningsdiagnos.",
+   "varfor": "Uteslut nacke och nervrot först.",
+   "las": "Th4-syndrom ger stickningar eller domning i händerna som inte följer ett dermatom, nack- eller ryggsmärta och ömhet över Th4. Man tror att det har med sympatiska fibrer kring T4 att göra. Det är en uteslutningsdiagnos, så nervrot och TOS ska vara uteslutna först. Behandlingen är rörlighetsträning och manuell behandling.",
+   "kalla": "T4 Syndrome - Physiopedia.pdf, s. 1 och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 3 (Th4-syndrom)"
+  },
+  {
+   "id": "autonoma",
+   "q": "Varför kan bröstryggen ge autonoma symtom?",
+   "a": "Sympatiska gränssträngen ligger nära ryggraden.",
+   "varfor": "Förklarar symtom som annars kan se konstiga ut.",
+   "las": "Sympatiska gränssträngen löper längs bröstryggen och är kopplad till nervrötterna via rami communicantes. Besvär i bröstryggen kan därför ge rodnad, svettning, blekhet, kallsvett och blodtrycksfall. Det betyder inte att allt är ofarligt. Ansträngningsutlöst bröstsmärta ska fortfarande diffas mot hjärtat.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, inledningen (Undersökning thorakalcolumna) och Cervikal, käke, thoracal OMT steg 1.pdf (föreläsning), bild 42–43"
+  },
+  {
+   "id": "andningsexcursion",
+   "q": "Normal andningsexcursion?",
+   "a": "6–10 cm.",
+   "varfor": "Nedsatt excursion är ett fynd som pekar mot stel thorax eller Bechterew.",
+   "las": "Du mäter bröstkorgens omkrets vid max inandning och max utandning och räknar skillnaden. Normalt är 6–10 cm. Mindre betyder stel bröstkorg eller costa. Vid misstänkt Bechterew är nedsatt excursion ett viktigt fynd.",
+   "kalla": "Jasmines lathund 2.-Thorakal.pdf, s. 2 (Inspektion i rörelse) och Jonatans lathund Bröstrygg (thorakal).docx, Inspektion i rörelse"
+  },
+  {
+   "id": "ott",
+   "q": "Ott: normalvärde?",
+   "a": "Ca 3 cm vid flexion, ca 2 cm vid extension.",
+   "varfor": "Visar om bröstryggen är stel.",
+   "las": "Du markerar C7 och en punkt 30 cm nedanför. Vid flexion ska avståndet öka ca 3 cm och vid extension minska ca 2 cm. Mindre värden betyder stel bröstrygg. Mät före och efter behandling för att visa effekt.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Inspektion i rörelse (källa Mätning ryggens rörlighet T3)"
+  },
+  {
+   "id": "c7-vagg",
+   "q": "C7-vägg: normalvärde?",
+   "a": "2–3 cm",
+   "varfor": "Större avstånd betyder ökad kyfos.",
+   "las": "Patienten står med ryggen mot väggen och lätt böjda knän. Du mäter avståndet från C7 till väggen. Normalt är 2–3 cm. Längre avstånd betyder ökad kyfos, till exempel vid dålig hållning eller Scheuermann.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Inspektion i rörelse"
+  },
+  {
+   "id": "bechterew",
+   "q": "Ung man, lång morgonstelhet, värk på efternatten, bättre av rörelse. Vad gör du?",
+   "a": "Misstänk Bechterew. Remiss.",
+   "varfor": "Inflammatorisk smärta ska till läkare.",
+   "las": "Bechterew är en inflammatorisk sjukdom i ryggens leder som kan ge stelhet och sammanväxningar. Den känns igen på lång morgonstelhet, värk på natten och att rörelse hjälper. Mekanisk smärta blir i stället bättre av vila med kort stelhet. Fråga om dygnsvariation i anamnesen.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Mekaniskt eller inflammatoriskt och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 4 (Ankyloserande spondylit)"
+  },
+  {
+   "id": "bechterew-ki",
+   "q": "Patienten har Bechterew. Får du göra grad III eller manipulera?",
+   "a": "Nej.",
+   "varfor": "Inflammatorisk ledsjukdom är en kontraindikation.",
+   "las": "Bechterew och annan ledinflammation står med bland kontraindikationerna för grad III och manipulation i bröstryggen. Patienten behöver läkarbedömning och regelbunden rörlighets- och andningsträning. Du kan använda rörelseträning, hållning och styrka. Det är en vanlig fälla att föreslå kilmobilisering till en stel Bechterewpatient.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Behandling: Kontraindikation grad III + manipulation och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 4"
+  },
+  {
+   "id": "angina",
+   "q": "Bröstsmärta vid ansträngning, kyla och efter måltid. Vad misstänker du?",
+   "a": "Angina. Inte rörelserelaterat, remiss.",
+   "varfor": "Smärta som inte ändras med rörelse är inte mekanisk.",
+   "las": "Angina kan likna bröstryggsbesvär med tyngd, tryck över bröstet, utstrålning i arm och hals och smärta mellan skulderbladen. Det som skiljer är att den är tydligt ansträngningsutlöst, kommer vid kallt och blåsigt väder, vid känslor och efter större måltid. Mekanisk smärta går att återskapa med rörelse. Misstänker du hjärtat ska patienten till läkare.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Röd flagga angina pectoris"
+  },
+  {
+   "id": "lunga",
+   "q": "Bröstryggssmärta med feber och andfåddhet. Vad gör du?",
+   "a": "Misstänk lunga. Remiss.",
+   "varfor": "Visceral smärta ska diffas bort innan du behandlar.",
+   "las": "Smärta från inre organ kan kännas i bröstryggen och vara diffus och svår att lokalisera. Feber, hosta och andfåddhet talar för lunga snarare än led. Sådan smärta ändras inte på ett tydligt sätt med rörelse. Kursen säger att fysioterapeuten ska hänvisa vidare vid misstanke om organorsak.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Röda flaggor och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 4 (Visceral smärta)"
+  },
+  {
+   "id": "fraktur",
+   "q": "När misstänker du fraktur i bröstryggen?",
+   "a": "Trauma, osteoporos, långvarig kortison. Då remiss.",
+   "varfor": "Fraktur är en röd flagga och kontraindikation.",
+   "las": "Fraktur i kota eller revben ger lokal smärta som ökar vid rörelse, djupandning och hosta. Osteoporos och långvarig kortison gör att även ett litet trauma räcker. Knackömhet eller skarp smärta på ett revben stärker misstanken. Ingen mobilisering, remiss för bedömning.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Röda flaggor och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 3 (Fraktur kotkropp/revben)"
+  },
+  {
+   "id": "baltros",
+   "q": "Brännande band på ena sidan av bröstkorgen. Vad misstänker du?",
+   "a": "Bältros. Blåsor kommer efter 1–3 dagar.",
+   "varfor": "Kan likna rot- eller revbenssmärta de första dagarna.",
+   "las": "Bältros är en virusinfektion i en nerv och ger brännande smärta ensidigt längs ett dermatom. Rodnad och blåsor kommer efter några dagar. Innan dess kan det likna thorakal rotsmärta eller costa. Det behandlas medicinskt, så patienten ska till läkare.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Orsaker och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 3 (Bältros)"
+  },
+  {
+   "id": "scheuermann",
+   "q": "Tonårspojke med ökad kyfos. Vad tänker du på?",
+   "a": "Scheuermann (minst 3 kilformade kotor).",
+   "varfor": "Strukturell kyfos som inte rättas med hållning.",
+   "las": "Scheuermann är en tillväxtrelaterad förändring där kotkropparna blir kilformade. Det ger en bestående ökad kyfos och ibland stelhet och ryggsmärta. Kyfosen försvinner inte när patienten rätar på sig, till skillnad från en hållningskyfos. Behandlingen är hållnings-, rörlighets- och styrketräning.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Orsaker och Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 3 (Mb Scheuermann)"
+  },
+  {
+   "id": "maigne",
+   "q": "Ensidig smärta över crista och ljumske, öm crista ca 7 cm lateralt. Vad?",
+   "a": "Maigne-syndrom från T11–L2.",
+   "varfor": "Smärtan kommer från bröstryggen fast den känns i höften.",
+   "las": "Vid Maigne-syndrom är nervgrenar från övergången mellan bröst- och ländrygg irriterade (n. cluneus). Smärtan refereras till crista, övre gluteal och ljumske. Typiskt är ömhet på crista ca 7 cm från mittlinjen och positivt Kibler. Du undersöker och behandlar då thorakolumbala övergången, inte höften.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Orsaker och Mainges syndrome Thoracolumbar Syndrome _ Diagnosis & Treatment.pdf, s. 3–4"
+  },
+  {
+   "id": "hyperventilation",
+   "q": "Stickningar i händer och fötter, yrsel, övre bröstandning. Vad tänker du?",
+   "a": "Hyperventilation.",
+   "varfor": "Kan förväxlas med neurologiska symtom.",
+   "las": "Vid hyperventilation andas man för mycket och koldioxidhalten sjunker. Det ger yrsel, stickningar, hjärtklappning och tryck över bröstet. Titta på andningsmönstret i inspektionen. Behandlingen är andningsreglering och avslappning.",
+   "kalla": "Diagnoskunskap-columna-länd-thorakal-cervikal-huvud-käke.pdf, s. 4 (Hypokapni/hyperventilationssyndrom)"
+  },
+  {
+   "id": "skolios",
+   "q": "Hur skiljer du funktionell från reell skolios?",
+   "a": "Reell: krökarna försvinner inte vid lägesförändring.",
+   "varfor": "Avgör om skoliosen går att påverka med behandling.",
+   "las": "En funktionell skolios beror på något annat, till exempel benlängdsskillnad, svaga eller strama abduktorer eller smärta (antalgisk). Den försvinner när orsaken tas bort eller läget ändras. En reell skolios är medfödd eller idiopatisk, krökarna kvarstår och rotationen syns mest i flexion. Kursen säger att du alltid ska undersöka en skolios noga eftersom röntgen kan lura.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Inspektion i rörelse/ funktionella test (Scolios) och Jasmines lathund 2.-Thorakal.pdf, s. 3"
+  },
+  {
+   "id": "mellan-skulderbladen",
+   "q": "Smärta mellan skulderbladen. Vilka strukturer tänker du på först?",
+   "a": "Facett, CT/CV, costa 1, utstrålning från nacken (C6–C8).",
+   "varfor": "Glöm inte röda flaggor som hjärta, lunga, fraktur och cancer.",
+   "las": "Smärta mellan skulderbladen kan komma från bröstryggen men också från nacken. Kursen listar utstrålning från C6–C8 och refererad smärta från facettleder C6–C7. Diffa därför nacke mot bröstrygg tidigt. Röda flaggor som angina kan också ge smärta mellan skulderbladen.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Orsaker till besvär från thorakalcolumna"
+  },
+  {
+   "id": "nacke-brostrygg",
+   "q": "Hur diffar du nacke mot bröstrygg?",
+   "a": "Ta ut rörelsen till smärta och backa nacke respektive bål.",
+   "varfor": "Visar var smärtan kommer ifrån.",
+   "las": "Du tar ut till exempel rotation med både huvud och bål till smärta. Sedan roterar du tillbaka bålen och håller kvar nackens rotation och tvärtom. Försvinner smärtan när nacken backas sitter problemet i nacken. Tänk på att nackrörelser går ner till ca Th3–4.",
+   "kalla": "Undersökningsschema Thoracal vt20.pdf, s. 2 (Diff-test Cervical – Thoracal)"
+  },
+  {
+   "id": "nacktest-skulderblad",
+   "q": "Smärtan mellan skulderbladen försvinner när du backar nacken men inte bålen. Var sitter felet?",
+   "a": "I nacken.",
+   "varfor": "Undersök nacken innan du behandlar bröstryggen.",
+   "las": "Diff-testet visar att det är nackens rörelse som ger smärtan. Nedre nacken kan stråla ut mellan skulderbladen. Fortsätt med nackens undersökning, till exempel foramenförsnävning och segmentell rörlighet. I kassörskefallet var diff-testet i stället positivt för bröstryggen.",
+   "kalla": "Undersökningsschema Thoracal vt20.pdf, s. 2 och S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Orsaker till besvär från thorakalcolumna"
+  },
+  {
+   "id": "costa1-test",
+   "q": "Hur testar du rörligheten i costa 1?",
+   "a": "Rotation åt motsatt håll, sedan örat mot sternum. Svikta costa 1.",
+   "varfor": "Stelt costa 1 kan ge nedsatt nackrotation och TOS-bild.",
+   "las": "Patienten roterar nacken fullt åt motsatt håll och tar sedan örat mot bröstbenet med övertryck. Det är costa 1:s specifika rörlighetstest. Du sviktar också costa 1 bakifrån i sittande och känner om det fjädrar och gör ont. Stelt costa 1 hänger ihop med spända scalener och TOS.",
+   "kalla": "Undersökningsschema Thoracal vt20.pdf, s. 2 (Costae 1) och Jasmines lathund 2.-Thorakal.pdf, s. 3"
+  },
+  {
+   "id": "costa1-beh",
+   "q": "Stelt costa 1: behandling?",
+   "a": "MET 4–5 ggr och mobilisering i costas riktning.",
+   "varfor": "Behandlingen motiveras av fyndet på costa 1-testet.",
+   "las": "Patienten vrider huvudet åt den dåliga sidan, håller handen mot huvudet och håller emot isometriskt 4–5 gånger. Retesta rotationen och örat mot sternum. Blir det inte bättre sviktar du costa 1 mer behandlande. Mobilisering görs under utandning.",
+   "kalla": "Behandling Thorakal vt20.pdf, s. 1 (Costa 1) och Jasmines lathund 2.-Thorakal.pdf, s. 7"
+  },
+  {
+   "id": "kyfos-strama",
+   "q": "Vilka muskler var strama hos kassörskan med ökad kyfos?",
+   "a": "Pectoralis major och minor, levator scapulae, ev. latissimus.",
+   "varfor": "Strama muskler motiverar töjning.",
+   "las": "Kassörskan hade ökad kyfos, framåtroterade axlar och protraherat huvud. Längdtesten visade strama bröstmuskler och levator scapulae. Det stämmer med kursens vanliga mönster: styva ventrala muskler och svaga dorsala. Töjning och hållningsträning motiveras av dessa fynd.",
+   "kalla": "Kassörska led-muskel cervikal-thorakal.docx (patientfall), avsnitt Status och Behandling Thorakal vt20.pdf, s. 2 (Muskulär balans)"
+  },
+  {
+   "id": "kyfos-svaga",
+   "q": "Vilka muskler var svaga hos kassörskan med ökad kyfos?",
+   "a": "Rhomboideer (klarade inte skapulatestet).",
+   "varfor": "Svaga muskler motiverar styrketräning.",
+   "las": "Kassörskan klarade inte att hålla skulderbladen ihop i rhomboideustestet och hade svårt att sitta med god hållning. CCFT gick däremot bra. Det visar att du ska testa och inte gissa. Behandlingen blev hållningsträning och dragövning med gummiband.",
+   "kalla": "Kassörska led-muskel cervikal-thorakal.docx (patientfall), avsnitt Status"
+  },
+  {
+   "id": "chicken-chest",
+   "q": "Vid inspektion ser du chicken chest. Vad är svagt?",
+   "a": "Obliquus externus.",
+   "varfor": "Inspektionen ger dig muskelfynd att följa upp.",
+   "las": "Chicken chest betyder att nedre delen av bröstkorgen står ventralt ställd. Det kan vara ett tecken på nedsatt styrka i obliquus externus. Följ upp med styrketest av obliquerna. Normal bröstkorg har ett omvänt V med 90 grader mot sternum.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Neurodynamik (ryggliggande inspektion) och avsnitt Muskeltester"
+  },
+  {
+   "id": "serratus-trp",
+   "q": "Vart refererar TrP i serratus posterior superior?",
+   "a": "Mot lillfingret.",
+   "varfor": "Kan förväxlas med C8-roten, så kolla neurologin.",
+   "las": "Triggerpunkter i serratus posterior superior kan ge smärta ut mot lillfingret. Latissimus dorsi är främst C8-innerverad och kan också stråla dit. Lillfingret är samtidigt C8-dermatomet och ulnaris område. Normal neurologi och en öm TrP som återskapar smärtan talar för muskel.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Orsaker till besvär från thorakalcolumna och Jasmines lathund 2.-Thorakal.pdf, s. 5"
+  },
+  {
+   "id": "mob-costa",
+   "q": "Mobilisering av costa 2–12: grepp och riktning?",
+   "a": "Korsat grepp, ventralt-lateralt, på utandning, grad 2–3.",
+   "varfor": "Behandlingen motiveras av smärtsam eller nedsatt svikt på costan.",
+   "las": "Patienten ligger på mage. Du har korsade händer, fixerar med den ena och trycker med den andra. Patienten andas in djupt och på utandningen lägger du på trycket ventralt och lateralt. Börja kring costa 10 och vandra uppåt och låt patienten andas djupt efteråt för att retesta.",
+   "kalla": "Behandling Thorakal vt20.pdf, s. 1 (Costa 2-12) och Jasmines lathund 2.-Thorakal.pdf, s. 7"
+  },
+  {
+   "id": "utandning",
+   "q": "Varför mobiliserar du revben och bröstrygg på utandning?",
+   "a": "Bröstkorgen slappnar av och revbenen sjunker med.",
+   "varfor": "Du ska kunna motivera utförandet på tentan.",
+   "las": "Kursen säger att mobilisering av costa och bröstrygg görs under utandning. Vid inandning lyfts revbenen och musklerna arbetar. Vid utandning slappnar bröstkorgen av och det är lättare att få rörelse. Samma princip används i hemövningarna.",
+   "kalla": "Behandling Thorakal vt20.pdf, s. 1 (Mobilisering görs under utandning)"
+  },
+  {
+   "id": "ct-traktion",
+   "q": "CT-traktion: riktning för övre, mittre och nedre revben?",
+   "a": "Övre kaudalt, mittre lateralt, nedre kranialt.",
+   "varfor": "Riktningen följer revbenens lutning.",
+   "las": "Traktion av CT-leden görs i magliggande. Riktningen ändras längs bröstkorgen eftersom revbenen lutar olika. Kraniala CT-leder dras kaudalt, mitthorakala lateralt och nedre kranialt. Säg vilken costa du behandlar och varför.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Traktion, Bröstrygg (Figur 29, 31)"
+  },
+  {
+   "id": "nags",
+   "q": "NAGs thorakalt: vilken kota glider du på vid flexion och extension?",
+   "a": "Flexion kraniala kotan, extension kaudala.",
+   "varfor": "Du ska kunna beskriva utförandet.",
+   "las": "NAGs är oscillerande glid av facettleden via spinalutskottet i sittande. För ökad flexion mobiliserar du den kraniala kotan och för ökad extension den kaudala. För ökad rotation mobiliserar du den kraniala kotan. Använd det när sittande rörlighet är nedsatt.",
+   "kalla": "S0095H OMT steg 1 Undersökning - behanding thorakal VT24.docx, avsnitt Glidmobilisering, Bröstrygg (NAGs)"
+  },
+  {
+   "id": "met-dos",
+   "q": "MET rotation thorakalt: dos?",
+   "a": "8–10 s isometriskt, vila 2–3 s, minst 3 ggr.",
+   "varfor": "Dosen ska alltid sägas med behandlingen.",
+   "las": "Patienten har händerna på motsatta axlar och roterar till ytterläget. Där spänner hen isometriskt åt motsatt håll i 8–10 sekunder mot ditt motstånd. Sedan slappnar hen av 2–3 sekunder och roterar vidare. Upprepa minst 3 gånger och retesta.",
+   "kalla": "Behandling Thorakal vt20.pdf, s. 1 (MET för mobilisering rotation)"
+  },
+  {
+   "id": "mulligan-dos",
+   "q": "Mulligan rotation thorakalt Th3–12: dos?",
+   "a": "10 repetitioner, smärtfritt.",
+   "varfor": "Dosen ska alltid sägas med behandlingen.",
+   "las": "Patienten roterar aktivt med händerna på motsatta axlar. Du håller tummarna på övre kotans spinalutskott och trycker hela tiden kranialt-ventralt under rörelsen. Gör 10 repetitioner och upprepa vid behov. Rörelsen ska vara smärtfri.",
+   "kalla": "Behandling Thorakal vt20.pdf, s. 1 (Mulliganinspirerad teknik)"
+  },
+  {
+   "id": "mob-dos",
+   "q": "Mobilisering grad 3 thorakalt: dos?",
+   "a": "Ca 10–15 s × 8–10, sedan retest.",
+   "varfor": "Retesten visar att behandlingen hjälpte.",
+   "las": "Grad 3 sträcker vävnaden nära ytterläget för att öka rörligheten. Kursen ger dosen 10–15 sekunder 8–10 gånger i skulderlektionen, som generell dos. Mobilisera där stelhet, smärta och nedsatt svikt finns. Retesta rörelse eller andning efteråt.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Behandling (dos från skuldra-lektionen) och Jasmines lathund 2.-Thorakal.pdf, s. 7",
+   "osaker": true
+  },
+  {
+   "id": "svikt-andning-dos",
+   "q": "Svikt costae med andning: dos?",
+   "a": "4–5 s × 5.",
+   "varfor": "Dosen ska alltid sägas med behandlingen.",
+   "las": "Revbenssvikten från undersökningen kan användas som behandling ihop med andning. Det töjer intercostalmuskler och leder. Håll 4–5 sekunder och gör det 5 gånger. Retesta andningen efteråt.",
+   "kalla": "Jasmines lathund 2.-Thorakal.pdf, s. 5 (Ryggliggande undersökning)"
+  },
+  {
+   "id": "ki-1",
+   "q": "Vilka är de viktigaste KI för grad III och manipulation thorakalt?",
+   "a": "Röda flaggor, osteoporos, Bechterew eller ledinflammation, fraktur.",
+   "varfor": "Kontraindikationen ska alltid sägas med behandlingen.",
+   "las": "Vid osteoporos och fraktur kan kraften skada skelettet. Vid Bechterew och annan ledinflammation kan leden skadas. Röda flaggor som cancer ska utredas först. Säg alltid kontraindikationen när du föreslår mobilisering på tentan.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Behandling: Kontraindikation grad III + manipulation"
+  },
+  {
+   "id": "ki-2",
+   "q": "Vilka fler KI finns för grad III och manipulation thorakalt?",
+   "a": "Hypermobilitet, hårt endfeel, ökad smärta/spasm, vaskulär sjukdom, blödarsjuka.",
+   "varfor": "Kontraindikationen ska alltid sägas med behandlingen.",
+   "las": "En hypermobil led ska inte göras rörligare. Hårt endfeel och ökad smärta eller spasm är tecken på att leden inte tål behandlingen. Vaskulär sjukdom och blödarsjuka ökar risken för skada. Hudåkomma och att patienten inte vill är också kontraindikationer.",
+   "kalla": "Jonatans lathund Bröstrygg (thorakal).docx, Behandling: Kontraindikation grad III + manipulation"
+  },
+  {
+   "id": "hemovning",
+   "q": "Hemövning för stel bröstrygg i extension?",
+   "a": "Extension mot stolsrygg eller över handduksrulle, med utandning.",
+   "varfor": "Hemövningen behåller rörligheten du fått vid mobiliseringen.",
+   "las": "Patienten sitter mot en stolsrygg som hamnar vid den nedre kotan i segmentet och extenderar på utandning. Vill man högre upp behövs en stol med högre ryggstöd. Det görs ett par gånger om dagen. Alternativ är handduksrulle i ryggliggande och skruven i sidliggande för rotation.",
+   "kalla": "Behandling Thorakal vt20.pdf, s. 2 (Egenövningar) och Kassörska led-muskel cervikal-thorakal.docx (patientfall), avsnitt Status"
+  }
+ ],
+ "fall": [
+  {
+   "id": "thor-1",
+   "text": "Man 25 år, programmerare. Spelade golf i helgen och fick under en sving plötslig smärta på vänster sida av bröstryggen. Det gör ont att andas djupt in. Han sitter mycket vid datorn på jobbet och tränar annars inte.",
+   "diagnos": "CT/CV-ledsdysfunktion costa 6 vänster",
+   "facit": {
+    "struktur": "CT- eller CV-leden (revbensleden) vänster. Eftersom det kom vid en rotation och gör ont vid djup inandning",
+    "smarttyp": "Nociceptiv mekanisk + inflammatorisk (akut)",
+    "patokin": "Patokinesiologi: en kraftig rotation i golfsvingen överbelastade revbensleden",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Sitter mycket vid dator, tränar inte",
+      "varfor": "Stel bröstrygg tar sämre upp rotationen"
+     },
+     {
+      "fynd_i_fallet": "Golf",
+      "varfor": "Kraftig rotation"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Facettled",
+      "diffa_bort_med": "Facett: andning fri. Test djupandning, lat.flex + inandning, CT/CV-svikt mot springing"
+     },
+     {
+      "diagnos": "Revbensfraktur",
+      "diffa_bort_med": "Inget trauma mot bröstkorgen, ingen osteoporos. Mycket punktöm → remiss"
+     },
+     {
+      "diagnos": "Lunga (pneumothorax)",
+      "diffa_bort_med": "Fråga om andfåddhet. Smärtan ändras med rörelse"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv–passiv rörlighet sittande",
+      "test": "Lat.flex hö + djupandning, rotation",
+      "varfor": "Costa provoceras"
+     },
+     {
+      "steg": "Specifika tester, diff-tester",
+      "test": "Kompression/traktion",
+      "varfor": "Led"
+     },
+     {
+      "steg": "Ledspelstest magliggande",
+      "test": "CT-svikt och svikt med andning costa 5–7",
+      "varfor": "Vilket revben"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Revben, intercostaler",
+      "varfor": "Öm struktur"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Mobilisering costa 6 magliggande ventralt-lateralt på utandning",
+      "motivering": "Om CT-svikten är smärtsam/nedsatt",
+      "dos": "Grad 2–3, 10–15 s × 8–10",
+      "ki": "Fraktur, röda flaggor"
+     },
+     {
+      "atgard": "Djupandning och rotationsövning",
+      "motivering": "Återfå rörelse",
+      "dos": "10 × 3 ggr/dag",
+      "ki": "Smärtfritt"
+     },
+     {
+      "atgard": "Råd: vila från golfsving akut",
+      "motivering": "Utlösande",
+      "dos": "1–2 veckor",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säg inte facett när det gör ont att andas",
+     "Hitta inte på vilken costa innan du testat"
+    ]
+   },
+   "kalla": "Kursens patientfall: Golf costa 6"
+  },
+  {
+   "id": "thor-2",
+   "text": "Kvinna 50 år, kassörska sedan 20 år. Har smärta mellan skulderbladen som blir värre under arbetsdagen. Vid inspektion ses ökad thorakal kyfos och protraherade skuldror. Inget trauma, inga andra sjukdomar.",
+   "diagnos": "Segmentell dysfunktion thorakalt (nedsatt extension Th5–Th6)",
+   "facit": {
+    "struktur": "Facettleder i mellersta bröstryggen. Eftersom smärtan är mellan skulderbladen och kopplad till statisk hållning",
+    "smarttyp": "Nociceptiv mekanisk + ischemisk",
+    "patokin": "Kinesiopatologi: långvarigt sittande med kyfos ger stelt segment och överbelastade muskler",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Kassörska 20 år",
+      "varfor": "Statiskt arbete med flekterad bröstrygg och rotation"
+     },
+     {
+      "fynd_i_fallet": "Ökad kyfos, protraherade skuldror",
+      "varfor": "Nedsatt extension, strama pectoralis, svaga scapulamuskler"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "CT/CV",
+      "diffa_bort_med": "Djupandning och lat.flex + inandning"
+     },
+     {
+      "diagnos": "Nacke C6–C8",
+      "diffa_bort_med": "Diff cervikal–thorakal, nackscreening"
+     },
+     {
+      "diagnos": "Hjärta",
+      "diffa_bort_med": "Inte ansträngningsutlöst, ändras med hållning"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv–passiv rörlighet sittande",
+      "test": "Ext, rot, lat.flex + andning",
+      "varfor": "Nedsatt ext, costa?"
+     },
+     {
+      "steg": "Muskeltester",
+      "test": "Längd pectoralis/levator, styrka rhomboideer",
+      "varfor": "Bidragande"
+     },
+     {
+      "steg": "Ledspelstest magliggande",
+      "test": "Springing, segmentell ext",
+      "varfor": "Nivå"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Kil-mobilisering i extension",
+      "motivering": "Om springing/ext nedsatt på nivån",
+      "dos": "Grad 3, retesta",
+      "ki": "Röda flaggor, osteoporos, Bechterew/inflammation, fraktur, hypermobilitet, hårt endfeel, ökad smärta/spasm, vaskulär sjukdom, blödarsjuka, hudåkomma, pat vill inte"
+     },
+     {
+      "atgard": "Extension över handduksrulle, hållningsträning",
+      "motivering": "Kyfos",
+      "dos": "10 × 2–3 ggr/dag",
+      "ki": ""
+     },
+     {
+      "atgard": "Rodd med gummiband, töjning pectoralis",
+      "motivering": "Svaga scapulamuskler, strama pectoralis",
+      "dos": "2–3 × 10–12",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Mobilisera bara om ledfynd finns",
+     "Hitta inte på nedsatt springing, säg vad du testar"
+    ]
+   },
+   "kalla": "Kursens patientfall: Kassörska"
+  },
+  {
+   "id": "thor-3",
+   "text": "Kvinna 51 år vaknade i morse med stelhet i bröstryggen. Hon har svårt att andas djupt och tycker att det är obehagligt att sträcka på sig. Igår arbetade hon i trädgården hela dagen.",
+   "diagnos": "Revbensleds- eller facettledsdysfunktion efter överbelastning",
+   "facit": {
+    "struktur": "CT/CV-led eller facettled thorakalt. Eftersom djupandning gör ont talar mest för revbensleden",
+    "smarttyp": "Nociceptiv mekanisk",
+    "patokin": "Kinesiopatologi: ovan och framåtböjt trädgårdsarbete en hel dag överbelastade bröstryggen",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Trädgårdsarbete hela dagen",
+      "varfor": "Långvarig flexion och rotation"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Hjärta/lunga",
+      "diffa_bort_med": "Fråga om andfåddhet, ansträngning. Svårt att andas djupt måste förklaras mekaniskt"
+     },
+     {
+      "diagnos": "Fraktur",
+      "diffa_bort_med": "51 år: fråga om osteoporos, kortison, fall"
+     },
+     {
+      "diagnos": "Facett vs costa",
+      "diffa_bort_med": "Lat.flex + inandning, CT/CV-svikt mot springing"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv–passiv rörlighet sittande",
+      "test": "Ext, rot, lat.flex + djupandning",
+      "varfor": "Costa eller facett"
+     },
+     {
+      "steg": "Ledspelstest magliggande",
+      "test": "CT/CV-svikt, springing",
+      "varfor": "Struktur och nivå"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Mobilisering av det ledfynd som hittas (costa på utandning eller segment i ext)",
+      "motivering": "Ledfynd",
+      "dos": "Grad 2–3",
+      "ki": "Röda flaggor, osteoporos, Bechterew/inflammation, fraktur, hypermobilitet, hårt endfeel, ökad smärta/spasm, vaskulär sjukdom, blödarsjuka, hudåkomma, pat vill inte"
+     },
+     {
+      "atgard": "Andnings- och rörelseövningar",
+      "motivering": "Stelhet",
+      "dos": "Dagligen",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Fallet säger lite: välj inte struktur säkert innan testerna",
+     "Ta röda flaggor kort (hjärta, lunga, fraktur)"
+    ]
+   },
+   "kalla": "Kursens övningsfall"
+  },
+  {
+   "id": "thor-4",
+   "text": "Man 42 år, snickare. Fick akut smärta mitt i bröstryggen när han lyfte en tung planka med vridning igår. Ont att vrida och böja framåt, ingen smärta vid andning. Inget fall.",
+   "diagnos": "Muskulär sträckning bröstrygg",
+   "facit": {
+    "struktur": "Ryggmuskulaturen i bröstryggen. Eftersom det kom vid lyft med vridning och andning är fri",
+    "smarttyp": "Nociceptiv mekanisk + ischemisk",
+    "patokin": "Patokinesiologi: överbelastning vid lyft med rotation",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Tunga lyft i jobbet",
+      "varfor": "Upprepad belastning"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "CT/CV",
+      "diffa_bort_med": "Andning fri i fallet. Testa CT/CV-svikt"
+     },
+     {
+      "diagnos": "Facett",
+      "diffa_bort_med": "Springing, segmentell rörelse"
+     },
+     {
+      "diagnos": "Fraktur, disk",
+      "diffa_bort_med": "Inget fall. Host/nys, kompression"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Muskeltester",
+      "test": "Isometri och längd",
+      "varfor": "Smärta → muskel"
+     },
+     {
+      "steg": "Ledspelstest magliggande",
+      "test": "Springing, CT/CV-svikt",
+      "varfor": "Utesluter led"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Erector, rhomboideer",
+      "varfor": "Öm muskel"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Mjukdels-/TrP-behandling",
+      "motivering": "Öm muskel",
+      "dos": "",
+      "ki": ""
+     },
+     {
+      "atgard": "Successiv rörelse, lyftteknik",
+      "motivering": "Läkning och återfall",
+      "dos": "Dagligen",
+      "ki": "Inte mot skarp smärta"
+     }
+    ],
+    "fallgropar": [
+     "Ingen ledmobilisering utan ledfynd"
+    ]
+   },
+   "kalla": "Kursens patientfall: Bröstrygg grupp 5"
+  }
+ ]
+}

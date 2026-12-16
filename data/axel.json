@@ -1,0 +1,2058 @@
+{
+ "id": "axel",
+ "namn": "Axel och skuldra",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev.docx (lathunden saknar anamnes)",
+   "punkter": [
+    {
+     "vad": "Debut, förlopp till idag, duration",
+     "varfor": "Trauma → ruptur/fraktur/luxation. Smygande → tendinopati, frozen shoulder. > 3 mån = sämre prognos vid SAPS"
+    },
+    {
+     "vad": "Utbredning/utstrålning: pirrningar, domningar, svaghet",
+     "varfor": "Nedanför armbågen eller pirr → nacke/nerv. Tydlig svaghet → ruptur eller nerv"
+    },
+    {
+     "vad": "Smärtkaraktär, smärtklassificering, VAS",
+     "varfor": "Lokal belastningssmärta = nociceptiv mekanisk. Vilovärk/nattvärk = inflammatoriskt inslag"
+    },
+    {
+     "vad": "Dygnsvariation och sömn",
+     "varfor": "Nattvärk på onda sidan vid SAPS. Sömn är ett bra utvärderingsmått"
+    },
+    {
+     "vad": "Vad provocerar/avlastar? Litar du på din axel?",
+     "varfor": "Lyft över axelhöjd = subakromiellt. Litar inte på axeln = instabilitet"
+    },
+    {
+     "vad": "Tidigare behandling, röntgen, utredning, operation",
+     "varfor": "Känd kuffskada, tidigare luxation"
+    },
+    {
+     "vad": "Medicinering, andra sjukdomar (diabetes?)",
+     "varfor": "Diabetes och hypotyreos är riskfaktorer för frozen shoulder"
+    },
+    {
+     "vad": "Gula och röda flaggor",
+     "varfor": "Feber, viktnedgång, värk oberoende av rörelse, tidigare cancer, tydlig svaghet efter trauma"
+    },
+    {
+     "vad": "Arbete och fritid",
+     "varfor": "Arbete över axelhöjd, kast- och överhandsidrott"
+    },
+    {
+     "vad": "Förväntningar och mål",
+     "varfor": "Utvärdering och delaktighet"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "8.-Axel-skuldra.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Hållning med käpp, korrigera mot referenspunkter, skolios",
+     "varfor": "Kyfos och protraherade axlar ger trångt subakromiellt"
+    },
+    {
+     "vad": "Kontur över skuldra och GH-led, asymmetrier, hypo-/hypertrofier",
+     "varfor": "Atrofi i fossa supra/infraspinata → ruptur eller n. suprascapularis"
+    },
+    {
+     "vad": "Caputs position, clavikelns position, AC-led, SC-led, rodnad/svullnad",
+     "varfor": "Caput ventralt → biceps caput longum/instabilitet. Steg vid AC → AC-skada"
+    },
+    {
+     "vad": "Humerus position med och utan korrigerad scapula",
+     "varfor": "Visar om caputläget beror på scapula"
+    },
+    {
+     "vad": "Skuldrans position: acromion högre än angulus superior, Th2–Th7, spina vid Th3, 5–7 cm från columna, parallell, anterior tilt 15°, IR 30°",
+     "varfor": "Avvikelser visar styva eller förlängda muskler"
+    },
+    {
+     "vad": "Positionsförändringar: nedåtroterad, sänkt, förhöjd, adducerad, abducerad, anterior tilt, inåtroterad, uppåtroterad",
+     "varfor": "T.ex. sänkt = förlängd övre trapezius. Anterior tilt = styv pec minor eller svag nedre trapezius"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i rörelse och funktionella test",
+   "kalla": "8.-Axel-skuldra.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Av-/påklädning, gång och armrörelser",
+     "varfor": "Avlastning, smärtbeteende"
+    },
+    {
+     "vad": "Aktiva och passiva angulära rörelser i stående",
+     "varfor": "Helhetsbild av rörelsen"
+    },
+    {
+     "vad": "Gloeck provokation: backa ur smärtan, stabilisera, nedåtrotera scapula",
+     "varfor": "Smärta = GH-led. Ingen smärta = AC/SC"
+    },
+    {
+     "vad": "Gloeck avlastning: arm till smärta, stabilisera, uppåtrotera scapula",
+     "varfor": "Smärtan försvinner = GH. Smärta kvar = AC/SC"
+    },
+    {
+     "vad": "Bilateralt aktivt armlyft: extenderar nacken, eleverar scapula?",
+     "varfor": "Skilja nedsatt cervikal kontroll, styv levator och hyperaktiv levator"
+    },
+    {
+     "vad": "Humeroscapulär rytm: scapula rör sig efter ca 60° flex och 30° abd",
+     "varfor": "Smärta 60–120° = GH-led. 170–180° = AC-led"
+    },
+    {
+     "vad": "GH med fixerad scapula: 60° flex och 60–90° abd (passivt)",
+     "varfor": "Nedsatt = GH-ledens egen rörlighet"
+    },
+    {
+     "vad": "Scapuladyskinesi under rörelse",
+     "varfor": "Kinesiopatologi bakom SAPS och instabilitet"
+    },
+    {
+     "vad": "Aktiv rörelse i SC-led: elevation/depression, protraktion/retraktion",
+     "varfor": "SC-ledens bidrag"
+    },
+    {
+     "vad": "ADL: hand mot motsatt axel, hand till nacke, hand bakom rygg",
+     "varfor": "Motsatt axel = AC. Nacke = UR + abd (n. ulnaris). Bakom rygg = GH IR + add"
+    },
+    {
+     "vad": "Vid behov OTT och andningsexcursion",
+     "varfor": "Stel bröstrygg bidrar"
+    },
+    {
+     "vad": "Patientens besvärsrörelse",
+     "varfor": "Utvärderingsmått och retest"
+    }
+   ]
+  },
+  {
+   "steg": "Screening nacke och bröstrygg",
+   "kalla": "8.-Axel-skuldra.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Aktiv rörlighet nacke och bröstrygg: rotation, lateralflexion, flexion, extension. Diffa led/muskel/nerv",
+     "varfor": "Utesluta att nacke eller bröstrygg ger axelsmärtan"
+    },
+    {
+     "vad": "Foraminal försnävning: extension, lateralflexion, liten snävning snett bak",
+     "varfor": "Armsymtom → rot"
+    },
+    {
+     "vad": "Generellt test plexus brachialis sittande, lätta via huvudet, palpera plexus ovan clavikeln",
+     "varfor": "Reproduceras symtomen = irritabilitet"
+    },
+    {
+     "vad": "N. suprascapularis: stabilisera thorax framifrån, dra humerus ventralt",
+     "varfor": "Obehag över scapula = pos. Svag supra/infra med normal C5 → denna nerv"
+    },
+    {
+     "vad": "ULTT enligt Shacklock: n. medianus 1 och 2, n. radialis, n. ulnaris",
+     "varfor": "Neurogen komponent vid utstrålning"
+    },
+    {
+     "vad": "Myotom, sensibilitet och reflexer C4–T1 (utöver lathunden)",
+     "varfor": "Svag eller bortfall i rotmönster → nacke"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv och passiv rörlighet",
+   "kalla": "8.-Axel-skuldra.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Ryggliggande med böjda knän: abduktion 180°, adduktion 70° (mäts ej), flexion 180°, extension 60°",
+     "varfor": "Looks easy/feels easy. Aktiv smärtsam men passiv full = sena/kuff"
+    },
+    {
+     "vad": "Inåtrotation 70°, utåtrotation 90°: stabilisera caput, börja i 90°",
+     "varfor": "Nedsatt i kapsulärt mönster UR > abd > IR > flex = frozen shoulder/artros"
+    },
+    {
+     "vad": "Höger mot vänster med goniometer",
+     "varfor": "Utgångsvärde och sidskillnad"
+    },
+    {
+     "vad": "IR i 90° abd jämför sidorna (utöver lathunden)",
+     "varfor": "GIRD = IR nedsatt > 20–25°"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstest",
+   "kalla": "8.-Axel-skuldra.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "GH-led glid caput ventralt/dorsalt sittande, arm på kudde i knät (fig 33, 35, 36)",
+     "varfor": "Segt dorsalt = caput ventralt/GIRD. Elastiskt ventralt = laxitet"
+    },
+    {
+     "vad": "GH-led traktion i frontalplan (fig 28a)",
+     "varfor": "Smärta/nedsatt ledspel"
+    },
+    {
+     "vad": "AC-led glidning sittande: stabilisera acromion, glid clavikeln ventralt/dorsalt (fig 40a)",
+     "varfor": "AC-fynd"
+    },
+    {
+     "vad": "AC-led och SC-led traktion (fig 39a + 39c)",
+     "varfor": "AC/SC-fynd"
+    },
+    {
+     "vad": "Scapula/thorakala förbindelsen sidliggande (fig 42)",
+     "varfor": "Scapulans rörlighet"
+    }
+   ]
+  },
+  {
+   "steg": "Avlastning/provokation enligt Gloeck",
+   "kalla": "8.-Axel-skuldra.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "AC-led i add in i smärta, traktion via clavikel eller acromion",
+     "varfor": "Smärtan minskar = AC-led"
+    }
+   ]
+  },
+  {
+   "steg": "Test av grovkraft",
+   "kalla": "8.-Axel-skuldra.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Skulderhöjning (trapezius, levator scapulae) och protraktion (serratus anterior)",
+     "varfor": "Svag scapulakontroll bakom dyskinesi"
+    },
+    {
+     "vad": "Abduktion C5: 0° supraspinatus, 20° deltoideus",
+     "varfor": "Smärta + kraft kvar = tendinopati. Tydlig svaghet = ruptur eller nerv"
+    },
+    {
+     "vad": "Adduktion (pec major), flexion (deltoideus, biceps), extension (deltoideus, lat dorsi)",
+     "varfor": "Sidskillnad i kraft"
+    },
+    {
+     "vad": "IR (subscapularis), UR (infraspinatus, teres minor)",
+     "varfor": "Kuffens kraft"
+    },
+    {
+     "vad": "Armbågsflexion C5–C6 (biceps, brachioradialis, brachialis), armbågsextension C7 (triceps)",
+     "varfor": "Rotmönster"
+    },
+    {
+     "vad": "Övre trapezius, mellersta och nedre trapezius (T- och Y-lyft magliggande)",
+     "varfor": "Rhomboideer och lat dorsi tar ofta över"
+    },
+    {
+     "vad": "Subscapularis: bellypress ryggliggande. Infraspinatus: isometrisk UR magliggande i 90° abd",
+     "varfor": "Rhomboideer och handledsextensorer tar ofta över"
+    },
+    {
+     "vad": "KC-test: aktiv IR 60°, UR 45°, abd 90° utan att caput glider fram eller scapula rör sig (utöver lathunden)",
+     "varfor": "Nedsatt motorisk kontroll"
+    }
+   ]
+  },
+  {
+   "steg": "Test av töjbarhet",
+   "kalla": "8.-Axel-skuldra.pdf s. 4",
+   "punkter": [
+    {
+     "vad": "Sittande: övre trapezius, levator scapulae, supraspinatus (fixera scapula, hand i rygg)",
+     "varfor": "Styva muskler förklarar scapula- och caputläge"
+    },
+    {
+     "vad": "Ryggliggande: infraspinatus (IR 60°), pec major (50°, 90°, 180° abd), pec minor, lat dorsi, teres major (fixera scapula), teres minor, subscapularis (UR 60°)",
+     "varfor": "Styva muskler förklarar scapula- och caputläge"
+    },
+    {
+     "vad": "Sidliggande: biceps brachii (ext, pronation, sträck armbågen)",
+     "varfor": "Stram biceps → anterior tilt"
+    }
+   ]
+  },
+  {
+   "steg": "Specifika test",
+   "kalla": "8.-Axel-skuldra.pdf s. 5",
+   "punkter": [
+    {
+     "vad": "Subakromiellt smärtsyndrom: Hawkins (3 lägen), Neer, painful arc, Jobe/empty can, isometrisk UR",
+     "varfor": "3 av 5 positiva = subakromiellt smärtsyndrom"
+    },
+    {
+     "vad": "Bursa subacromialis: isometrisk triceps och kompression i humerus längsriktning",
+     "varfor": "Smärta = bursa"
+    },
+    {
+     "vad": "Beighton score vid misstänkt hypermobilitet",
+     "varfor": "7–9 av 9 = hypermobilitet (EDS?)"
+    },
+    {
+     "vad": "Apprehension och relocation",
+     "varfor": "Rädsla i 90° abd + UR som minskar vid dorsalt tryck = främre instabilitet"
+    },
+    {
+     "vad": "Sulcus sign i neutral och UR, ledtest anteriort/posteriort",
+     "varfor": "Inferior laxitet. Ökad glidning = laxitet"
+    },
+    {
+     "vad": "SLAP: biceps load test I (90° abd) och II (120° abd)",
+     "varfor": "Smärta = SLAP"
+    },
+    {
+     "vad": "Jerk test (90° flex + IR, tryck armbågen bakåt)",
+     "varfor": "Smärta = bakre labrum/bakre instabilitet"
+    },
+    {
+     "vad": "Corvette sign: biceps caput longum i outer range",
+     "varfor": "Igenkännande smärta = långa bicepssenan"
+    },
+    {
+     "vad": "Drop arm (utöver lathunden)",
+     "varfor": "Armen faller vid ca 90° = supraspinatusruptur"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "8.-Axel-skuldra.pdf s. 5 (landmärken ur kursdokumentet)",
+   "punkter": [
+    {
+     "vad": "Spina scapulae, fossa supraspinata, acromion (dorsalt, lateralt, ventralt), viken, AC-led, clavikel, SC-led",
+     "varfor": "Lokal ömhet"
+    },
+    {
+     "vad": "Proc. coracoideus, tuberculum majus och minus, sulcus intertubercularis",
+     "varfor": "Supraspinatusfästet på tuberculum majus (arm i ext + IR). Öm biceps i sulcus"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Subakromiellt smärtsyndrom (SAPS)/supraspinatustendinopati",
+   "kanns_igen_pa": [
+    "Medelålder och äldre",
+    "Smygande debut efter mycket arbete över axelhöjd (målare, snickare)",
+    "Smärta lateralt överarm mot deltoideusfästet, inte nedanför armbågen",
+    "Ont mitt i lyftet, svårt med jacka och bakficka",
+    "Nattvärk på onda sidan",
+    "Ingen nacksmärta eller domning"
+   ],
+   "struktur": "Supraspinatussenan (tendinopati), ev. bursa subacromialis. Externt impingement under acromion och lig. coracoacromiale. Kuffen centrerar inte caput som glider kranialt vid abd",
+   "smarttyp": "Nociceptiv mekanisk, ev. inflammatoriskt inslag (nattvärk), eftersom smärtan är lokal vid specifik belastning (båge 60–120°), lugn i vila och går att provocera och avlasta. Inte neuropatisk: inga pirr, inte nedanför armbågen",
+   "patokin": "Oftast kinesiopatologi eftersom scapula inte uppåtroterar (nedåtroterad, sänkt, anterior tilt), tidig scapulaelevation och rytmen inte är 2:1. Patokinesiologi om primärt strukturellt (degenerativ kuff, AC-artros med osteofyter)",
+   "bidragande_leta_efter": [
+    "Händer över axelhöjd > 1 h/dag, repetitivt > 2 h/dag",
+    "Ökad mängd arbete över axelhöjd",
+    "Kyfos, protraherade axlar, stel bröstrygg",
+    "Ålder > 50",
+    "Svag kuff, nedre trapezius, serratus",
+    "Stram bakre axel, kort pec minor"
+   ],
+   "diff": [
+    {
+     "diagnos": "Kuffruptur",
+     "skiljer_sig": "Tydlig svaghet, trauma, 60+",
+     "diffa_bort_med": "Drop arm, isometrisk kraft abd/UR. Svag → ultraljud"
+    },
+    {
+     "diagnos": "Bursit",
+     "skiljer_sig": "Liknande bild",
+     "diffa_bort_med": "Isometrisk triceps och kompression i humerus längsriktning"
+    },
+    {
+     "diagnos": "AC-led",
+     "skiljer_sig": "Lokal ömhet AC, båge 170–180°",
+     "diffa_bort_med": "Cross body, Gloeck: smärta kvar vid uppåtrotation, Gloeck AC"
+    },
+    {
+     "diagnos": "Cervikal C5–C6",
+     "skiljer_sig": "Ont nedanför armbågen, pirr",
+     "diffa_bort_med": "Foramenförsnävning, neurologi C4–T1"
+    },
+    {
+     "diagnos": "Frozen shoulder/GH-artros",
+     "skiljer_sig": "Passiv ROM nedsatt",
+     "diffa_bort_med": "Passiv ROM i kapsulärt mönster. Vid SAPS passiv UR full"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Scapulaläge, atrofi",
+     "positivt_betyder": "Nedåtroterad/sänkt/tilt = kinesiopatologi"
+    },
+    {
+     "steg": "Inspektion i rörelse och funktionella test",
+     "test": "Rytm, dyskinesi, korrigera scapula",
+     "positivt_betyder": "Mindre ont vid korrigering = funktionellt"
+    },
+    {
+     "steg": "Inspektion i rörelse och funktionella test",
+     "test": "Gloeck avlastning",
+     "positivt_betyder": "Smärtan minskar = GH/subakromiellt"
+    },
+    {
+     "steg": "Screening nacke och bröstrygg",
+     "test": "Nackscreening, C4–T1",
+     "positivt_betyder": "Utesluta nacke"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "Passiv UR och abd",
+     "positivt_betyder": "Full = inte frozen"
+    },
+    {
+     "steg": "Test av grovkraft",
+     "test": "Isometrisk kraft, nedre trapezius, serratus, pec minor-längd",
+     "positivt_betyder": "Smärta + kraft kvar = tendinopati. Svag scapulakontroll → träning"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Hawkins, Neer, empty/full can, painful arc, isometrisk UR",
+     "positivt_betyder": "3 av 5 = SAPS"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information + belastningsanpassning",
+     "motivering": "Överbelastad sena",
+     "dos": "Färre lyft över axelhöjd en period",
+     "ki": ""
+    },
+    {
+     "atgard": "Träning först: kuff (slurp → UR sidliggande/band)",
+     "motivering": "Caput glider fram, smärtsam UR. Träning är förstahandsval",
+     "dos": "Låg intensitet, hög frekvens, obehag < 5/10, ca 12 v",
+     "ki": "Tydlig svaghet → ultraljud före tung belastning"
+    },
+    {
+     "atgard": "Nedre trapezius och serratus",
+     "motivering": "Dyskinesi, svag i krafttest",
+     "dos": "Rekrytering 10 x 10 s (vila 3 s) → styrka 3 x 12–20",
+     "ki": ""
+    },
+    {
+     "atgard": "Caput kaudalt grad III (fig 30, 32)",
+     "motivering": "Bara vid ledfynd: segt kaudalt glid",
+     "dos": "10–15 s x 8–10, totalt 5–10 min, retest",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet, hårt endfeel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma"
+    },
+    {
+     "atgard": "Traktion GH grad I–II i viloläge (fig 28)",
+     "motivering": "Irritabel GH-led",
+     "dos": "Smärtfritt",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Rotatorkuffruptur (degenerativ eller traumatisk)",
+   "kanns_igen_pa": [
+    "60+",
+    "Fall på axeln eller lång degeneration",
+    "Plötsligt svårt att lyfta eller hålla upp armen",
+    "Tydlig svaghet abd/UR",
+    "Atrofi under spina",
+    "Nattvärk"
+   ],
+   "struktur": "Supraspinatussenan vanligast (även infraspinatus, subscapularis). Partiell eller total. Vid 60 år ca 50 % partiell. Storlek korrelerar inte med symtom",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är lokal vid lyft. Akut trauma: inflammatoriskt inslag. Inte neuropatisk: känsel och reflexer normala",
+   "patokin": "Patokinesiologi eftersom senan inte håller: kan inte lyfta/hålla armen, skuldran dras upp, caput glider kranialt. Bakom degenerativ ruptur ligger ofta år av kinesiopatologi",
+   "bidragande_leta_efter": [
+    "Ålder > 60",
+    "Fall på axel/arm",
+    "Känd degenerativ kuffskada",
+    "År av tungt arbete över axelhöjd",
+    "Tidigare SAPS",
+    "GIRD"
+   ],
+   "diff": [
+    {
+     "diagnos": "SAPS/tendinopati",
+     "skiljer_sig": "Smärta men kraft kvar",
+     "diffa_bort_med": "Drop arm negativ, kraft kvar"
+    },
+    {
+     "diagnos": "Fraktur tuberculum majus/prox. humerus",
+     "skiljer_sig": "Fall, svullnad, blåmärke, rör inte alls",
+     "diffa_bort_med": "Röntgen"
+    },
+    {
+     "diagnos": "C5-radikulopati",
+     "skiljer_sig": "C5-dermatom, nacken provocerar",
+     "diffa_bort_med": "Neurologi, bicepsreflex, foramenförsnävning"
+    },
+    {
+     "diagnos": "N. suprascapularis",
+     "skiljer_sig": "Svag supra + infra, atrofi, C5 i övrigt u.a.",
+     "diffa_bort_med": "Nervtest suprascapularis"
+    },
+    {
+     "diagnos": "N. axillaris",
+     "skiljer_sig": "Svag deltoideus, känselbortfall över deltoideus",
+     "diffa_bort_med": "Sensibilitet, deltoideuskraft"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Atrofi fossa supra/infraspinata",
+     "positivt_betyder": "Gammal skada"
+    },
+    {
+     "steg": "Screening nacke och bröstrygg",
+     "test": "C5, n. suprascapularis, n. axillaris",
+     "positivt_betyder": "Nervorsak till svagheten"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "Aktiv vs passiv ROM",
+     "positivt_betyder": "Aktiv svag, passiv full = sena"
+    },
+    {
+     "steg": "Test av grovkraft",
+     "test": "Isometrisk abd, UR, bellypress/lift off",
+     "positivt_betyder": "Tydlig svaghet = ruptur"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Drop arm",
+     "positivt_betyder": "Armen faller vid ca 90° = supraspinatusruptur"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Remiss läkare + ultraljud vid tydlig svaghet efter trauma",
+     "motivering": "Bild och klinik ska stämma",
+     "dos": "",
+     "ki": "Fraktur ej utesluten → ingen ledbehandling"
+    },
+    {
+     "atgard": "Partiell/degenerativ: som SAPS men lättare belastning i början",
+     "motivering": "Svag sena",
+     "dos": "Isometriskt före dynamiskt",
+     "ki": "Ingen tung belastning före bedömning"
+    },
+    {
+     "atgard": "Slurp + kvarvarande kuff, deltoideus, serratus, nedre trapezius",
+     "motivering": "Centrera caput trots svag sena",
+     "dos": "Rekrytering 10 x 10 s → styrka",
+     "ki": ""
+    },
+    {
+     "atgard": "Traktion GH grad I–II i viloläge (fig 28)",
+     "motivering": "Bara vid smärtsam GH-led",
+     "dos": "",
+     "ki": "Osteoporos (äldre). Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet, hårt endfeel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma"
+    }
+   ]
+  },
+  {
+   "namn": "Frozen shoulder (adhesiv kapsulit)",
+   "kanns_igen_pa": [
+    "Kvinna 40–60 år",
+    "Diabetes eller hypotyreos",
+    "Först smärta, sedan snabbt ökande stelhet under månader",
+    "Nattvärk, kan inte ligga på sidan",
+    "Svårt med bakfickan",
+    "Inget trauma"
+   ],
+   "struktur": "GH-ledskapseln: fibros och kontraktur. Röntgen normal",
+   "smarttyp": "Smärtsam fas: nociceptiv inflammatorisk eftersom vilovärk och nattvärk. Stel fas: nociceptiv mekanisk eftersom ont i ytterläge",
+   "patokin": "Patokinesiologi eftersom kapseln ger nedsatt aktiv och passiv ROM i kapsulärt mönster UR > abd > IR. Kompenserar med tidig scapulaelevation",
+   "bidragande_leta_efter": [
+    "Kvinna 40–60",
+    "Diabetes",
+    "Hypotyreos",
+    "Fas och duration",
+    "Arbete som kräver armen"
+   ],
+   "diff": [
+    {
+     "diagnos": "GH-artros",
+     "skiljer_sig": "> 60 år, krepitationer, hårt endfeel",
+     "diffa_bort_med": "Röntgen: smal ledspalt/osteofyter (frozen: normal)"
+    },
+    {
+     "diagnos": "SAPS/tendinopati",
+     "skiljer_sig": "Passiv ROM full, painful arc",
+     "diffa_bort_med": "Passiv UR bevarad talar emot frozen"
+    },
+    {
+     "diagnos": "Kuffruptur",
+     "skiljer_sig": "Svag men passiv ROM full",
+     "diffa_bort_med": "Passiv ROM, isometrisk kraft"
+    },
+    {
+     "diagnos": "Kalkaxel",
+     "skiljer_sig": "Snabb svår debut",
+     "diffa_bort_med": "Röntgen kalk"
+    },
+    {
+     "diagnos": "Malignitet/refererad smärta",
+     "skiljer_sig": "Värk oberoende av rörelse, viktnedgång",
+     "diffa_bort_med": "Anamnes → läkare"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Anamnes",
+     "test": "Fas, duration, diabetes, sömn",
+     "positivt_betyder": "Fas styr behandlingen"
+    },
+    {
+     "steg": "Inspektion i rörelse och funktionella test",
+     "test": "GH med fixerad scapula",
+     "positivt_betyder": "Nedsatt GH-rörlighet"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "Aktiv ROM med goniometer",
+     "positivt_betyder": "Nedsatt i flera riktningar"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "Passiv ROM, friska sidan först",
+     "positivt_betyder": "Kapsulärt mönster UR > abd > IR, tidigt fast endfeel"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Traktion, kaudalt och dorsalt glid",
+     "positivt_betyder": "Nedsatt = behandlingsriktning"
+    },
+    {
+     "steg": "Test av grovkraft",
+     "test": "Isometrisk kraft",
+     "positivt_betyder": "Kraft kvar skiljer från ruptur"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information om förloppet",
+     "motivering": "Långt förlopp, oro",
+     "dos": "Förlopp 2–3 år. Överväg tidigt byte av arbetsuppgifter",
+     "ki": ""
+    },
+    {
+     "atgard": "Smärtsam fas: traktion GH grad I–II i viloläge (fig 28), smärtfri rörlighet, håll scapula, nacke och bröstrygg igång",
+     "motivering": "Irritabel led",
+     "dos": "Smärtfritt",
+     "ki": "Ingen grad III i smärtsam fas (ledinflammation, ökad smärta)"
+    },
+    {
+     "atgard": "Stel fas: caput kaudalt nära ytterläge (fig 32), traktion nära ytterläge (fig 29a), caput dorsalt (fig 36)",
+     "motivering": "Nedsatt ledspel + kapsulärt mönster",
+     "dos": "Grad III, 10–15 s x 8–10, retest",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet, hårt endfeel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma"
+    },
+    {
+     "atgard": "MWM UR/IR",
+     "motivering": "Nedsatt rotation",
+     "dos": "Smärtfritt",
+     "ki": ""
+    },
+    {
+     "atgard": "Kortison i GH-leden (läkare)",
+     "motivering": "Bättre än sjukgymnastik upp till 1 år men kortvarigt",
+     "dos": "",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Caput ventralt med smärta i biceps caput longum (Johan-fallet)",
+   "kanns_igen_pa": [
+    "Tränande 30–45 år (crossfit, gym)",
+    "Ventral axelsmärta lite medialt",
+    "Ont vid armhävning och dips (humerus i extension under belastning)",
+    "Distinkt smärta som släpper när han går ur positionen",
+    "Inga domningar"
+   ],
+   "struktur": "Biceps caput longum-senan i sulcus intertubercularis. Töjs och kläms eftersom caput ligger ventralt (> 1/3 framför acromion). Sekundärt internt impingement",
+   "smarttyp": "Nociceptiv mekanisk ± inflammatorisk eftersom distinkt smärta i en position släpper direkt. Ömhet kvar efter provokation = ev. inflammation. Inte ischemisk: ont direkt",
+   "patokin": "Kinesiopatologi eftersom caput glider ventralt i stället för att rotera (KC IR < 60°) och scapula tiltar anteriort vid ext/IR",
+   "bidragande_leta_efter": [
+    "Mycket press, dips, armhävning",
+    "Bara stretchat bakre axel utan styrka",
+    "Hållning",
+    "Styv infraspinatus, teres major, subscapularis",
+    "Inhiberad subscapularis",
+    "Svag mellersta/nedre trapezius"
+   ],
+   "diff": [
+    {
+     "diagnos": "SAPS",
+     "skiljer_sig": "Lateral smärta",
+     "diffa_bort_med": "SAPS-kluster negativt"
+    },
+    {
+     "diagnos": "SLAP/labrum",
+     "skiljer_sig": "Djup smärta, klick",
+     "diffa_bort_med": "Biceps load I/II"
+    },
+    {
+     "diagnos": "AC-led",
+     "skiljer_sig": "Smärta ovanpå axeln",
+     "diffa_bort_med": "Palpation AC, Gloeck AC. Addsmärta som lättar vid UR → biceps"
+    },
+    {
+     "diagnos": "Främre instabilitet",
+     "skiljer_sig": "Litar inte på axeln",
+     "diffa_bort_med": "Apprehension/relocation"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Caputs position, scapula abducerad/tilt",
+     "positivt_betyder": "Caput > 1/3 framför acromion"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "GH dorsalt glid sittande",
+     "positivt_betyder": "Segt dorsalt = caput ventralt"
+    },
+    {
+     "steg": "Test av töjbarhet",
+     "test": "Längd infraspinatus, subscapularis, teres major. Kraft UR, bellypress, trapezius. KC-test IR",
+     "positivt_betyder": "Förklarar varför caput ligger ventralt"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "SAPS-kluster, Corvette, biceps load I/II",
+     "positivt_betyder": "Corvette pos. = biceps caput longum"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Bicepssenan i sulcus",
+     "positivt_betyder": "Öm sena"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "MWM caput dorsalt + IR",
+     "motivering": "Segt dorsalt ledspel + caput ventralt",
+     "dos": "x 10, även hemma",
+     "ki": "Ingen ventral glidning"
+    },
+    {
+     "atgard": "TrP subscapularis → aktivering inner range",
+     "motivering": "Svag bellypress",
+     "dos": "TrP 30–45 s, sedan 5 x 7 s",
+     "ki": ""
+    },
+    {
+     "atgard": "UR med band och slurp",
+     "motivering": "Smärtsam och svag UR",
+     "dos": "Smärtfritt i full ROM, 3 x kontroll, vitt/gult band",
+     "ki": ""
+    },
+    {
+     "atgard": "Nedre trapezius magligg, mellersta sittande",
+     "motivering": "Svag trapezius, anterior tilt",
+     "dos": "10 x 10 s",
+     "ki": ""
+    },
+    {
+     "atgard": "Armhävning mot box med slurp",
+     "motivering": "Patientens besvärsrörelse",
+     "dos": "Max med kontroll minus 2 (3 x 6), +1 rep/set, NRS 1 ok",
+     "ki": "Undvik dips och djup armhävning tills kontroll finns"
+    }
+   ]
+  },
+  {
+   "namn": "GH-instabilitet/hypermobilitet ± GIRD (kast- och överhandsidrott)",
+   "kanns_igen_pa": [
+    "Ung handbolls-, kast- eller simidrottare",
+    "Tidigare (sub)luxation",
+    "Litar inte på axeln",
+    "Obehag och rädsla i abd + UR (kastläge)",
+    "Smärta efter blockerat kast",
+    "Nedsatt IR hos kastare"
+   ],
+   "struktur": "Främre kapsel, lig. glenohumerale, labrum. GIRD: bakre kapsel och infraspinatus styva, främre kapsel elastisk",
+   "smarttyp": "Nociceptiv mekanisk eftersom obehag/smärta kommer i ytterläge och vid kast. Akut efter subluxation: inflammatoriskt (svullnad, NSAID lindrar)",
+   "patokin": "Traumatisk luxation → patokinesiologi (skadad kapsel/labrum). Förvärvad hypermobilitet/GIRD → kinesiopatologi (upprepade kast ger kapselobalans, caput glider ventralt i KC)",
+   "bidragande_leta_efter": [
+    "Kontaktsport, blockerat kast",
+    "Upprepade subluxationer",
+    "Generell hypermobilitet",
+    "Snabbt ökad träningsmängd, uttröttning",
+    "Svag UR/obalans UR–IR",
+    "Dålig uppvärmning, svag kinetisk kedja"
+   ],
+   "diff": [
+    {
+     "diagnos": "SLAP",
+     "skiljer_sig": "Djup smärta, klick vid kast",
+     "diffa_bort_med": "Biceps load I/II"
+    },
+    {
+     "diagnos": "Bakre instabilitet/labrum",
+     "skiljer_sig": "Smärta i add + IR",
+     "diffa_bort_med": "Jerk test"
+    },
+    {
+     "diagnos": "Sekundär SAPS",
+     "skiljer_sig": "Lateral smärta, båge",
+     "diffa_bort_med": "SAPS-kluster"
+    },
+    {
+     "diagnos": "Cervikal/plexus",
+     "skiljer_sig": "Utstrålning",
+     "diffa_bort_med": "Foramenförsnävning, ULTT, neurologi"
+    },
+    {
+     "diagnos": "N. axillaris efter luxation",
+     "skiljer_sig": "Svag deltoideus",
+     "diffa_bort_med": "Känsel över deltoideus, kraft"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Anamnes",
+     "test": "Litar du på axeln? Antal luxationer",
+     "positivt_betyder": "Instabilitet"
+    },
+    {
+     "steg": "Aktiv och passiv rörlighet",
+     "test": "IR ryggliggande hö/vä, total ROM",
+     "positivt_betyder": "GIRD = IR nedsatt > 20–25°"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "GH ventralt/dorsalt",
+     "positivt_betyder": "Elastiskt ventralt = laxitet, segt dorsalt = GIRD"
+    },
+    {
+     "steg": "Test av grovkraft",
+     "test": "KC-test IR/UR, kraft UR/IR, scapulamuskler",
+     "positivt_betyder": "Dålig caputkontroll"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Apprehension/relocation, sulcus, Beighton, biceps load, Jerk",
+     "positivt_betyder": "Typ av instabilitet"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "GIRD: töj dorsala strukturer (sleeper, cross body) + caput dorsalt grad III (fig 36)",
+     "motivering": "IR nedsatt > 20–25° + segt dorsalt",
+     "dos": "Grad III",
+     "ki": "Ingen grad III i instabil riktning, ingen ventral glidning"
+    },
+    {
+     "atgard": "Slurp ryggliggande → stående",
+     "motivering": "Dålig caputkontroll i KC",
+     "dos": "Stanna när caput glider fram, perfekta reps",
+     "ki": ""
+    },
+    {
+     "atgard": "Kuff level 1 → 4: slurp → sidliggande UR/IR → wall climb, facepull → plyometri",
+     "motivering": "Svag UR, krav i kast",
+     "dos": "Stegra mot kravprofilen",
+     "ki": ""
+    },
+    {
+     "atgard": "Scapula (serratus, trapezius) och kinetisk kedja",
+     "motivering": "Kast via ben och bål",
+     "dos": "Open → closed chain",
+     "ki": "Efter luxation: fraktur, nervskada → läkare"
+    }
+   ]
+  },
+  {
+   "namn": "AC-ledsbesvär (artros, distorsion, luxation)",
+   "kanns_igen_pa": [
+    "Fall rakt på axeln eller kontaktidrott",
+    "Äldre med smygande debut (artros)",
+    "Väl avgränsad smärta ovanpå axeln vid AC",
+    "Ont vid hand mot motsatt axel och i slutet av lyftet",
+    "Ev. steg vid AC"
+   ],
+   "struktur": "AC-leden: kapsel, lig. acromioclaviculare och coracoclaviculare (distorsion/luxation) eller ledbrosk (artros)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är lokal, väl avgränsad och kommer vid add och full elevation. Akut distorsion: inflammatoriskt inslag",
+   "patokin": "Patokinesiologi eftersom leden gör ont och patienten undviker full elevation och add. Sänkt scapula (kinesiopatologi) kan bidra",
+   "bidragande_leta_efter": [
+    "Fall på axeln",
+    "Kontaktidrott",
+    "Tungt arbete",
+    "Tidigare AC-skada",
+    "Sänkt scapula (förlängd övre trapezius)",
+    "Stel SC-led"
+   ],
+   "diff": [
+    {
+     "diagnos": "SAPS",
+     "skiljer_sig": "Smärta lateralt överarm, båge 60–120°",
+     "diffa_bort_med": "Gloeck: smärtan försvinner vid uppåtrotation = GH"
+    },
+    {
+     "diagnos": "Clavikelfraktur",
+     "skiljer_sig": "Trauma, felställning",
+     "diffa_bort_med": "Palpation → röntgen"
+    },
+    {
+     "diagnos": "SC-led",
+     "skiljer_sig": "Smärta medialt",
+     "diffa_bort_med": "Aktiv SC-rörelse, SC-ledspel"
+    },
+    {
+     "diagnos": "Cervikal C4",
+     "skiljer_sig": "Nacken provocerar",
+     "diffa_bort_med": "C4-dermatom, kraft övre trapezius"
+    },
+    {
+     "diagnos": "Kuffruptur efter fall",
+     "skiljer_sig": "Svaghet",
+     "diffa_bort_med": "Drop arm, kraft"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Steg/svullnad vid AC, sänkt scapula",
+     "positivt_betyder": "Luxation/distorsion"
+    },
+    {
+     "steg": "Inspektion i rörelse och funktionella test",
+     "test": "Painful arc",
+     "positivt_betyder": "170–180° = AC"
+    },
+    {
+     "steg": "Inspektion i rörelse och funktionella test",
+     "test": "Gloeck GH, hand mot motsatt axel",
+     "positivt_betyder": "Smärta kvar vid uppåtrotation = AC/SC"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Gloeck AC, AC-traktion, AC-glid, SC",
+     "positivt_betyder": "Traktion minskar smärtan = AC"
+    },
+    {
+     "steg": "Palpation",
+     "test": "AC-leden",
+     "positivt_betyder": "Lokal ömhet"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "AC-traktion (fig 39c)",
+     "motivering": "Gloeck AC pos. + nedsatt/smärtsamt ledspel",
+     "dos": "Grad I–II vid smärta, III vid segt ledspel. Retest direkt",
+     "ki": "Akut luxation/fraktur ej utesluten → läkare"
+    },
+    {
+     "atgard": "AC-glid (fig 40a)",
+     "motivering": "Segt glid",
+     "dos": "Behandla redan i undersökningen, retest",
+     "ki": "Instabil AC efter luxation"
+    },
+    {
+     "atgard": "Övre trapezius level 1 → 3: shrug inner range → wallslide med shrug → axelpress med shrug",
+     "motivering": "Sänkt scapula, övre trapezius stabiliserar AC",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "SC-led och bröstrygg om stela",
+     "motivering": "Bidrar till elevationen",
+     "dos": "",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet, hårt endfeel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "SAPS/supraspinatustendinopati",
+   "b": "Rotatorkuffruptur",
+   "skiljer": [
+    "Kraft: smärta men kraft kvar vs tydlig svaghet",
+    "Drop arm: negativt vs positivt",
+    "Ålder/trauma: smygande vs 60+ eller fall",
+    "Åtgärd: träning vs remiss ultraljud"
+   ]
+  },
+  {
+   "a": "SAPS",
+   "b": "Frozen shoulder",
+   "skiljer": [
+    "Passiv ROM: full vs nedsatt i kapsulärt mönster",
+    "Passiv UR: bevarad vs mest nedsatt",
+    "Patient: arbete över axelhöjd vs kvinna 40–60 med diabetes/hypotyreos"
+   ]
+  },
+  {
+   "a": "SAPS",
+   "b": "AC-led",
+   "skiljer": [
+    "Smärtbåge: 60–120° vs 170–180°",
+    "Plats: lateralt överarm vs ovanpå axeln",
+    "Gloeck: smärtan försvinner vid uppåtrotation vs smärta kvar",
+    "Test: SAPS-kluster vs cross body, Gloeck AC"
+   ]
+  },
+  {
+   "a": "Axelsmärta (SAPS)",
+   "b": "Cervikal radikulopati C5–C6",
+   "skiljer": [
+    "Utbredning: inte nedanför armbågen vs ned i armen",
+    "Pirr/domning: nej vs ja",
+    "Test: SAPS-kluster vs foramenförsnävning, neurologi, ULTT"
+   ]
+  },
+  {
+   "a": "Främre instabilitet",
+   "b": "GIRD",
+   "skiljer": [
+    "Fynd: apprehension/relocation pos. vs IR nedsatt > 20–25°",
+    "Ledspel: elastiskt ventralt vs segt dorsalt",
+    "GIRD gör inte ont i sig, ökar risken"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "myotom-c4",
+   "q": "Svag skulderelevation (övre trapezius). Vilken rot?",
+   "a": "C4.",
+   "varfor": "Ren axelsmärta med svag övre trapezius ska få dig att screena nacken.",
+   "las": "Övre trapezius är kursens myotom för C4. Testa den med motstånd mot skulderelevation och jämför sidorna. Svaghet här tillsammans med smärta ovanpå skuldran kan vara C4 och inte AC-leden. Därför ingår nackscreening och neurologi C4–T1 i varje axelundersökning.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Screening nacke/neurologi (Motorik C4–T1)"
+  },
+  {
+   "id": "myotom-c5",
+   "q": "Svag abduktion (supraspinatus och deltoideus). Vilken rot?",
+   "a": "C5.",
+   "varfor": "Svag abduktion kan vara C5, kuffruptur eller nerv, så du måste diffa.",
+   "las": "C5 försörjer supraspinatus, infraspinatus och deltoideus. Svag abduktion kan därför bero på rot, ruptur eller perifer nerv. Rot ger fler fynd: C5-dermatomet, nedsatt bicepsreflex och att nacken provocerar. Ruptur ger svaghet utan neurologi och ofta ett trauma eller hög ålder.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Motorik C4–T1; Pluggblad Skuldra.pdf, s. 1 Neurologi C4–T1"
+  },
+  {
+   "id": "myotom-c6",
+   "q": "Svag armbågsflexion (biceps). Vilken rot?",
+   "a": "C6.",
+   "varfor": "Biceps är kursens C6-muskel och kompletterar reflexen.",
+   "las": "Kursen anger biceps och handledens extensorer för C6. Svaghet här med domning i tumme och pekfinger pekar starkt på C6. Kontrollera också brachioradialisreflexen.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Motorik C4–T1"
+  },
+  {
+   "id": "myotom-c7",
+   "q": "Svag armbågsextension (triceps). Vilken rot?",
+   "a": "C7.",
+   "varfor": "Triceps och tricepsreflexen ger dig C7.",
+   "las": "Kursen anger triceps och handledens flexorer för C7. Svaghet här med domning i långfingret pekar på C7. Kontrollera tricepsreflexen. Jämför alltid sidorna.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Motorik C4–T1"
+  },
+  {
+   "id": "reflex-biceps",
+   "q": "Bicepsreflexen är nedsatt. Vilka rötter?",
+   "a": "C5 och C6.",
+   "varfor": "Reflexen är ett objektivt fynd som skiljer rot från axel.",
+   "las": "Bicepsreflexen går via C5 och C6. Patienten kan inte påverka en reflex, så den är ett säkert fynd. Brachioradialis testar C6 och triceps C7. Nedsatt reflex talar för rot, eftersom en sena i axeln inte påverkar reflexen.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Reflexer C4–T1"
+  },
+  {
+   "id": "reflex-triceps",
+   "q": "Tricepsreflexen är nedsatt. Vilken rot?",
+   "a": "C7.",
+   "varfor": "Hjälper dig skilja C7 från C6 när armen strålar.",
+   "las": "Tricepsreflexen går via C7 enligt kursen (Petty s. 291). Brachioradialis är C6. Har patienten armsmärta och du vet reflexerna kan du snabbt säga vilken rot det gäller. Tolka den tillsammans med myotom och dermatom.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Reflexer C4–T1"
+  },
+  {
+   "id": "dermatom-c4-c5",
+   "q": "Domning ovanpå skuldran respektive lateralt på överarmen. Vilka rötter?",
+   "a": "C4 ovanpå skuldran, C5 laterala överarmen.",
+   "varfor": "Axelsmärta som också domnar ska få dig att tänka nacke.",
+   "las": "C4 ger känsel ovanpå skuldran och C5 lateralt på överarmen. SAPS ger smärta på samma ställe som C5 men ingen domning. Domning är därför ett tecken på rot och inte sena. Testa känseln med lätt beröring och jämför sidorna.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Neurologi C4–T1 (dermatom)"
+  },
+  {
+   "id": "dermatom-c6",
+   "q": "Domning i tumme och pekfinger. Vilken rot?",
+   "a": "C6.",
+   "varfor": "Klassiskt fynd vid cervikalt diskbråck C6.",
+   "las": "C6-dermatomet går ut i dig I och II. C7 ger långfingret och C8 ring- och lillfinger. Domning i tumme och pekfinger med armsmärta pekar på C6. Fallgrop: att tolka det som en axel eller stenos utan att testa neurologin.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Neurologi C4–T1 (dermatom)"
+  },
+  {
+   "id": "axel-eller-nacke",
+   "q": "Axelsmärta som strålar nedanför armbågen med pirr. Vad tänker du?",
+   "a": "Cervikal rotpåverkan C5–C6.",
+   "varfor": "SAPS strålar aldrig nedanför armbågen, så det diffar bort axeln.",
+   "las": "Smärta från supraspinatus och bursan stannar lateralt på överarmen. Strålar det nedanför armbågen eller pirrar är nacken trolig. Testa foramenförsnävning och neurologi C4–T1. Plexus brachialis-testet kan också provocera.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS diff och förväxlingar"
+  },
+  {
+   "id": "suprascapularis-fynd",
+   "q": "Svag supra- och infraspinatus med atrofi men C5 är i övrigt utan anmärkning. Vad tänker du?",
+   "a": "N. suprascapularis.",
+   "varfor": "Svag muskel och normalt segment betyder perifer nerv.",
+   "las": "N. suprascapularis försörjer bara supra- och infraspinatus. Är just de svaga men övrig C5-neurologi normal pekar det på nerven. Rot skulle också ge deltoideus, dermatom och reflex. Testa nerven specifikt.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Perifera nerver"
+  },
+  {
+   "id": "suprascapularis-test",
+   "q": "Hur testar du n. suprascapularis?",
+   "a": "Stabilisera thorax framifrån, dra humerus ventralt. Obehag över scapula = positivt.",
+   "varfor": "Testet bekräftar nerven när muskelfynden pekar dit.",
+   "las": "När humerus dras ventralt sträcks nerven över scapula. Du stabiliserar thorax framifrån så att det inte blir en rotation av bålen. Positivt test är obehag över scapula. Jämför med andra sidan.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Perifera nerver"
+  },
+  {
+   "id": "axillaris",
+   "q": "Svag deltoideus och känselbortfall över deltoideus. Vilken nerv?",
+   "a": "N. axillaris.",
+   "varfor": "Tänk på den efter axelluxation.",
+   "las": "N. axillaris går runt collum chirurgicum och försörjer deltoideus och teres minor. Den ger känsel på en fläck över deltoideus. Nerven kan skadas vid luxation. Därför ska känseln över deltoideus kontrolleras efter en luxation och vid fynd skickas patienten till läkare.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Perifera nerver och s. 6 GH-instabilitet"
+  },
+  {
+   "id": "vingscapula",
+   "q": "Vingscapula. Vilken nerv?",
+   "a": "N. thoracicus longus (serratus anterior).",
+   "varfor": "Skiljer nervskada från ren svaghet i serratus.",
+   "las": "Serratus anterior håller scapulas mediala kant mot thorax. Faller den bort lossnar kanten och det syns som en vinge. Kursen säger att svag serratus, uträtad kyfos och skolios kan ge liknande bild. Är serratus helt borta är nerven trolig.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Perifera nerver; S0095H Skuldra US och beh VT26_final rev, s. 2 Positionsförändringar"
+  },
+  {
+   "id": "plexustest",
+   "q": "Hur gör du det generella plexus brachialis-testet sittande?",
+   "a": "Supinera och dorsalextendera handleden, rotera huvudet mot, latflex från, extendera armbågen sist.",
+   "varfor": "Testet provocerar nerv när du misstänker nacke eller plexus.",
+   "las": "Varje steg sträcker plexus lite mer. Armbågen extenderas sist eftersom den ger mest spänning. Reproduceras patientens symtom lättar du via huvudet och palperar plexus ovanför clavikeln. Reproduceras fynden är plexus irriterat.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Screening nacke/neurologi"
+  },
+  {
+   "id": "gh-vilolage",
+   "q": "Var ligger GH-ledens viloläge?",
+   "a": "55° abduktion i scapulaplanet, 30° horisontell add, lätt UR.",
+   "varfor": "Där gör du traktion grad I–II och glid för smärtlindring.",
+   "las": "I viloläget är kapseln som mest slapp. Där testar du ledspel och ger traktion grad I–II när leden är irriterad (fig 28). Patienten sitter med armen i 55° i scapulaplanet och lätt UR. Grad III för rörelseökning görs nära aktuellt ytterläge.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Behandling GH-led"
+  },
+  {
+   "id": "gh-cpp",
+   "q": "Vilket är GH-ledens CPP?",
+   "a": "Max abduktion och UR.",
+   "varfor": "I CPP är leden låst och ledspel ska inte testas där.",
+   "las": "I CPP är kapseln spänd och ledytorna passar bäst ihop. Leden ger inte efter för glid. Därför testar du ledspel i viloläget och inte i CPP. End-feel är fast.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Behandling GH-led"
+  },
+  {
+   "id": "gh-kapsel",
+   "q": "Passiv UR är mest nedsatt, sedan abd och IR. Vad tyder det på?",
+   "a": "Kapsulärt mönster: frozen shoulder eller GH-artros.",
+   "varfor": "Skiljer kapselproblem från SAPS där passiv ROM är full.",
+   "las": "GH-ledens kapselmönster är UR > abd > IR, minnesregel Utan Arbete Ingen Fritid. Ser du det i passiv ROM är hela kapseln påverkad. Vid SAPS är passiv ROM full. Det är det snabbaste sättet att diffa frozen shoulder från SAPS.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Behandling GH-led; Pluggblad Skuldra.pdf, s. 2 SAPS diff"
+  },
+  {
+   "id": "caput-konvex",
+   "q": "Varför glider du caput humeri åt motsatt håll mot rörelsen?",
+   "a": "Caput är konvext.",
+   "varfor": "Regeln avgör varje glidriktning i GH-leden.",
+   "las": "Caput är konvext och cavitas glenoidale konkav. En konvex yta rullar åt ett håll och glider åt det andra. När armen går upp i abduktion rullar caput uppåt och måste glida nedåt. Därför ger du caput kaudalt för ökad abduktion.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Konvex/konkav"
+  },
+  {
+   "id": "glid-abduktion",
+   "q": "Nedsatt abduktion och segt kaudalt ledspel. Vilket glid ger du?",
+   "a": "Caput kaudalt grad III (fig 30, 32).",
+   "varfor": "Ledbehandling motiveras av ledfyndet, inte av diagnosen.",
+   "las": "Abduktion kräver att caput glider kaudalt. Är det glidet segt får du ett ledfynd som motiverar behandling. Gör det i viloläge (fig 30) eller nära ytterläget med UR (fig 32). Retest abduktion efteråt.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Glidmobilisering; Pluggblad Skuldra.pdf, s. 1 Konvex/konkav"
+  },
+  {
+   "id": "glid-flexion",
+   "q": "Nedsatt flexion och IR. Vilket glid ger du?",
+   "a": "Caput dorsalt (fig 36).",
+   "varfor": "Samma regel: konvex caput glider motsatt.",
+   "las": "Vid flexion och IR rullar caput framåt och måste glida bakåt. Dorsalt glid används också vid GIRD där bakre kapseln är stel. Över ca 90° flexion görs glidet i humerus längsriktning. Gör retest efteråt.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Glidmobilisering (fig 36)"
+  },
+  {
+   "id": "glid-ventralt-forbjudet",
+   "q": "När får du inte glida caput ventralt?",
+   "a": "När caput redan ligger ventralt eller vid främre instabilitet.",
+   "varfor": "Fel glid kan förvärra instabilitet och biceps-smärta.",
+   "las": "Ventralt glid ökar extension och UR men står bara i kompendiet (fig 33–34), inte i US-dokumentet. Ligger caput redan mer än 1/3 framför acromion skulle det dra den ännu längre fram. Vid främre instabilitet ger du aldrig grad III i den instabila riktningen. Ventralt glid är därför förbjudet i Johan-fallet och vid instabilitet.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Konvex/konkav och s. 5 Johan-fallet"
+  },
+  {
+   "id": "ac-traktion",
+   "q": "AC-traktion: vad fixerar du och vad rör du?",
+   "a": "Fixera clavikeln, rör acromion.",
+   "varfor": "Du ska kunna visa tekniken med rätt grepp.",
+   "las": "I AC-leden är det acromion som förs bort från clavikeln. Clavikeln fixeras och acromion dras vinkelrätt mot ledytan. Pluggbladet rekommenderar ryggliggande med kil under scapula (fig 39c). Små leder svarar ofta direkt, så gör retest.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Traktion (fig 39c); Pluggblad Skuldra.pdf, s. 7 AC tekniker"
+  },
+  {
+   "id": "sc-traktion",
+   "q": "SC-traktion: vad fixerar du och vad rör du?",
+   "a": "Fixera sternum, rör clavikeln.",
+   "varfor": "SC-leden kan begränsa elevationen och ska behandlas om den är stel.",
+   "las": "I SC-leden är det clavikeln som rör sig mot sternum. Du fixerar sternum och mobiliserar via clavikeln. Kursen säger att du står på motsatt sida med patienten i ryggliggande nära dig. AC och SC står för ungefär 30° var av elevationen.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 6 Traktion (fig 39c); Pluggblad Skuldra.pdf, s. 1 Leder"
+  },
+  {
+   "id": "rom-flex-abd",
+   "q": "Normal aktiv flexion, extension och abduktion i skuldran?",
+   "a": "Flexion 180°, extension 60°, abduktion 180°.",
+   "varfor": "Normalvärdet behövs för att säga att rörligheten är nedsatt.",
+   "las": "Kursen anger flexion 180°, extension 60° och abduktion 180° för hela skuldran. Bara GH-leden står för mindre, t.ex. 120° flexion och abduktion. Resten kommer från scapula och nyckelbenslederna. Mät med goniometer och jämför sidorna.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Normalvärden"
+  },
+  {
+   "id": "rom-rotation",
+   "q": "Normal aktiv UR och IR i skuldran?",
+   "a": "UR 90°, IR 70°.",
+   "varfor": "Du behöver dem för att se kapselmönster och GIRD.",
+   "las": "Kursen anger UR 90° och IR 70°. UR är oftast först nedsatt vid frozen shoulder. IR är nedsatt vid GIRD hos kastare. Mät rotationerna i ryggliggande med 90° abduktion och håll skuldran mot britsen.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Normalvärden och s. 6 IR-mätning"
+  },
+  {
+   "id": "rytm",
+   "q": "Vad är normal humeroscapulär rytm?",
+   "a": "2:1. Scapula börjar efter ca 60° flex och 30° abd.",
+   "varfor": "Störd rytm är ett tecken på dyskinesi som kan ge SAPS.",
+   "las": "Armen rör sig ungefär dubbelt så mycket som scapula. Scapula ska börja rotera efter ca 60° flexion och 30° abduktion. Höjs scapula tidigt kompenserar patienten för en stel GH-led eller svag kuff. Det gör det trångt under acromion och bidrar till SAPS.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 2 Inspektion i rörelse (punkt e)"
+  },
+  {
+   "id": "scapula-lage",
+   "q": "Var ska scapula sitta i vila?",
+   "a": "Th2–Th7, spina vid Th3, 5–7 cm från columna, parallell.",
+   "varfor": "Referensen behövs för att säga att scapula står fel.",
+   "las": "Scapula ska ligga mellan Th2 och Th7 med mediala spina i höjd med Th3. Mediala kanten ska vara parallell med columna och 5–7 cm ut. Avvikelser säger något om vilka muskler som är korta eller långa. Använd käpp och referenspunkter.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 1 Skuldras position"
+  },
+  {
+   "id": "scapula-tilt-rot",
+   "q": "Normal anterior tilt och IR av scapula?",
+   "a": "Anterior tilt 15°, IR 30°.",
+   "varfor": "Mer tilt eller IR än så pekar på kort pec minor eller svag serratus.",
+   "las": "Scapula ligger normalt lite framåttiltad och inåtroterad längs thorax, det kallas scapulaplanet. Ökad anterior tilt kan bero på kort pec minor. Ökad IR kan bero på svag serratus anterior. Båda gör det trängre under acromion.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 1 Skuldras position och s. 2 Positionsförändringar"
+  },
+  {
+   "id": "acromion-hogst",
+   "q": "Vilket ska stå högst: acromion eller angulus superior?",
+   "a": "Acromion.",
+   "varfor": "Står acromion lägre är scapula nedåtroterad eller sänkt.",
+   "las": "Acromion ska stå högre än angulus superior. Står det lägre är scapula nedåtroterad eller sänkt. Det beror ofta på förlängd övre trapezius eller styv levator scapulae. Nedåtroterad scapula ger trängre utrymme vid lyft.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 1 Skuldras position och s. 2 Positionsförändringar"
+  },
+  {
+   "id": "scapula-sankt",
+   "q": "Scapula står sänkt. Vad beror det på?",
+   "a": "Förlängd övre trapezius.",
+   "varfor": "Sänkt scapula ökar stressen på GH och AC vid lyft.",
+   "las": "Övre trapezius håller upp skuldran och clavikeln. Är den förlängd sjunker scapula. Pec major och lat dorsi kan bidra genom att dra ned. Behandlingen är att träna övre trapezius, t.ex. shrug i inre bana.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 2 Positionsförändringar; Pluggblad Skuldra.pdf, s. 6 AC-led behandling"
+  },
+  {
+   "id": "scapula-anterior-tilt",
+   "q": "Scapula är tiltad anteriort. Vad beror det på?",
+   "a": "Styv pec minor, kort biceps eller coracobrachialis.",
+   "varfor": "Avgör om du ska töja framsidan eller träna nedre trapezius.",
+   "las": "Alla tre fäster på processus coracoideus och drar scapula framåt. Om biceps är kort flekteras armbågen när du rättar skuldran. Kursen säger också att nedsatt nedre trapezius kan se ut som anterior tilt. Då är behandlingen träning och inte töjning.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 2 Positionsförändringar"
+  },
+  {
+   "id": "levator",
+   "q": "Angulus superior står högt men inte acromion. Vad beror det på?",
+   "a": "Styv levator scapulae.",
+   "varfor": "Skiljer levator från övre trapezius.",
+   "las": "Levator scapulae fäster vid angulus superior och lyfter bara den delen. Övre trapezius lyfter acromion och laterala clavikeln. Står båda högt är det övre trapezius. Står bara angulus superior högt är det levator.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 2 Positionsförändringar"
+  },
+  {
+   "id": "caput-position",
+   "q": "Hur långt fram får caput humeri ligga i sagittalplanet?",
+   "a": "Max 1/3 framför acromion.",
+   "varfor": "Mer än så pekar mot caput ventralt och biceps-smärta.",
+   "las": "Caput ska ligga max 1/3 framför acromion. Ligger den längre fram belastas främre strukturer som biceps caput longum. Det ses ofta hos de som tränar mycket press och armhävning. Fyndet motiverar dorsalt glid och kuffträning.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Normalvärden och s. 4 Johan-fallet"
+  },
+  {
+   "id": "kc-test",
+   "q": "KC-test i skuldran: vad ska patienten klara aktivt?",
+   "a": "IR 60°, UR 45°, abd 90° utan att caput glider fram eller scapula rör sig.",
+   "varfor": "Visar om kuffen kan centrera caput.",
+   "las": "Kinetic control-testet tittar på kontroll och inte på kraft. Patienten ska rotera och abducera utan att caput glider fram eller scapula följer med. Klarar patienten det inte tränas slurp och kuff. Det används vid SAPS, instabilitet och Johan-fallet.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Normalvärden"
+  },
+  {
+   "id": "gloeck-avlastning",
+   "q": "Du uppåtroterar scapula och smärtan försvinner. Vilken led?",
+   "a": "GH-leden (subakromiellt).",
+   "varfor": "Gloeck skiljer GH från AC/SC.",
+   "las": "Patienten lyfter armen till smärta och du stabiliserar. Du tar tag om nedre scapulakanten och uppåtroterar scapula. Försvinner smärtan är GH-leden eller det subakromiella utrymmet orsaken. Är smärtan kvar är AC- eller SC-leden trolig.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 2 Provokationstest/avlastningstest (Gloeck)"
+  },
+  {
+   "id": "gloeck-ac",
+   "q": "Smärta vid horisontell add minskar vid traktion i AC. Vad tyder det på?",
+   "a": "AC-leden.",
+   "varfor": "Bekräftar AC innan du behandlar den.",
+   "las": "Patienten för armen i horisontell adduktion in i smärta. Du stabiliserar och ger traktion i AC via clavikeln eller acromion. Minskar smärtan är AC-leden orsaken. Det motiverar AC-traktion eller AC-glid.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 4 Gloeck AC-led"
+  },
+  {
+   "id": "smartbage",
+   "q": "Smärtbåge mellan 60 och 120°. Vad tyder det på?",
+   "a": "Subakromiellt (SAPS).",
+   "varfor": "Bågens läge skiljer SAPS från AC.",
+   "las": "Mellan 60 och 120° abduktion är utrymmet under acromion som trängst. Gör det ont där och sedan bättre ovanför talar det för SAPS. Smärta först vid 170–180° talar i stället för AC-leden. Painful arc är ett av de fem SAPS-testen.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS och s. 6 AC-led"
+  },
+  {
+   "id": "hand-motsatt-axel",
+   "q": "Det gör ont när patienten för handen mot motsatt axel. Tänk?",
+   "a": "AC-leden.",
+   "varfor": "Funktionellt test som pekar mot AC.",
+   "las": "Hand mot motsatt axel ger horisontell adduktion som komprimerar AC-leden. Cross body-testet bygger på samma rörelse. Ont ovanpå axeln vid AC talar för AC. Bekräfta med Gloeck AC och palpation.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 3 Funktionella test ADL; Pluggblad Skuldra.pdf, s. 6 AC-led"
+  },
+  {
+   "id": "saps-passiva",
+   "q": "Vilka är de två passiva SAPS-testen?",
+   "a": "Hawkins och Neer.",
+   "varfor": "Ingår i kursens kluster av fem test.",
+   "las": "Hawkins är passiv IR med armen i 90° flexion framför kroppen. Neer är passiv full flexion med IR och stabiliserad skuldra. Båda klämmer supraspinatus under acromion. De räknas ihop med de tre aktiva testen.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 4 Specifika test SAPS; Pluggblad Skuldra.pdf, s. 2 Tekniker"
+  },
+  {
+   "id": "saps-aktiva",
+   "q": "Vilka är de tre aktiva SAPS-testen?",
+   "a": "Empty/full can, painful arc, isometrisk UR.",
+   "varfor": "Ingår i kursens kluster av fem test.",
+   "las": "Empty och full can belastar supraspinatus. Painful arc visar smärta mellan 60 och 120°. Isometrisk UR belastar infraspinatus. Smärta men kraft kvar talar för tendinopati.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 4 Specifika test SAPS"
+  },
+  {
+   "id": "saps-3-av-5",
+   "q": "Hur många SAPS-test ska vara positiva?",
+   "a": "3 av 5.",
+   "varfor": "Ett ensamt positivt test räcker inte för diagnosen.",
+   "las": "Inget av testen är säkert ensamt. Kursen använder därför ett kluster av två passiva och tre aktiva test. Tre av fem positiva talar för SAPS. Säg på tentan att du gör hela klustret.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Normalvärden och s. 2 SAPS"
+  },
+  {
+   "id": "bursa-test",
+   "q": "Hur provocerar du bursa subacromialis?",
+   "a": "Isometrisk triceps och kompression i humerus längsriktning.",
+   "varfor": "Skiljer bursit från ren supraspinatustendinopati.",
+   "las": "När triceps spänns och när du trycker humerus uppåt i längsriktningen pressas caput mot acromion. Bursan mellan dem komprimeras då. Ont vid det talar för bursit. Bursit och tendinopati ger annars liknande bild.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 4 Bursa subacromiale"
+  },
+  {
+   "id": "biceps-load",
+   "q": "Vad testar biceps load I och II?",
+   "a": "SLAP-skada (I i 90° abd, II i 120° abd).",
+   "varfor": "Används när smärtan är djup och klickar.",
+   "las": "SLAP är en skada på övre labrum där biceps caput longum fäster. Biceps load belastar fästet genom att biceps spänns i abduktion och UR. Test I görs i 90° och test II i 120° abduktion. Djup smärta och klick vid kast talar för SLAP.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 5 SLAP skada"
+  },
+  {
+   "id": "jerk",
+   "q": "Vad testar jerk test?",
+   "a": "Bakre labrum och bakre instabilitet.",
+   "varfor": "Diffar bakre från främre instabilitet.",
+   "las": "Armen hålls i 90° abduktion och förs i horisontell adduktion och IR. Då pressas caput bakåt mot bakre labrum. Smärta eller ett ryck talar för bakre skada eller instabilitet. Främre instabilitet testas i stället med apprehension och relocation.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 5 Posterior labral tear"
+  },
+  {
+   "id": "apprehension",
+   "q": "Patienten blir rädd i abd och UR och det minskar när du trycker caput bakåt. Vad är det?",
+   "a": "Främre instabilitet (apprehension och relocation positiva).",
+   "varfor": "Visar instabilitet och förbjuder ventralt glid.",
+   "las": "Apprehension görs i 90° abduktion med passiv UR. Rädsla eller känsla av att axeln ska gå ur led är positivt. Relocation är att du trycker caput dorsalt och känslan minskar. Det bekräftar främre instabilitet.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 4 Hypermobilitet/instabilitet; Pluggblad Skuldra.pdf, s. 6 Tekniker"
+  },
+  {
+   "id": "beighton",
+   "q": "Vilken Beighton-poäng räknas som hypermobilitet enligt kursen?",
+   "a": "7–9 av 9.",
+   "varfor": "Generell hypermobilitet ändrar hur du tolkar ledspel och väljer behandling.",
+   "las": "Beighton görs vid misstanke om hypermobilitet. Max är 9 poäng och kursen anger 7–9 som hypermobil. Vid hypermobilitet ska du inte ge grad III i den instabila riktningen. Fokus blir i stället kontroll och styrka.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 5 Beighton"
+  },
+  {
+   "id": "gird-def",
+   "q": "När räknas nedsatt IR som GIRD?",
+   "a": "IR nedsatt mer än 20–25° jämfört med andra sidan.",
+   "varfor": "Vanligt fynd hos kastare som ökar skaderisken.",
+   "las": "GIRD betyder att IR har minskat hos en kastare och att total ROM har minskat. Bakre kapseln och infraspinatus är stela. Mät i ryggliggande med 90° abduktion och skuldran fixerad. Är bara rörelsen förskjuten mot UR med samma total ROM är det anpassning och inte GIRD.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Normalvärden och s. 5 GH-instabilitet"
+  },
+  {
+   "id": "gird-ont",
+   "q": "Gör GIRD ont?",
+   "a": "Nej, men det ökar risken för skada.",
+   "varfor": "En vanlig fallgrop på tentan.",
+   "las": "GIRD är ett rörlighetsfynd, inte en smärtdiagnos. Det ökar risken för internt impingement och skador. Pluggbladet säger uttryckligen att man aldrig ska säga att GIRD gör ont. Behandlingen är att töja bakre strukturer och glida caput dorsalt.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 5 GH-instabilitet och s. 7 Vanliga fallgropar"
+  },
+  {
+   "id": "drop-arm",
+   "q": "Armen faller okontrollerat vid ca 90° när patienten sänker den. Vad tyder det på?",
+   "a": "Supraspinatusruptur.",
+   "varfor": "Skiljer ruptur från tendinopati.",
+   "las": "Du för armen till full abduktion och patienten sänker långsamt. Vid ruptur klarar supraspinatus inte att bromsa runt 90°. Drop arm är specifikt för ruptur. Positivt test betyder remiss till ultraljud.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 3 Rotatorkuffruptur"
+  },
+  {
+   "id": "bellypress",
+   "q": "Vilken muskel testar bellypress och lift off?",
+   "a": "Subscapularis.",
+   "varfor": "Den kuffmuskel som är lättast att missa.",
+   "las": "Vid bellypress pressar patienten handen mot magen med armbågen framåt. Svaghet eller att armbågen faller bak betyder svag subscapularis. Lift off gör samma sak bakom ryggen. Subscapularis är också inhiberad i Johan-fallet.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 3 Rotatorkuffruptur tekniker"
+  },
+  {
+   "id": "smarta-eller-svag",
+   "q": "Isometrisk abduktion gör ont men kraften är kvar. Vad tyder det på?",
+   "a": "Tendinopati, inte ruptur.",
+   "varfor": "Avgör om patienten ska tränas eller remitteras.",
+   "las": "En tendinopati gör ont men senan håller, så kraften finns kvar. En ruptur eller nervskada ger tydlig svaghet. Tydlig svaghet ska remitteras till ultraljud innan tung belastning. Smärta med kraft kvar tränas.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS undersökning och s. 7 Vanliga fallgropar"
+  },
+  {
+   "id": "kuff-50",
+   "q": "Hur många 60-åringar har en partiell kuffruptur?",
+   "a": "Ca 50 %.",
+   "varfor": "Ett fynd på bild betyder inte att det är orsaken.",
+   "las": "Partiella rupturer är vanliga med stigande ålder även hos de utan besvär. Vid 80 år har ca hälften en total ruptur. Rupturens storlek hänger inte ihop med symtomen. Därför ska du behandla patientens fynd och inte bilden.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 Rotatorkuffruptur struktur"
+  },
+  {
+   "id": "passiv-ur-bevarad",
+   "q": "Patienten har ont vid lyft men passiv UR är full. Vad kan du utesluta?",
+   "a": "Frozen shoulder.",
+   "varfor": "Snabbaste diffen mellan SAPS och frozen shoulder.",
+   "las": "Vid frozen shoulder är UR den rörelse som först och mest blir nedsatt, även passivt. Är passiv UR full talar det emot frozen. Vid SAPS och kuffruptur är passiv ROM full. Det är ett av pluggbladets viktigaste fallgropsfynd.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS undersökning och s. 7 Vanliga fallgropar"
+  },
+  {
+   "id": "langd-infra-subscap",
+   "q": "Normal längd för infraspinatus och subscapularis?",
+   "a": "Infraspinatus 60° IR, subscapularis 60° UR.",
+   "varfor": "Kort infraspinatus bidrar till GIRD och caput ventralt.",
+   "las": "Infraspinatus testas med IR och ska tillåta ca 60°. Subscapularis testas med UR i GH-leden och ska tillåta 60°. Kort infraspinatus begränsar IR och kan trycka caput framåt. I Johan-fallet var både infraspinatus och subscapularis styva.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 5 Muskeltester; Pluggblad Skuldra.pdf, s. 1 Normalvärden"
+  },
+  {
+   "id": "langd-lat-teres",
+   "q": "Normal längd för lat dorsi och teres major?",
+   "a": "Lat dorsi 180°, teres major 120° med fixerad scapula.",
+   "varfor": "Korta muskler här begränsar flexionen.",
+   "las": "Lat dorsi testas i flexion och ska tillåta 180° i GH-leden. Teres major testas med fixerad scapula och ska tillåta 120°. Genom att fixera scapula skiljer du teres major från lat dorsi. Korta muskler här kan bidra till sänkt scapula och nedsatt flexion.",
+   "kalla": "S0095H Skuldra US och beh VT26_final rev, s. 5 Muskeltester"
+  },
+  {
+   "id": "kaltenborn-grader",
+   "q": "Vad är skillnaden mellan Kaltenborn grad I–II och grad III?",
+   "a": "I–II i viloläget för smärta, III nära ytterläget för rörlighet.",
+   "varfor": "Valet av grad måste motiveras av fynden.",
+   "las": "Grad I är en liten avlastning och grad II tar upp slacket i viloläget. De används för smärtlindring när leden är irriterad. Grad III görs nära aktuellt ytterläge och backa ca 1 mm. Den ökar rörligheten när ledspelet är segt.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Kaltenborn"
+  },
+  {
+   "id": "kaltenborn-dos",
+   "q": "Kaltenborn-dos i skuldran?",
+   "a": "10–15 s x 8–10, totalt 5–10 min, retest.",
+   "varfor": "Dos ska alltid finnas med i behandlingssvaret.",
+   "las": "Varje drag hålls 10–15 s och upprepas 8–10 gånger. Totalt blir det 5–10 minuter. Gör alltid retest av den rörelse som var nedsatt. Lärarna betonar att det ska vara smärtfritt.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Kaltenborn"
+  },
+  {
+   "id": "ki-grad3",
+   "q": "Nämn fyra KI mot grad III.",
+   "a": "Ledinflammation, hypermobilitet, hårt end-feel, osteoporos.",
+   "varfor": "KI ska alltid nämnas när du föreslår ledbehandling.",
+   "las": "Ledinflammation och ökad smärta eller spasm gör att leden inte tål sträckning. Hypermobilitet betyder att du inte ska öka rörligheten mer. Hårt end-feel betyder att sträckning inte hjälper. Allmänna KI är osteoporos, kärlsjukdom, blödarsjuka, hudåkomma och att patienten inte vill.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Kaltenborn (KI grad III)"
+  },
+  {
+   "id": "saps-forstahand",
+   "q": "Vad är förstahandsbehandlingen vid SAPS?",
+   "a": "Specifik träning med låg intensitet och hög frekvens i ca 12 veckor.",
+   "varfor": "Ledbehandling är bara ett tillägg vid ledfynd.",
+   "las": "Studier som kursen hänvisar till (Dierks 2014) visar att träning är förstahandsval. Ordningen är rörlighetsbalans, kuff med slurp, scapula och hållning och sist kinetisk kedja. Ledmobilisering ger inget extra om det inte finns ett ledfynd. Laser, stötvåg och ultraljud har ingen effekt.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS behandling"
+  },
+  {
+   "id": "saps-smarta",
+   "q": "Hur mycket smärta är ok vid SAPS-träning?",
+   "a": "Obehag under 5/10, inte mer ont dagen efter.",
+   "varfor": "Smärtregeln styr belastningen.",
+   "las": "Senan behöver belastning för att anpassa sig. Lite obehag under träningen är därför tillåtet. Under 5/10 och inte värre dagen efter är kursens gräns. Blir det värre backar du belastningen.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS behandling"
+  },
+  {
+   "id": "saps-ledbeh",
+   "q": "När ger du ledbehandling vid SAPS?",
+   "a": "Bara vid ledfynd, t.ex. segt kaudalt glid: caput kaudalt grad III.",
+   "varfor": "Examinatorn kräver att ledbehandling motiveras av ett fynd.",
+   "las": "Diagnosen SAPS motiverar inte ledbehandling i sig. Hittar du ett segt kaudalt glid har du ett fynd. Då ger du caput kaudalt grad III (fig 30, 32). Är GH-leden irriterad ger du i stället traktion grad I–II i viloläge (fig 28).",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS behandling"
+  },
+  {
+   "id": "saps-tojning",
+   "q": "Ska du töja supraspinatus och övre trapezius vid SAPS?",
+   "a": "Sällan. Träna dem i stället.",
+   "varfor": "Töjning är fel behandling när muskeln är svag eller förlängd.",
+   "las": "Vid SAPS är supraspinatus ofta svag och överbelastad. Övre trapezius är ofta förlängd när scapula står sänkt. Att töja dem gör det värre. Därför tränar du dem i stället.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS behandling och s. 7 Vanliga fallgropar"
+  },
+  {
+   "id": "rekrytering-dos",
+   "q": "Dos för rekrytering av scapulamuskler?",
+   "a": "10 x 10 s med 3 s vila, sedan styrka 3 x 12–20.",
+   "varfor": "Rekrytering först, styrka sedan.",
+   "las": "Nedre trapezius och serratus är ofta dåligt aktiverade vid SAPS. Först lär du patienten att hitta muskeln med 10 håll på 10 s. När det fungerar går du över till styrka med 3 x 12–20. Det motiveras av dyskinesi eller svaghet i krafttest.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 2 SAPS behandling"
+  },
+  {
+   "id": "frozen-forlopp",
+   "q": "Hur lång tid tar frozen shoulder?",
+   "a": "2–3 år: smärtsam fas, stel fas, upptining.",
+   "varfor": "Fasen styr vilken behandling du väljer.",
+   "las": "Frozen shoulder går i tre faser. I den smärtsamma fasen är leden inflammerad och då ges bara grad I–II och smärtfri rörelse. I den stela fasen kan grad III nära ytterläget användas. Hälften har besvär kvar efter 7 år enligt kursens artikel.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 4 Frozen shoulder behandling (Andernord 2013)"
+  },
+  {
+   "id": "frozen-risk",
+   "q": "Vilka patienter får oftast frozen shoulder?",
+   "a": "Kvinnor 40–60 år, diabetes, hypotyreos.",
+   "varfor": "Riskfaktorerna är bidragande orsaker du ska leta efter i fallet.",
+   "las": "Frozen shoulder är vanligast hos kvinnor mellan 40 och 60. Diabetes och hypotyreos ökar risken. Det börjar ofta utan trauma med smärta och sedan ökande stelhet. Står det diabetes i fallet ska du nämna det som bidragande.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 3 Frozen shoulder"
+  },
+  {
+   "id": "frozen-smartsam-fas",
+   "q": "Får du ge grad III i den smärtsamma fasen av frozen shoulder?",
+   "a": "Nej. Bara traktion grad I–II i viloläge.",
+   "varfor": "Ledinflammation är KI mot grad III.",
+   "las": "I den smärtsamma fasen är kapseln inflammerad och patienten har vilovärk. Grad III skulle öka smärtan. Ge traktion grad I–II i viloläge (fig 28) och håll scapula, nacke och bröstrygg igång. Grad III sparas till den stela fasen.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 4 Frozen shoulder behandling"
+  },
+  {
+   "id": "johan-fallet",
+   "q": "Ventral axelsmärta vid armhävning och caput ligger mer än 1/3 framför acromion. Vilken behandling?",
+   "a": "MWM caput dorsalt + IR och kuffträning med slurp.",
+   "varfor": "Hitta varför biceps gör ont, inte bara att den gör det.",
+   "las": "Caput ligger för långt fram och biceps caput longum töjs och kläms. Det är det kursen kallar Johan-fallet. Behandlingen är MWM med caput dorsalt och IR x 10, även hemma. Lägg till träning av subscapularis och UR med slurp. Ventralt glid är förbjudet och dips undviks tills kontrollen finns.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 4–5 Caput ventralt (Johan-fallet)"
+  },
+  {
+   "id": "roda-trauma",
+   "q": "Plötslig tydlig svaghet efter trauma. Vad gör du?",
+   "a": "Misstänk ruptur. Remiss läkare och ultraljud.",
+   "varfor": "Röd flagga som ska vidare.",
+   "las": "Ett fall på axeln hos en äldre kan ge kuffruptur. Kan patienten plötsligt inte lyfta armen är det en röd flagga. Svullnad, blåmärke eller felställning talar för fraktur och ska röntgas. Ingen ledbehandling förrän fraktur är utesluten.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Röda flaggor"
+  },
+  {
+   "id": "roda-systemiska",
+   "q": "Nämn fyra allmänna röda flaggor vid axelsmärta.",
+   "a": "Feber, viktnedgång, värk oberoende av läge, tidigare cancer.",
+   "varfor": "Ska alltid frågas efter i anamnesen.",
+   "las": "Dessa kan tyda på infektion eller tumör. Proximala humerus är en vanlig plats för metastaser. Smärta som inte ändras av rörelse eller läge är inte mekanisk. Sådana fynd ska till läkare.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Röda flaggor"
+  },
+  {
+   "id": "refererad",
+   "q": "Axelsmärta som inte påverkas av rörelse. Vad kan det vara?",
+   "a": "Refererad smärta från hjärta, lunga, diafragma eller gallblåsa.",
+   "varfor": "Smärta som du inte kan provocera kommer inte från axeln.",
+   "las": "Mekanisk smärta ändras när du rör eller belastar strukturen. Kan du inte provocera eller avlasta smärtan alls ska du tänka på inre organ. Blodtrycksskillnad över 20 mmHg mellan armarna är också en röd flagga.",
+   "kalla": "Pluggblad Skuldra.pdf, s. 1 Röda flaggor"
+  }
+ ],
+ "fall": [
+  {
+   "id": "axel-1",
+   "text": "Man 60 år som arbetar som snickare och har mycket arbete över huvudhöjd. Han har en känd degenerativ skada i rotatorkuffen sedan tidigare. För tre veckor sedan föll han lätt på höger axel. Sedan dess har han ont på utsidan av överarmen när han lyfter armen åt sidan och när han tar på sig jackan. Han vaknar på natten när han ligger på höger sida. Han kan lyfta armen men det känns lite svagt. Han har inga domningar.",
+   "diagnos": "Supraspinatustendinopati/SAPS på degenerativ kuffskada",
+   "facit": {
+    "struktur": "Supraspinatussenan, ev. bursa subacromialis. Externt impingement",
+    "smarttyp": "Nociceptiv mekanisk med ev. inflammatoriskt inslag (nattvärk) eftersom smärtan är lokal vid lyft och inte strålar nedanför armbågen",
+    "patokin": "Båda: patokinesiologi (degenerativ kuffskada) och kinesiopatologi (scapulakontroll, arbete över huvudet). Fallet utlöste överbelastning av en redan svag sena",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Snickare, arbete över huvudhöjd",
+      "varfor": "Belastar senan subakromiellt"
+     },
+     {
+      "fynd_i_fallet": "60 år, känd degenerativ kuffskada",
+      "varfor": "Svagare sena"
+     },
+     {
+      "fynd_i_fallet": "Fall på axeln",
+      "varfor": "Utlöste överbelastningen"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Kuffruptur efter fallet",
+      "diffa_bort_med": "Drop arm, isometrisk kraft abd/UR. Tydlig svaghet → ultraljud"
+     },
+     {
+      "diagnos": "Fraktur tuberculum majus",
+      "diffa_bort_med": "Svullnad, blåmärke, rör inte alls → röntgen"
+     },
+     {
+      "diagnos": "Bursit",
+      "diffa_bort_med": "Isometrisk triceps, kompression i humerus längsriktning"
+     },
+     {
+      "diagnos": "AC-led",
+      "diffa_bort_med": "Palpation AC, Gloeck"
+     },
+     {
+      "diagnos": "Cervikal C5",
+      "diffa_bort_med": "Inga domningar. Nackscreening, neurologi"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Scapulaläge, atrofi fossa supra/infraspinata",
+      "varfor": "Gammal kuffskada, kinesiopatologi"
+     },
+     {
+      "steg": "Inspektion i rörelse och funktionella test",
+      "test": "Aktiv abd, rytm, dyskinesi",
+      "varfor": "Smärtbåge 60–120°, tidig scapulaelevation"
+     },
+     {
+      "steg": "Inspektion i rörelse och funktionella test",
+      "test": "Gloeck avlastning",
+      "varfor": "Minskar = GH/subakromiellt"
+     },
+     {
+      "steg": "Screening nacke och bröstrygg",
+      "test": "Kort nackscreening och C5",
+      "varfor": "Utesluta nacke och nerv som orsak till svagheten"
+     },
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "Passiv UR",
+      "varfor": "Bevarad = inte frozen"
+     },
+     {
+      "steg": "Test av grovkraft",
+      "test": "Isometrisk abd och UR",
+      "varfor": "Smärta + kraft kvar = tendinopati"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "SAPS-kluster + drop arm",
+      "varfor": "3 av 5 = SAPS. Drop arm utesluter ruptur"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information + färre lyft över huvudet en period",
+      "motivering": "Överbelastad sena",
+      "dos": "",
+      "ki": "Tydlig svaghet → ultraljud först"
+     },
+     {
+      "atgard": "Slurp → UR med band, nedre trapezius och serratus",
+      "motivering": "Centrera caput, scapulakontroll",
+      "dos": "Obehag < 5/10, rekrytering 10 x 10 s → 3 x 12–20, ca 12 v",
+      "ki": ""
+     },
+     {
+      "atgard": "Caput kaudalt grad III",
+      "motivering": "Bara om segt kaudalt glid",
+      "dos": "10–15 s x 8–10",
+      "ki": "Osteoporos, ökad smärta"
+     }
+    ],
+    "fallgropar": [
+     "Säga ruptur utan tydlig svaghet",
+     "Hitta på domningar",
+     "Ge ledbehandling utan ledfynd",
+     "Glömma att utesluta fraktur efter fallet"
+    ]
+   },
+   "kalla": "Kursens patientfall: Underlag fall 1 supraspinatustendinopati"
+  },
+  {
+   "id": "axel-2",
+   "text": "Kvinna 21 år som spelar handboll på hög nivå. Hon har haft flera subluxationer i vänster axel. För en vecka sedan fick hon ett kast blockerat i slutet av en träning och fick ont. Det gör ont att ta av och på tröjan och hon litar inte på axeln. Ipren lindrar. Det är lätt svullet.",
+   "diagnos": "Främre GH-instabilitet/hypermobilitet ± GIRD",
+   "facit": {
+    "struktur": "Främre kapsel, lig. glenohumerale, labrum",
+    "smarttyp": "Nociceptiv mekanisk med inflammatoriskt inslag eftersom det är akut efter blockerat kast, lätt svullet och NSAID lindrar",
+    "patokin": "Patokinesiologi (upprepade subluxationer har gett en instabil led) med kinesiopatologi i botten (kast, kapselobalans)",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Upprepade subluxationer",
+      "varfor": "Töjd främre kapsel och labrum"
+     },
+     {
+      "fynd_i_fallet": "Handboll på hög nivå, blockerat kast",
+      "varfor": "Kraft i abd + UR, kontaktsport"
+     },
+     {
+      "fynd_i_fallet": "Slutet av träningen",
+      "varfor": "Uttröttning ökar skaderisken"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "SLAP",
+      "diffa_bort_med": "Biceps load I/II"
+     },
+     {
+      "diagnos": "Bakre instabilitet",
+      "diffa_bort_med": "Jerk test"
+     },
+     {
+      "diagnos": "Sekundär SAPS",
+      "diffa_bort_med": "SAPS-kluster"
+     },
+     {
+      "diagnos": "Fraktur/n. axillaris efter subluxation",
+      "diffa_bort_med": "Kraft deltoideus, känsel över deltoideus, röntgen vid misstanke"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "IR i 90° abd hö/vä",
+      "varfor": "GIRD hos kastare"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "GH ventralt/dorsalt",
+      "varfor": "Laxitet eller segt dorsalt"
+     },
+     {
+      "steg": "Test av grovkraft",
+      "test": "KC-test IR/UR, kraft UR/IR, scapulamuskler",
+      "varfor": "Caputkontroll"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Relocation, sulcus, Beighton, biceps load, Jerk",
+      "varfor": "Typ och grad av instabilitet"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Slurp ryggliggande → stående",
+      "motivering": "Caputkontroll",
+      "dos": "Perfekta reps, stanna när caput glider fram",
+      "ki": "Ingen ventral glidning, ingen grad III i instabil riktning"
+     },
+     {
+      "atgard": "Kuff level 1 → 4, scapula, kinetisk kedja",
+      "motivering": "Återgång till kast",
+      "dos": "Stegra mot kravprofilen",
+      "ki": ""
+     },
+     {
+      "atgard": "Om GIRD: sleeper/cross body + caput dorsalt",
+      "motivering": "IR nedsatt + segt dorsalt",
+      "dos": "Grad III",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Göra apprehension så hårt att hon subluxerar",
+     "Mobilisera ventralt",
+     "Säga att GIRD gör ont"
+    ]
+   },
+   "kalla": "Kursens patientfall: Grupp 3 axel hypermobilitet GIRD"
+  },
+  {
+   "id": "axel-3",
+   "text": "Man 41 år som jobbar på kontor och tränar crossfit 5–6 gånger i veckan. Sedan några månader har han ont framtill i höger axel, lite medialt. Det gör ont när han kommer ner mot botten i armhävning och direkt när han startar ringdips. Smärtan släpper när han går ur positionen men kan sitta kvar ett dygn om han retat den. Han har inte ökat sin träning. Inga domningar. Han har själv stretchat och tränat rotation med gummiband.",
+   "diagnos": "Smärta i biceps caput longum pga caput ventralt (nedsatt motorisk kontroll av caput)",
+   "facit": {
+    "struktur": "Långa bicepssenan i sulcus intertubercularis. Sekundärt internt impingement",
+    "smarttyp": "Nociceptiv mekanisk, ev. inflammatoriskt inslag, eftersom smärtan kommer i en specifik position och släpper direkt. Inte ischemisk eftersom den kommer direkt",
+    "patokin": "Kinesiopatologi eftersom caput glider ventralt när humerus går i extension under belastning",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Armhävning och dips",
+      "varfor": "Humerus i extension under belastning trycker caput ventralt"
+     },
+     {
+      "fynd_i_fallet": "Har bara stretchat",
+      "varfor": "Rörlighet utan kontroll/stiffness"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "SAPS",
+      "diffa_bort_med": "SAPS-kluster"
+     },
+     {
+      "diagnos": "SLAP",
+      "diffa_bort_med": "Biceps load I/II"
+     },
+     {
+      "diagnos": "AC-led",
+      "diffa_bort_med": "Palpation AC, Gloeck AC"
+     },
+     {
+      "diagnos": "Främre instabilitet",
+      "diffa_bort_med": "Apprehension/relocation"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Caputs position, scapula",
+      "varfor": "Caput > 1/3 framför acromion?"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "GH dorsalt glid",
+      "varfor": "Segt = caput ventralt"
+     },
+     {
+      "steg": "Test av töjbarhet",
+      "test": "Längd infraspinatus/subscapularis/teres major, kraft UR och bellypress",
+      "varfor": "Varför ligger caput ventralt?"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Corvette, SAPS-kluster, biceps load",
+      "varfor": "Hitta struktur och utesluta"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Bicepssenan i sulcus",
+      "varfor": "Öm sena"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "MWM caput dorsalt + IR",
+      "motivering": "Om segt dorsalt ledspel",
+      "dos": "x 10, retest, även hemma",
+      "ki": "Ingen ventral glidning"
+     },
+     {
+      "atgard": "Subscapularis-aktivering",
+      "motivering": "Om svag bellypress",
+      "dos": "5 x 7 s",
+      "ki": ""
+     },
+     {
+      "atgard": "UR med band och slurp, armhävning mot box med slurp",
+      "motivering": "Kontroll i besvärsrörelsen",
+      "dos": "Smärtfritt, 3 x 6 och +1 rep/set",
+      "ki": "Undvik dips tills kontroll"
+     }
+    ],
+    "fallgropar": [
+     "Stanna vid att senan gör ont utan att hitta varför",
+     "Säga överbelastning fast han inte ökat träningen",
+     "Föreslå mer stretch"
+    ]
+   },
+   "kalla": "Kursens fall: Kliniskt resonemang Johan 41 (Cindy Ejneborn)"
+  },
+  {
+   "id": "axel-4",
+   "text": "Kvinna 52 år med diabetes typ 2. För fyra månader sedan började hon få ont i vänster axel utan att ha gjort sig illa. De första månaderna värkte det mycket, även på natten. Hon kunde inte ligga på vänster sida. Nu värker det mindre men axeln har blivit allt stelare. Hon kan inte nå bakfickan eller ta på sig behån och har svårt att lyfta armen. Hon arbetar som frisör.",
+   "diagnos": "Frozen shoulder (adhesiv kapsulit), på väg in i stel fas",
+   "facit": {
+    "struktur": "GH-ledskapseln (fibros, kontraktur)",
+    "smarttyp": "Har gått från nociceptiv inflammatorisk (vilovärk, nattvärk) till nociceptiv mekanisk (stelhet, ont i ytterläge)",
+    "patokin": "Patokinesiologi eftersom kapseln ger nedsatt aktiv och passiv ROM i kapsulärt mönster",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Kvinna 52 år",
+      "varfor": "Typisk ålder och kön"
+     },
+     {
+      "fynd_i_fallet": "Diabetes typ 2",
+      "varfor": "Riskfaktor för frozen shoulder"
+     },
+     {
+      "fynd_i_fallet": "Frisör",
+      "varfor": "Arbete med armarna lyfta gör det svårt att arbeta"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "GH-artros",
+      "diffa_bort_med": "Ålder, hårt endfeel, krepitationer, röntgen"
+     },
+     {
+      "diagnos": "SAPS",
+      "diffa_bort_med": "Passiv ROM full vid SAPS"
+     },
+     {
+      "diagnos": "Kuffruptur",
+      "diffa_bort_med": "Kraft, passiv ROM full vid ruptur"
+     },
+     {
+      "diagnos": "Malignitet",
+      "diffa_bort_med": "Värken var rörelseberoende, ingen viktnedgång nämnd. Fråga"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "Goniometer, alla riktningar",
+      "varfor": "Utgångsvärde"
+     },
+     {
+      "steg": "Aktiv och passiv rörlighet",
+      "test": "Friska sidan först, end-feel",
+      "varfor": "Kapsulärt mönster UR > abd > IR"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "Traktion, kaudalt och dorsalt glid",
+      "varfor": "Behandlingsriktning"
+     },
+     {
+      "steg": "Test av grovkraft",
+      "test": "Isometrisk kraft",
+      "varfor": "Skilja från ruptur"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information om förloppet",
+      "motivering": "Lång tid, oro, arbetet",
+      "dos": "2–3 år",
+      "ki": ""
+     },
+     {
+      "atgard": "Caput kaudalt nära ytterläge (fig 32), caput dorsalt (fig 36)",
+      "motivering": "Om nedsatt ledspel i stel fas",
+      "dos": "Grad III, 10–15 s x 8–10, retest",
+      "ki": "Ingen grad III om smärtsam/inflammatorisk"
+     },
+     {
+      "atgard": "Rörlighetsträning, MWM",
+      "motivering": "Bibehålla och öka ROM",
+      "dos": "Smärtfritt",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Ge grad III i smärtsam fas",
+     "Missa att passiv ROM är nedsatt (då är det inte SAPS)"
+    ]
+   },
+   "kalla": "Egen konstruktion"
+  },
+  {
+   "id": "axel-5",
+   "text": "Man 35 år som spelar ishockey. För två veckor sedan föll han rakt på höger axel mot sargen. Han har ont ovanpå axeln och det gör ont när han för handen mot motsatt axel och när han lyfter armen hela vägen upp. Det har varit lite svullet över axeln. Han har ingen svaghet och inga domningar.",
+   "diagnos": "AC-ledsdistorsion",
+   "facit": {
+    "struktur": "AC-ledens kapsel och lig. acromioclaviculare",
+    "smarttyp": "Nociceptiv mekanisk med inflammatoriskt inslag i början eftersom smärtan är lokal och kommer vid add och full elevation",
+    "patokin": "Patokinesiologi eftersom skadan gör att han undviker full elevation och add",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Fall rakt på axeln",
+      "varfor": "Typisk mekanism för AC-skada"
+     },
+     {
+      "fynd_i_fallet": "Ishockey",
+      "varfor": "Kontaktidrott"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Clavikelfraktur/AC-luxation",
+      "diffa_bort_med": "Felställning, steg, palpation → röntgen"
+     },
+     {
+      "diagnos": "SAPS",
+      "diffa_bort_med": "Smärtbåge, Gloeck"
+     },
+     {
+      "diagnos": "Kuffruptur",
+      "diffa_bort_med": "Ingen svaghet. Kraft, drop arm"
+     },
+     {
+      "diagnos": "Cervikal C4",
+      "diffa_bort_med": "Nackscreening"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Steg/svullnad vid AC",
+      "varfor": "Luxation"
+     },
+     {
+      "steg": "Inspektion i rörelse och funktionella test",
+      "test": "Painful arc",
+      "varfor": "170–180° = AC"
+     },
+     {
+      "steg": "Inspektion i rörelse och funktionella test",
+      "test": "Gloeck GH, hand mot motsatt axel",
+      "varfor": "Smärta kvar = AC/SC"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "Gloeck AC, AC-traktion och glid",
+      "varfor": "Bekräfta AC och hitta behandlingsriktning"
+     },
+     {
+      "steg": "Palpation",
+      "test": "AC-leden",
+      "varfor": "Lokal ömhet"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "AC-traktion (fig 39c)",
+      "motivering": "Om Gloeck AC pos.",
+      "dos": "Grad I–II vid smärta, retest",
+      "ki": "Fraktur/luxation ej utesluten"
+     },
+     {
+      "atgard": "Övre trapezius level 1 → 3",
+      "motivering": "Stabiliserar AC",
+      "dos": "",
+      "ki": ""
+     },
+     {
+      "atgard": "Successiv återgång till kontakt",
+      "motivering": "Läkande ligament",
+      "dos": "",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Glömma fraktur/luxation efter fall",
+     "Säga SAPS bara för att lyftet gör ont"
+    ]
+   },
+   "kalla": "Egen konstruktion"
+  }
+ ]
+}

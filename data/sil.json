@@ -1,0 +1,1598 @@
+{
+ "id": "sil",
+ "namn": "SI-leden och bäckenet (SIL)",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "4.-SIL.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Graviditet och förlossning: nylig förlossning, besvär från fogar, diastas, bristningar",
+     "varfor": "Graviditet och postpartum talar för ökad rörlighet"
+    },
+    {
+     "vad": "Urin- och tarmproblem, problem vid samlag, smärta från bäckenbotten och tyngdkänsla",
+     "varfor": "Bäckenbotten och inner unit"
+    },
+    {
+     "vad": "Trauma",
+     "varfor": "Talar för nedsatt rörlighet eller upphakning"
+    },
+    {
+     "vad": "Inflammatoriska sjukdomar och dygnsvariation",
+     "varfor": "Sacroiliit → läkare"
+    },
+    {
+     "vad": "Smärta vid enbensbelastning och trappgång",
+     "varfor": "Typiskt för bäckenledssmärta"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "4.-SIL.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Hållning generellt (som vid lumbal)",
+     "varfor": "Hållning som belastar bäckenet"
+    },
+    {
+     "vad": "Bäckenställning i frontalplanet: SIAS, SIPS och crista, testa brett stående",
+     "varfor": "Nivåskillnad kan bero på svaga abduktorer eller adduktorer"
+    },
+    {
+     "vad": "Bäckenställning i sagittalplanet: anteriort eller posteriort tippat, rotation",
+     "varfor": "Rotation av bäckenhalvan"
+    },
+    {
+     "vad": "Self-locking: vid belastning på ett ben ska ilium rotera bakåt",
+     "varfor": "Uteblir = dålig rörlighet mellan sacrum och ilium"
+    },
+    {
+     "vad": "Sittande: försvinner höjdskillnaden på ilium?",
+     "varfor": "Försvinner den kommer den från benen"
+    }
+   ]
+  },
+  {
+   "steg": "Funktionella test",
+   "kalla": "4.-SIL.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Uppresning, avklädning och trappgång/pall",
+     "varfor": "Återskapar patientens smärta"
+    },
+    {
+     "vad": "Enbensstående, tyngdöverföring och pricktest",
+     "varfor": "Belastning av SIL och symfys"
+    },
+    {
+     "vad": "Knäböj på två och ett ben, small knee bend och utfallssteg",
+     "varfor": "Kontroll av höft och bäcken"
+    },
+    {
+     "vad": "Trendelenburgs test och balanstest",
+     "varfor": "Gluteus medius och balans"
+    }
+   ]
+  },
+  {
+   "steg": "Gånganalys",
+   "kalla": "4.-SIL.pdf s. 1",
+   "punkter": [
+    {
+     "vad": "Hälta, steglängd, bredd och belastningstid",
+     "varfor": "Korta steg och kort belastningstid vid smärta"
+    },
+    {
+     "vad": "Vaggande gång",
+     "varfor": "Vanligt vid bäckenledssmärta"
+    }
+   ]
+  },
+  {
+   "steg": "Differentialdiagnostik höft–SIL–länd",
+   "kalla": "4.-SIL.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Uteslut närliggande rörlighet i höft och lumbal, nerv med SLUMP",
+     "varfor": "Utesluter andra strukturer"
+    },
+    {
+     "vad": "Allmänt ont i stående: Gloeck (traktion höft, SIL via sacrum och ländrygg, kompression sacrum kaudalt)",
+     "varfor": "Där smärtan avlastas sitter problemet"
+    },
+    {
+     "vad": "Rotationssmärta: modifierad Patricks test (FABER) i ryggliggande",
+     "varfor": "Ländrygg, SIL eller höft beroende på var det avlastas"
+    },
+    {
+     "vad": "Extensionssmärta: Menells 3-stegstest i magliggande (tuber ischii, sacrum, lumbal)",
+     "varfor": "Där smärtan framkallas sitter problemet"
+    },
+    {
+     "vad": "Obers test och Thomas test",
+     "varfor": "Längd gluteus medius, rectus femoris, iliopsoas och TFL"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstest",
+   "kalla": "4.-SIL.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Ryggliggande: rotation av ilium bakåt (tryck SIAS dorsalt)",
+     "varfor": "Sidoskillnad i rörlighet"
+    },
+    {
+     "vad": "Ledspel symfys: aktivt (trampa vatten) och passivt (traktion i femurs längsriktning)",
+     "varfor": "Ledspel, endfeel och smärta"
+    },
+    {
+     "vad": "Magliggande: lätt lyft uppåt från SIAS (lifting test)",
+     "varfor": "Rörlighet och smärta i SIL"
+    },
+    {
+     "vad": "Sidliggande jointplay (gapping): tryck över ilium och palpera SIL",
+     "varfor": "Rörlighet och smärta i SIL"
+    }
+   ]
+  },
+  {
+   "steg": "Provokationstester",
+   "kalla": "4.-SIL.pdf s. 2",
+   "punkter": [
+    {
+     "vad": "Distraktion: pressa ner och isär SIAS i ryggliggande",
+     "varfor": "Smärtprovokation av SIL"
+    },
+    {
+     "vad": "Thigh thrust (4P): höft 90 grader, tryck längs femur med mothåll under sacrum",
+     "varfor": "Smärtprovokation av SIL"
+    },
+    {
+     "vad": "Kompression: pressa ihop SIAS eller tryck ner SI-leden i sidliggande",
+     "varfor": "Smärtprovokation av SIL"
+    },
+    {
+     "vad": "Sacrum-tryck i magliggande",
+     "varfor": "Minst 2 av 4 positiva = SIL"
+    }
+   ]
+  },
+  {
+   "steg": "European guidelines och symfys",
+   "kalla": "4.-SIL.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "4P/thigh thrust, FABER/Patricks test och Gaenslens test",
+     "varfor": "Rekommenderade test för PGP från SIL"
+    },
+    {
+     "vad": "Palpation av lig. sacroiliaca dorsale (långa dorsala ligamentet)",
+     "varfor": "Smärta kring SIL"
+    },
+    {
+     "vad": "Symfys: palpation och modifierad Trendelenburg (höft och knä 90 grader)",
+     "varfor": "Smärta i symfysen"
+    },
+    {
+     "vad": "MAT-test stående (s. 5)",
+     "varfor": "Smärta från symfysen"
+    }
+   ]
+  },
+  {
+   "steg": "Funktionellt test ASLR",
+   "kalla": "4.-SIL.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Aktivt straight leg raise (ASLR)",
+     "varfor": "Tyngre eller ont = bristande överföring av kraft genom bäckenet"
+    },
+    {
+     "vad": "ASLR med kompression över bäckenet",
+     "varfor": "Känns bättre = nytta av bäckenbälte"
+    }
+   ]
+  },
+  {
+   "steg": "Muskelfunktionstest",
+   "kalla": "4.-SIL.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Adduktorer: kraft och längd",
+     "varfor": "Ofta svaga vid symfyssmärta"
+    },
+    {
+     "vad": "Höftens utåtrotatorer och extensorer (obturator externus, piriformis)",
+     "varfor": "Stabiliserar bäckenet"
+    },
+    {
+     "vad": "Hamstrings: styrka och längd",
+     "varfor": "Del av longitudinella slyngan"
+    },
+    {
+     "vad": "Transversus abdominis, obliquus externus och internus samt rectus abdominis",
+     "varfor": "Inner och outer unit"
+    },
+    {
+     "vad": "Bäckenbotten",
+     "varfor": "Inner unit"
+    },
+    {
+     "vad": "Thomas test och TFL aktiv flexion till 120 grader",
+     "varfor": "Höftflexorer"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "4.-SIL.pdf s. 3",
+   "punkter": [
+    {
+     "vad": "Diastas rectus abdominis: 3 cm ovan och 2 cm nedan naveln",
+     "varfor": "Bredd, längd och stiffness (1–3)"
+    },
+    {
+     "vad": "Lig. sacroiliaca, sacrotuberale och sacrospinale",
+     "varfor": "Smärta mer än 5 s = smärta, mindre = ömhet"
+    },
+    {
+     "vad": "Sulcus SIL bilateralt och coccyx",
+     "varfor": "Öm struktur"
+    },
+    {
+     "vad": "Symfys och lig. inguinale (ryggliggande)",
+     "varfor": "Öm struktur"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Bäckenledssmärta (PGP) från SIL med ökad rörlighet efter graviditet",
+   "kanns_igen_pa": [
+    "Smärtan började under graviditet och finns kvar efter förlossning",
+    "Smärta bakre crista till glutealvecket",
+    "Värre av gå, stå, trapp, enbensstående, långa steg, vända sig i sängen",
+    "Går med korta steg"
+   ],
+   "struktur": "SI-leden och dess ligament med ökad rörlighet och dålig formstängning (force/form closure)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och rörelse. Ev. nociceptiv inflammatorisk från irriterad led och ligament",
+   "patokin": "Kinesiopatologi: nedsatt stabilitet och svag muskulatur ger överbelastning av leden. Patokinesiologi om smärtan styr gångmönstret (korta steg)",
+   "bidragande_leta_efter": [
+    "Graviditet och relaxin",
+    "Svag muskulatur före/efter graviditet, bristande träning",
+    "Bära barnet på höften",
+    "Svag glut. max/med",
+    "Diastas"
+   ],
+   "diff": [
+    {
+     "diagnos": "Refererad smärta från ländrygg",
+     "skiljer_sig": "Ont i ländryggsrörelser, ev. utstrålning",
+     "diffa_bort_med": "Aktiv lumbal rörlighet, Gloeck, Mennell, FABER med avlastning"
+    },
+    {
+     "diagnos": "Höft",
+     "skiljer_sig": "Ljumske, nedsatt höftrörlighet",
+     "diffa_bort_med": "Höftrörlighet, FABER-traktion, Mennell steg 1"
+    },
+    {
+     "diagnos": "Symfyssmärta",
+     "skiljer_sig": "Pekar på symfysen",
+     "diffa_bort_med": "Symfysprovokation, mod. Trendelenburg, MAT"
+    },
+    {
+     "diagnos": "Nervrot",
+     "skiljer_sig": "Utstrålning nedanför knät, neurologi",
+     "diffa_bort_med": "SLUMP/SLR, foramenförsnävning"
+    },
+    {
+     "diagnos": "Inflammatorisk sacroiliit",
+     "skiljer_sig": "Morgonstelhet, nattsmärta, bättre av rörelse",
+     "diffa_bort_med": "Anamnes om dygnsvariation"
+    },
+    {
+     "diagnos": "Myofasciell (glut. med. TrP)",
+     "skiljer_sig": "Ömt i muskeln, provokationstest negativa",
+     "diffa_bort_med": "Palpation TrP"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Gånganalys",
+     "test": "Gång, enbensstående",
+     "positivt_betyder": "Korta steg, smärta vid belastning"
+    },
+    {
+     "steg": "Differentialdiagnostik höft–SIL–länd",
+     "test": "Gloeck, FABER, Mennell",
+     "positivt_betyder": "Pekar på SIL och inte länd/höft"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Gapping sidligg, lifting test",
+     "positivt_betyder": "Smärta och ökad rörlighet"
+    },
+    {
+     "steg": "Provokationstester",
+     "test": "4 provokationstest",
+     "positivt_betyder": "≥ 2 av 4 = SIL"
+    },
+    {
+     "steg": "Funktionellt test ASLR",
+     "test": "ASLR A och B",
+     "positivt_betyder": "Lättare med kompression = stabilitetsproblem, nytta av bälte"
+    },
+    {
+     "steg": "Muskelfunktionstest",
+     "test": "Musslan, glut. max magligg",
+     "positivt_betyder": "Svaghet → slyngträning"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Långa dorsala ligamentet",
+     "positivt_betyder": "Smärta ≥ 5 s = irritation kring SIL"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information, råd och regim",
+     "motivering": "Vanligt efter förlossning, relaxin luckrar ligamenten, går oftast över",
+     "dos": "Växla stå/gå/sitta, flera korta promenader, korta steg, båda fötterna på samma trappsteg, kudde mellan knäna, benen ihop vid vändning och i bil, bär inte barnet på höften",
+     "ki": ""
+    },
+    {
+     "atgard": "Bäckenbälte",
+     "motivering": "ASLR B lättare med kompression",
+     "dos": "Prova där ASLR lättade mest (bak, sida, fram). Kort tid, ihop med träning",
+     "ki": "Symtomlindring, inte behandling"
+    },
+    {
+     "atgard": "Stabilitetsträning steg 1: aktivering inner unit och bäckenbotten",
+     "motivering": "Ökad rörlighet, svag inner unit",
+     "dos": "Ej viktbärande lägen. 1–2 ggr/dag, 10–15 × 3",
+     "ki": "Undvik valsalva (gravid)"
+    },
+    {
+     "atgard": "Steg 2: styrka i slyngorna (höftlyft med armtryck, sidoplanka böjt ben, fyrfota, musslan)",
+     "motivering": "Svag glut. max/med, bristande kontroll",
+     "dos": "10–15 × 3, progression efter ca 3 v, tyngre slyngövningar varannan dag",
+     "ki": "Smärtfritt"
+    },
+    {
+     "atgard": "Steg 3: åter till idrott (marklyft, benböj, utfall)",
+     "motivering": "När smärtan tillåter",
+     "dos": "Extern belastning",
+     "ki": ""
+    },
+    {
+     "atgard": "Smärtlindring (TENS, akupunktur, värme)",
+     "motivering": "Hög smärta",
+     "dos": "",
+     "ki": "Gravid: TENS och akupunktur först efter första trimestern"
+    }
+   ]
+  },
+  {
+   "namn": "Symfyssmärta (efter graviditet)",
+   "kanns_igen_pa": [
+    "Distinkt smärta som patienten pekar på i symfysen",
+    "Smärta vid enbensstående, hipdrop, trapp, in och ur bil",
+    "Molande värk på kvällen"
+   ],
+   "struktur": "Symfysen med ökad rörlighet (oftare för rörlig än stel)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och rörelse och avtar i vila",
+   "patokin": "Kinesiopatologi: ökad rörlighet och svag muskulatur runt bäckenet ger överbelastning av symfysen",
+   "bidragande_leta_efter": [
+    "Graviditet/relaxin",
+    "Svag muskulatur före och efter graviditet",
+    "Swayback",
+    "Svaga adduktorer och glutei",
+    "Bära barn på höften"
+   ],
+   "diff": [
+    {
+     "diagnos": "SIL",
+     "skiljer_sig": "Bakre smärta",
+     "diffa_bort_med": "Provokationstest SIL (görs inte när det är tydlig ren symfyssmärta)"
+    },
+    {
+     "diagnos": "Adduktorer (tendinopati)",
+     "skiljer_sig": "Ont vid adduktion mot motstånd och töjning",
+     "diffa_bort_med": "Svårt att diffa. Palpation av senfästet kontra symfysen"
+    },
+    {
+     "diagnos": "Höft",
+     "skiljer_sig": "Ljumske, nedsatt rörlighet",
+     "diffa_bort_med": "Höftrörlighet"
+    },
+    {
+     "diagnos": "Ländrygg",
+     "skiljer_sig": "Ryggsmärta",
+     "diffa_bort_med": "Aktiv lumbal rörlighet UA"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Ledspelstest",
+     "test": "Ledspel symfys aktivt och passivt",
+     "positivt_betyder": "Smärta och ökad rörlighet"
+    },
+    {
+     "steg": "European guidelines och symfys",
+     "test": "Mod. Trendelenburg (höft-knä 90°)",
+     "positivt_betyder": "Smärta i symfysen"
+    },
+    {
+     "steg": "European guidelines och symfys",
+     "test": "MAT-test stående",
+     "positivt_betyder": "Smärta i symfysen"
+    },
+    {
+     "steg": "Funktionellt test ASLR",
+     "test": "ASLR med och utan kompression",
+     "positivt_betyder": "Lättar = bälte"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Symfysen",
+     "positivt_betyder": "Smärta > 5 s"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information och råd",
+     "motivering": "Relaxin ger överrörlighet, smärtan brukar gå över men kan finnas länge",
+     "dos": "Korta steg, båda fötterna på samma trappsteg, benen ihop in och ur bil, kudde mellan låren, bärsele",
+     "ki": ""
+    },
+    {
+     "atgard": "Bäckenbälte",
+     "motivering": "ASLR lättare med kompression",
+     "dos": "Kort tid ihop med träning",
+     "ki": ""
+    },
+    {
+     "atgard": "Isometrisk/low load-träning: adduktorer och anterior slynga",
+     "motivering": "Svag runt symfysen, ofta adduktorer",
+     "dos": "Boll mellan knäna, situps med boll, sidoplanka böjt ben, Pallof press, Köpenhamn. Först dagligen",
+     "ki": "Adduktorer är känsliga för belastning, börja lätt"
+    },
+    {
+     "atgard": "Slyngövningar",
+     "motivering": "Svaga glutei, nedsatt knäkontroll i utfall",
+     "dos": "1–2 ggr/dag 10–15 × 3, progression efter 3 v",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "SIL med nedsatt rörlighet efter trauma (upphakning / positional fault)",
+   "kanns_igen_pa": [
+    "Akut debut efter trauma: trampat i grop, missat sista trappsteget, hoppat ner och landat på ett ben",
+    "Ensidig smärta över SIL",
+    "Smärta vid enbensbelastning"
+   ],
+   "struktur": "SI-leden med nedsatt rörlighet (rotation av bäckenhalvan)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning och rörelse. Ev. inflammatorisk i akut skede",
+   "patokin": "Patokinesiologi: ledfelet efter traumat ger smärta och förändrat rörelsemönster",
+   "bidragande_leta_efter": [
+    "Traumat",
+    "Svag höft- och bålmuskulatur",
+    "Stel L5 (sämre self-locking)"
+   ],
+   "diff": [
+    {
+     "diagnos": "Ländrygg",
+     "skiljer_sig": "Ont i ryggrörelser",
+     "diffa_bort_med": "Gloeck, Mennell, FABER"
+    },
+    {
+     "diagnos": "Fraktur (ilium, sacrum, coccyx)",
+     "skiljer_sig": "Kraftigt trauma, svårt att belasta",
+     "diffa_bort_med": "Trauma i anamnes. Misstanke = remiss"
+    },
+    {
+     "diagnos": "Höft",
+     "skiljer_sig": "Ljumske",
+     "diffa_bort_med": "Höftrörlighet"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Bäckenets ställning och self-locking",
+     "positivt_betyder": "Rotation, uteblir self-locking"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Rotation ilium, lifting test, gapping",
+     "positivt_betyder": "Nedsatt rörlighet jämfört med andra sidan = ledfynd som motiverar mobilisering"
+    },
+    {
+     "steg": "Provokationstester",
+     "test": "4 provokationstest",
+     "positivt_betyder": "≥ 2 av 4"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Mobilisering ilium ventralt (fig 15) eller dorsalt (fig 16) i sidligg",
+     "motivering": "Nedsatt ledspel, dålig self-locking efter trauma",
+     "dos": "Vid upphakning snabbare, kortare, gungande. Retesta efteråt",
+     "ki": "Inflammatorisk sjukdom, gravid (försiktigt), ökad rörlighet"
+    },
+    {
+     "atgard": "Mulligan MWM magligg",
+     "motivering": "Smärta vid rörelse med nedsatt ledspel",
+     "dos": "Stabilisera sacrum, rotera ilium dorsalt, patienten lättar benet",
+     "ki": "Ska inte göra ont"
+    },
+    {
+     "atgard": "Mobilisering ad modum Stuge",
+     "motivering": "Nedsatt rörlighet",
+     "dos": "Lyft ilium dorsalt, 1–2 ggr, retesta",
+     "ki": ""
+    },
+    {
+     "atgard": "Stabilitet och styrka efteråt",
+     "motivering": "Svag höft/bål",
+     "dos": "Slyngövningar",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Inflammatorisk sacroiliit (Bechterew / annan reumatisk sjukdom)",
+   "kanns_igen_pa": [
+    "Smygande debut, ung",
+    "Värst i vila och natt, bättre av rörelse",
+    "Markant morgonstelhet",
+    "Ev. irit, hudutslag, kolit, perifera leder, ärftlighet"
+   ],
+   "struktur": "SI-lederna (inflammation), ofta bilateralt",
+   "smarttyp": "Nociceptiv inflammatorisk eftersom smärtan är värst i vila och på morgonen och lättar av rörelse",
+   "patokin": "Patokinesiologi: sjukdomen ger stelhet och nedsatt rörlighet",
+   "bidragande_leta_efter": [
+    "Ärftlighet",
+    "HLA-B27"
+   ],
+   "diff": [
+    {
+     "diagnos": "Mekanisk SIL-smärta",
+     "skiljer_sig": "Värre av belastning, bättre i vila",
+     "diffa_bort_med": "Dygnsvariation i anamnesen"
+    },
+    {
+     "diagnos": "Ländrygg",
+     "skiljer_sig": "Ont i ryggrörelser",
+     "diffa_bort_med": "Gloeck, Mennell"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Anamnes",
+     "test": "Dygnsvariation, morgonstelhet, andra symtom",
+     "positivt_betyder": "Inflammatoriskt → läkare"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Remiss till läkare",
+     "motivering": "Inflammatorisk bild",
+     "dos": "",
+     "ki": "Ingen manuell behandling av SIL (läkemedel behövs)"
+    },
+    {
+     "atgard": "Rörlighets-, hållnings- och styrketräning",
+     "motivering": "Stelhet som blir bättre av rörelse",
+     "dos": "Regelbundet",
+     "ki": "Anpassa efter sjukdomsaktivitet"
+    }
+   ]
+  },
+  {
+   "namn": "Myofasciell smärta kring bäcken och säte (TrP glut. med.)",
+   "kanns_igen_pa": [
+    "Smärta i säte som liknar SIL",
+    "Ömhet i muskel",
+    "Provokationstest SIL negativa"
+   ],
+   "struktur": "Muskel (t.ex. gluteus medius) med triggerpunkt",
+   "smarttyp": "Nociceptiv ischemisk/mekanisk eftersom smärtan kommer från överbelastad muskel",
+   "patokin": "Kinesiopatologi: överbelastning av muskeln ger triggerpunkt",
+   "bidragande_leta_efter": [
+    "Svag höftmuskulatur",
+    "Statisk belastning"
+   ],
+   "diff": [
+    {
+     "diagnos": "SIL",
+     "skiljer_sig": "Provokationstest positiva",
+     "diffa_bort_med": "4 provokationstest, ≥ 2 krävs"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Palpation",
+     "test": "TrP-palpation",
+     "positivt_betyder": "Lokalt ömt + patientens kända smärta = äkta TrP"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "TrP-behandling",
+     "motivering": "TrP återskapar smärtan",
+     "dos": "30–90 s, 1–3 ggr",
+     "ki": ""
+    },
+    {
+     "atgard": "Styrka höft",
+     "motivering": "Svag glut. med.",
+     "dos": "Musslan, sidoplanka",
+     "ki": ""
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "SIL-smärta (PGP)",
+   "b": "Refererad smärta från ländrygg",
+   "skiljer": [
+    "Ländrygg: ont i aktiva ryggrörelser",
+    "Gloeck: lättar vid lyft lumbalt = länd, via sacrum = SIL",
+    "Mennell: smärta när Th12 fixeras = länd, sacrum = SIL",
+    "FABER: borta vid stabiliserad motsatt SIAS = länd",
+    "SIL kräver ≥ 2 av 4 provokationstest"
+   ]
+  },
+  {
+   "a": "SIL-smärta",
+   "b": "Symfyssmärta",
+   "skiljer": [
+    "Var pekar patienten: bak vid SIL eller fram på symfysen",
+    "Symfys: mod. Trendelenburg och MAT-test ger smärta",
+    "4P/thigh thrust: hög sens för SIL, låg för symfys",
+    "Ren symfyssmärta: gör inte SIL-testerna"
+   ]
+  },
+  {
+   "a": "Ökad rörlighet SIL (postpartum)",
+   "b": "Nedsatt rörlighet SIL (trauma)",
+   "skiljer": [
+    "Uppkomst: graviditet kontra trauma",
+    "Ledspel: ökat kontra nedsatt",
+    "ASLR B lättar vid ökad rörlighet",
+    "Behandling: stabilitet/bälte kontra mobilisering"
+   ]
+  },
+  {
+   "a": "SIL",
+   "b": "Höft",
+   "skiljer": [
+    "Höft: ljumske, nedsatt höftrörlighet",
+    "FABER: kvar trots isärhållning av ilium men borta vid traktion i collum = höft",
+    "Mennell steg 1 (tuber fixerad) = höft"
+   ]
+  },
+  {
+   "a": "Mekanisk SIL",
+   "b": "Inflammatorisk sacroiliit",
+   "skiljer": [
+    "Inflammatorisk: värst i vila och natt, morgonstel, bättre av rörelse",
+    "Mekanisk: värre av belastning",
+    "Inflammatoriskt → läkare, ingen manuell behandling"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "pgp-orsaker",
+   "q": "Vilka orsaker till bäckenledssmärta (PGP) letar du efter i anamnesen?",
+   "a": "Graviditet eller förlossning, trauma, artrit och artros.",
+   "varfor": "Orsaken styr om det är ökad eller nedsatt rörlighet och därmed behandlingen.",
+   "las": "PGP betyder pelvic girdle pain, smärta från bäckenlederna. Graviditet och tiden efter förlossning ger oftast ökad rörlighet. Trauma ger oftare nedsatt rörlighet eller upphakning. Artrit kräver läkare. Därför ska du alltid fråga hur besvären började innan du väljer test och behandling.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «PGP = pelvic girdle pain: Orsak» + Lathund SI-leden (SIL).docx, tabell 1"
+  },
+  {
+   "id": "pgp-postpartum",
+   "q": "Smärtan bak vid bäckenet började under graviditeten och finns kvar. Vad misstänker du?",
+   "a": "PGP från SIL med ökad rörlighet.",
+   "varfor": "Då blir behandlingen stabilitet och bälte, inte mobilisering.",
+   "las": "Under graviditeten luckrar hormonet relaxin upp ligamenten. Bäckenlederna blir då mer rörliga. Smärtan sitter ofta från bakre crista ner mot glutealvecket. Den blir värre av att gå, stå, trappor och långa steg. Bekräfta med provokationstest, ASLR och ledspel. Fallgrop: att mobilisera en led som redan är för rörlig.",
+   "kalla": "Lathund SI-leden (SIL).docx, tabell 1 «Uppkomst, orsak» + Undersökning SIL - stor.pdf (kompendium), s. 1"
+  },
+  {
+   "id": "sil-trauma",
+   "q": "Patienten missade sista trappsteget och har nu ensidig smärta över SIL. Vad misstänker du?",
+   "a": "SIL med nedsatt rörlighet (upphakning).",
+   "varfor": "Trauma pekar mot nedsatt rörlighet, vilket kan motivera mobilisering.",
+   "las": "Kompendiet nämner typiska trauman: trampat ner i en grop, missat sista trappsteget eller hoppat ner och landat på ett ben. Bäckenhalvan kan då rotera och haka upp sig. Ledspelet blir nedsatt jämfört med andra sidan och self-locking kan utebli. Då har du ett ledfynd som motiverar mobilisering.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Smärta i SIL uppstår ofta från» + Lathund SI-leden (SIL).docx, tabell 1"
+  },
+  {
+   "id": "sil-inflammatorisk",
+   "q": "Smärta över SIL som är värst på natten med morgonstelhet. Vad gör du?",
+   "a": "Misstänk inflammatorisk sacroiliit. Remiss till läkare, ingen manuell behandling.",
+   "varfor": "Inflammatorisk sjukdom behöver läkemedel och är KI för manuell behandling.",
+   "las": "Inflammatorisk smärta är värst i vila och på morgonen och blir bättre av rörelse. Mekanisk smärta är tvärtom. Bechterew drabbar främst SI-leder och rygg. Fråga om dygnsvariation, morgonstelhet och andra symtom som irit eller kolit. Kompendiet säger att dessa patienter ska tänkas bort från manuell behandling.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Behandling SI-leder» + Lathund SI-leden (SIL).docx, tabell 1 «Inflammatoriskt?»"
+  },
+  {
+   "id": "sil-referens",
+   "q": "Var kan SIL-smärta referera?",
+   "a": "Mot ljumske och höft.",
+   "varfor": "Därför måste du alltid diffa SIL mot höften.",
+   "las": "SIL-smärta sitter ofta i säte och ländrygg men kan stråla till lår och ljumske. Höftleden ger också smärta i ljumsken. Kursen tar därför upp differentiering mellan SIL och ljumske eller höft. Använd Gloeck, modifierad Patrick och Mennell för att skilja dem.",
+   "kalla": "S0095H Diagnoskunskap columna.docx, avsnitt SIL «Övrigt» + Stor lumbal.pdf, s. 22 (Sacroiliacaleden)"
+  },
+  {
+   "id": "lumbal-forst",
+   "q": "Varför undersöker du ländryggen när du misstänker SIL?",
+   "a": "Ländryggen refererar till SIL-området. PGP först när ländryggen är utesluten.",
+   "varfor": "Glömmer du ländryggen har du inte diffat bort den vanligaste orsaken.",
+   "las": "Smärta från ländryggen kan kännas precis över SIL. European guidelines säger att ländryggen ska uteslutas först. Undersök därför ländryggens rörlighet och gör differentieringstesterna. Först när de pekar mot SIL gör du de fyra provokationstesten.",
+   "kalla": "S0095H Diagnoskunskap columna.docx, avsnitt SIL «Övrigt» + Lathund SI-leden (SIL).docx, tabell 1 «Kan härma SIL-smärta»"
+  },
+  {
+   "id": "trp-glutmed",
+   "q": "Smärta i sätet som liknar SIL men provokationstesten är negativa. Vad tänker du?",
+   "a": "Myofasciell smärta, t.ex. TrP i glut. med.",
+   "varfor": "Negativa provokationstest diffar bort SIL, TrP-palpation bekräftar muskeln.",
+   "las": "En triggerpunkt i gluteus medius kan ge smärta som liknar SIL-smärta. Om färre än 2 av 4 provokationstest är positiva kan du inte ställa diagnosen SIL. Palpera då musklerna. En äkta triggerpunkt är lokalt öm och återskapar patientens smärta. Behandlingen blir då muskelbehandling.",
+   "kalla": "Lathund SI-leden (SIL).docx, tabell 9 «Sulcus SIL bilat., coccyx, muskler» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Mysfasciell smärta»"
+  },
+  {
+   "id": "sil-rorelse",
+   "q": "Hur mycket rör sig SI-leden?",
+   "a": "Ca 2–6° rotation och ca 2 mm translation.",
+   "varfor": "Rörelsen är liten, så ledspel bedöms alltid i jämförelse med andra sidan.",
+   "las": "SI-leden är en stabil led som bara rör sig några grader. Det gör att du inte kan mäta rörligheten. Du jämför istället höger och vänster. Ökad rörlighet med smärta leder till stabilitetsträning och bälte. Nedsatt rörlighet, oftast efter trauma, leder till mobilisering.",
+   "kalla": "Lathund SI-leden (SIL).docx, inledande text «Ledspel» (från Bäckenet.ppt)"
+  },
+  {
+   "id": "sil-aktiv",
+   "q": "Kan patienten röra SI-leden aktivt?",
+   "a": "Nej.",
+   "varfor": "Därför bedömer du SIL med provokation och ledspel istället för aktiv rörlighet.",
+   "las": "Det finns inga muskler som rör SI-leden direkt. Den rör sig bara som följd av belastning och rörelse i höft och rygg. Därför finns ingen aktiv rörlighet att testa. Du undersöker SIL med provokationstest, ledspel och funktionstest som ASLR.",
+   "kalla": "Lathund SI-leden (SIL).docx, inledande text «Ledspel»"
+  },
+  {
+   "id": "self-locking",
+   "q": "Vad ska hända i SIL när patienten står på ett ben?",
+   "a": "Ilium roterar bakåt och sacrum nuterar. Gropen blir djupare på ståsidan.",
+   "varfor": "Detta är self-locking, bäckenets sätt att bli stabilt vid belastning.",
+   "las": "När patienten står på ett ben roterar ilium bakåt på ståsidan. Sacrum tippar då fram, det kallas nutation. Leden låser sig och blir stabil, det kallas self-locking. Du ser det som en djupare grop vid SIPS på ståsidan. Uteblir det kan leden vara stel eller bäckenet instabilt.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Inspektion i vila» (Self-locking SIL) + Lathund SI-leden (SIL).docx, tabell 2"
+  },
+  {
+   "id": "self-locking-uteblir",
+   "q": "Self-locking uteblir på ena sidan. Vad gör du sedan?",
+   "a": "Testar ledspelet. Det tyder på dålig rörlighet mellan sacrum och ilium.",
+   "varfor": "Ett ledfynd krävs innan du får mobilisera SIL.",
+   "las": "Self-locking kräver att ilium kan rotera bakåt mot sacrum. Gör den inte det kan leden vara stel. Bekräfta med ledspel i ryggliggande (rotation av ilium bakåt), lifting test och gapping. Är rörligheten nedsatt jämfört med andra sidan har du ett ledfynd. En stel L5 kan också ge sämre self-locking.",
+   "kalla": "Lathund SI-leden (SIL).docx, tabell 2 «Self-locking SIL»"
+  },
+  {
+   "id": "nutation",
+   "q": "Vad ger nutation av sacrum?",
+   "a": "Ökad stabilitet (self-locking).",
+   "varfor": "Förklarar varför bäckenet låser sig vid belastning och vad som saknas vid instabilitet.",
+   "las": "Nutation betyder att sacrum tippar fram mellan iliumbenen. Då kläms leden ihop och blir stabil. Motsatsen heter counternutation. Den ger sämre stabilitet, till exempel vid framåttippat bäcken. Biceps femoris spänns vid nutation och ingår därför i longitudinella slyngan.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Inspektion i vila» + Lathund SI-leden (SIL).docx, tabell 2 «Bäcken sagittal»"
+  },
+  {
+   "id": "tfl-tippning",
+   "q": "Bäckenet tippar fram i smalt stående men inte i brett. Vad tänker du?",
+   "a": "Stram TFL.",
+   "varfor": "Ett fynd du kan behandla med töjning och som annars kan feltolkas som SIL.",
+   "las": "TFL går från bäckenet ner mot knät och drar ilium framåt när den är stram. I smalt stående sträcks den mer och tippar bäckenet. I brett stående släpper den. Bekräfta med Thomas test, där låret abducerar och det sträcker på utsidan. Behandlingen är töjning av TFL.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Inspektion i vila» + Lathund SI-leden (SIL).docx, tabell 2 och tabell 8 «Thomas test»"
+  },
+  {
+   "id": "crista-hojd",
+   "q": "Cristan står högre på ena sidan. Vad testar du?",
+   "a": "Styrkan: abduktorerna på höga sidan och adduktorerna på låga.",
+   "varfor": "Ojämn höjd kan bero på muskelsvaghet och då är det träning som hjälper.",
+   "las": "Låt patienten stå brett. Ändras höjdskillnaden är den troligen muskulär. Kursen föreslår svaga abduktorer på den högre sidan och svaga adduktorer på den lägre. Testa styrkan för att bekräfta. Ändras den inte kan det vara benlängdsskillnad som du kontrollerar i liggande.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Inspektion i vila» + Lathund SI-leden (SIL).docx, tabell 2"
+  },
+  {
+   "id": "gang-pgp",
+   "q": "Hur går en patient med PGP typiskt?",
+   "a": "Med korta steg. Långa steg gör ont.",
+   "varfor": "Ett gångfynd som stärker misstanken redan innan specifika test.",
+   "las": "Långa steg ger mer rörelse och skjuvning i bäckenlederna. Med korta steg skonar patienten dem. I kursens patientfall går kvinnan smärtfritt med kortare steg men får ont när hon tar ut stegen. Korta steg är också ett av råden till patienten.",
+   "kalla": "Grupp 4 - bäckensmärta efter förlossning.pdf, s. 2 «Inspektion i rörelse» + Lathund SI-leden (SIL).docx, tabell 2 «Gång»"
+  },
+  {
+   "id": "gloeck-sil",
+   "q": "Gloeck stående: smärtan lättar när du gör traktion via sacrum. Var sitter problemet?",
+   "a": "I SIL.",
+   "varfor": "Lättar det istället lumbalt är det ländryggen, vid höftlyftet höften.",
+   "las": "Patienten belastar onda sidan till smärtgränsen. Du lyfter sedan höften, gör traktion i SIL via sacrum och sist lumbalt. Där smärtan lättar sitter problemet. Lättar det via sacrum är SIL trolig. Du kan också trycka sacrum kaudalt för att komprimera och provocera.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Stående Gloeck Höft-SIL-Länd» + Lathund SI-leden (SIL).docx, tabell 3"
+  },
+  {
+   "id": "patrick-sias",
+   "q": "Modifierad Patrick: smärtan försvinner när du stabiliserar motsatt SIAS. Var sitter problemet?",
+   "a": "I ländryggen.",
+   "varfor": "Patrick skiljer länd, SIL och höft i ett och samma test.",
+   "las": "I FABER-läget faller knät utåt och det kan göra ont från länd, SIL eller höft. När du håller motsatt SIAS tar du bort rotationen i ryggen. Försvinner smärtan kom den från ländryggen. Testet bygger på att avlasta, alltså att se var det lättar.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Modifierad Patricks test» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Modifierad Patricks i ryggliggande»"
+  },
+  {
+   "id": "patrick-ilium",
+   "q": "Modifierad Patrick: smärtan försvinner när du stabiliserar ilium. Var sitter problemet?",
+   "a": "I SIL.",
+   "varfor": "Patrick skiljer länd, SIL och höft i ett och samma test.",
+   "las": "Du lägger handen under ilium och håller isär bakåt så att SIL inte rör sig. Komprimera inte. Försvinner smärtan kom den från SIL. Är den kvar går du vidare och testar höften med traktion. Gör stegen i rätt ordning: länd, SIL, höft.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Modifierad Patricks test» + Lathund SI-leden (SIL).docx, tabell 3"
+  },
+  {
+   "id": "patrick-collum",
+   "q": "Modifierad Patrick: smärtan försvinner vid traktion längs collum femoris. Var sitter problemet?",
+   "a": "I höften.",
+   "varfor": "Patrick skiljer länd, SIL och höft i ett och samma test.",
+   "las": "Om smärtan är kvar trots att du stabiliserat ländrygg och SIL är höften kvar. Traktion längs lårbenshalsen avlastar höftleden. Försvinner smärtan kommer den från höften. Då ska du göra en höftundersökning istället för SIL-test.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Modifierad Patricks test» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Modifierad Patricks i ryggliggande»"
+  },
+  {
+   "id": "mennell-tuber",
+   "q": "Mennells 3-stegstest: smärta redan när tuber ischii fixeras. Var sitter problemet?",
+   "a": "I höften.",
+   "varfor": "Mennell skiljer höft, SIL och länd steg för steg.",
+   "las": "Patienten ligger på mage och du extenderar höften. Med tuber ischii fixerad rör sig bara höftleden. Smärta redan i det steget kommer alltså från höften. Mennell bygger på att provocera, alltså att se var det kommer. Ryggen får inte vridas under testet.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Menells test» + Lathund SI-leden (SIL).docx, tabell 3"
+  },
+  {
+   "id": "mennell-sacrum",
+   "q": "Mennells 3-stegstest: smärta först när sacrum fixeras. Var sitter problemet?",
+   "a": "I SIL.",
+   "varfor": "Mennell skiljer höft, SIL och länd steg för steg.",
+   "las": "När du fixerar sacrum och extenderar höften rör sig ilium mot sacrum. Då belastas SIL. Kommer smärtan först i det steget sitter problemet i SIL. Bekräfta sedan med de fyra provokationstesten.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Menells test» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Menells 3-stegs test i magliggande»"
+  },
+  {
+   "id": "mennell-th12",
+   "q": "Mennells 3-stegstest: smärta först när Th12 fixeras. Var sitter problemet?",
+   "a": "I ländryggen.",
+   "varfor": "Mennell skiljer höft, SIL och länd steg för steg.",
+   "las": "När du fixerar Th12 och extenderar följer hela ländryggen med i extension. Kommer smärtan först då sitter problemet i ländryggen. Undersök då ländryggen istället för SIL.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 1 «Menells test» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Menells 3-stegs test i magliggande»"
+  },
+  {
+   "id": "prov-fyra",
+   "q": "Vilka är de fyra SIL-provokationstesten?",
+   "a": "Kompression/distraktion ryggligg, thigh thrust/4P, kompression sidligg, sacrumtryck magligg.",
+   "varfor": "Utan dem kan du inte ställa diagnosen SIL-smärta.",
+   "las": "Testen kommer från Laslett och European guidelines. De ska bara provocera smärta, inget annat. Kompression och distraktion via SIAS räknas som ett test, positivt om något av dem ger smärta. Sedan thigh thrust eller 4P, kompression i sidliggande och sacrumtryck i magliggande. Gör dem när differentieringen pekar mot SIL.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 2 «Provokationstester» + Lathund SI-leden (SIL).docx, tabell 4"
+  },
+  {
+   "id": "prov-antal",
+   "q": "Hur många provokationstest måste vara positiva för SIL?",
+   "a": "Minst 2 av 4.",
+   "varfor": "Säg gränsen högt på tentan så motiverar du diagnosen.",
+   "las": "Kursen har reviderat Lasletts regel till minst 2 av 4 positiva test. Med färre än 2 kan du inte ställa diagnosen SIL-smärta. Ppt Bäckenet anger istället minst 3 av 5 med Gaenslen. Båda stämmer, men kursdokumentet säger 2 av 4. Fallgrop: att ställa diagnosen på ett enda positivt test.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 2 + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Provokationstester»"
+  },
+  {
+   "id": "prov-positivt",
+   "q": "När räknas ett provokationstest som positivt?",
+   "a": "När det ger patientens kända smärta över SIL eller djupt glutealt.",
+   "varfor": "Annan smärta räknas inte, en vanlig fälla.",
+   "las": "Provokationstest ska återskapa patientens egen smärta på den testade sidan. Smärtan ska sitta över SIL eller djupt i sätet. Obehag någon annanstans, till exempel i ryggen eller höften, räknas inte. Fråga därför alltid: är det din vanliga smärta?",
+   "kalla": "Lathund SI-leden (SIL).docx, inledande text «Provokationstester»"
+  },
+  {
+   "id": "distraktion-sias",
+   "q": "Du trycker isär SIAS. Vad belastas?",
+   "a": "Symfysen och främre SIL dras isär, bakre fogen komprimeras.",
+   "varfor": "Du måste veta vad du provocerar för att tolka var smärtan kommer ifrån.",
+   "las": "Patienten ligger på rygg och du trycker ned och isär via SIAS. Det drar isär symfysen och främre delen av SIL. Bakre delen av SIL trycks ihop. Testet räknas ihop med kompression som ett av de fyra provokationstesten.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 2 «Kompression respektive Distraktion av SIL»"
+  },
+  {
+   "id": "kompression-sias",
+   "q": "Du trycker ihop SIAS. Vad belastas?",
+   "a": "Främre fogen komprimeras, bakre fogen separeras.",
+   "varfor": "Du måste veta vad du provocerar för att tolka var smärtan kommer ifrån.",
+   "las": "När du trycker ihop SIAS trycks främre delen av SIL ihop. Bakre delen dras isär. Det är tvärtom mot distraktionen. Ger kompression eller distraktion patientens smärta är testet positivt.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 2 «Kompression respektive Distraktion av SIL»"
+  },
+  {
+   "id": "thigh-thrust-4p",
+   "q": "Vad skiljer thigh thrust från 4P?",
+   "a": "Thigh thrust: mothåll under sacrum. 4P: stabilisera motsatt SIAS.",
+   "varfor": "Båda trycker längs femur med höft och knä i 90°, men fixeringen skiljer.",
+   "las": "I båda testen ligger patienten på rygg med höft och knä i 90° och lätt adduktion. Du trycker längs lårbenet ner mot britsen. Det skjuver ilium bakåt mot sacrum. Vid thigh thrust ligger din hand eller en ärtpåse under sacrum. Vid 4P håller du motsatt SIAS. Testet kan göra mycket ont, så var försiktig.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 2 och 5 «4P» + Lathund SI-leden (SIL).docx, tabell 4"
+  },
+  {
+   "id": "4p-sensitivitet",
+   "q": "4P är positivt. Talar det för SIL eller symfysen?",
+   "a": "SIL. Hög sensitivitet för SIL, låg för symfysen.",
+   "varfor": "Hjälper dig diffa SIL mot symfys.",
+   "las": "Kompendiet anger att 4P har utmärkt sensitivitet och specificitet för SI-ledssmärta. För symfysen är sensitiviteten låg. Ett positivt 4P pekar alltså mot SIL. Ett negativt utesluter inte symfysen. Testa symfysen med palpation och modifierad Trendelenburg.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 5 «4P (posterior pelvic pain provocation)»"
+  },
+  {
+   "id": "euro-sil",
+   "q": "Vilka test rekommenderar European guidelines för SIL-smärta vid PGP?",
+   "a": "4P/thigh thrust, FABER, Gaenslen och palpation av långa dorsala ligamentet.",
+   "varfor": "Att nämna guidelines visar att undersökningen är evidensbaserad.",
+   "las": "European guidelines 2008 rekommenderar fyra test för SIL-smärta. Det är 4P eller thigh thrust, Patrick/FABER, Gaenslens test och palpation av långa dorsala ligamentet. Till det kommer ASLR som funktionstest. Ländryggen ska vara utesluten först.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Provokationstester» (Enligt European guidelines 2008)"
+  },
+  {
+   "id": "euro-symfys",
+   "q": "Vilka test rekommenderar European guidelines för symfysen?",
+   "a": "Palpation av symfysen och modifierad Trendelenburg.",
+   "varfor": "Patienten pekar fram, då är det de här testen som gäller.",
+   "las": "För symfysen rekommenderas palpation och modifierad Trendelenburg. Palpation görs varsamt över hela främre symfysen. Smärta kvar mer än 5 s räknas som smärta. MAT-test och ledspel i symfysen kan läggas till.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Provokationstester» (Symfys) + Undersökning SIL - stor.pdf (kompendium), s. 5 «Palpation av symfysen»"
+  },
+  {
+   "id": "mod-trendelenburg",
+   "q": "Modifierad Trendelenburg: hur gör du och vad är positivt?",
+   "a": "Stå på ett ben med andra höft och knä i 90°. Smärta i symfysen.",
+   "varfor": "Ett av två rekommenderade symfystest.",
+   "las": "Patienten står på ett ben och böjer det andra till 90° i höft och knä. Positivt är smärta i symfysen. Fallgrop: att tolka testet som vanlig Trendelenburg där du tittar på om höften sjunker. Här är det smärtan som räknas. Testet har låg sensitivitet för SIL.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Provokationstester» (Symfys) + Lathund SI-leden (SIL).docx, tabell 10"
+  },
+  {
+   "id": "mat-test",
+   "q": "MAT-test: hur gör du och vad är positivt?",
+   "a": "Stående. Från abducerat läge trycker patienten ner och drar foten inåt. Smärta i symfysen.",
+   "varfor": "Bekräftar symfyssmärta ihop med modifierad Trendelenburg.",
+   "las": "Patienten står med benet abducerat. Hen trycker ner foten och drar den inåt. Adduktorerna drar då i symfysen. Smärta i symfysen är positivt. I kursens patientfall gav MAT-testet smärta och diagnosen blev symfysproblematik.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Patienter med ökad rörlighet SIL» (symfysdelen) + Grupp 4 - bäckensmärta efter förlossning.pdf, s. 3"
+  },
+  {
+   "id": "symfys-rorlighet",
+   "q": "Symfyssmärta: är symfysen oftast för rörlig eller för stel?",
+   "a": "Oftast för rörlig.",
+   "varfor": "Då blir behandlingen stabilitet och bälte, inte mobilisering.",
+   "las": "Symfysen är sällan stel. Vanligare är att den är för rörlig, till exempel efter graviditet. Ledspelet testas aktivt genom att patienten trampar vatten och du känner med tummarna. Smärta och ökad rörlighet är det vanliga fyndet. Behandlingen blir träning, ofta isometrisk och med låg belastning först.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 8 «Patienter med smärta från symfysen»"
+  },
+  {
+   "id": "symfys-adduktorer",
+   "q": "Vilka muskler är ofta svaga vid symfyssmärta?",
+   "a": "Adduktorerna, främst adductor longus (även brevis, magnus, gracilis, pectineus).",
+   "varfor": "Svårt att diffa adduktorer mot symfysen, men svagheten ska tränas.",
+   "las": "Adduktorerna fäster nära symfysen. Därför är det svårt att skilja adduktorsmärta från symfyssmärta. Patienter med symfyssmärta är ofta svaga i adduktorerna. De ska tränas men är känsliga för belastning. Börja isometriskt. Träna även anteriora slyngan som går från bukmusklerna till motsatt sidas adduktorer.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 8 och 9 «Patienter med smärta från symfysen»"
+  },
+  {
+   "id": "symfys-silprov",
+   "q": "Patienten pekar tydligt på symfysen. Gör du SIL-provokationstesten?",
+   "a": "Nej.",
+   "varfor": "Ren symfyssmärta kräver inte SIL-test. Gör inte onödiga test på tentan.",
+   "las": "När smärtan tydligt och enbart sitter i symfysen säger kursen att SIL-testerna inte ska göras. I kursens patientfall hoppade gruppen över dem av just den anledningen. Lägg tiden på symfystesten istället. På tentan ska undersökningen utgå från vad du tror att det är.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 8 + Grupp 4 - bäckensmärta efter förlossning.pdf, s. 3 «Provokationstester»"
+  },
+  {
+   "id": "aslr-utforande",
+   "q": "ASLR: hur gör du och hur skattar du?",
+   "a": "Ryggligg, lyft rakt ben 20 cm. Skatta 0–5 per ben, summa 0–10.",
+   "varfor": "Ger ett mått på bäckenets stabilitet som du kan följa upp.",
+   "las": "Patienten ligger på rygg med fötterna 20 cm isär och lyfter ett rakt ben 20 cm. Hen skattar besvär från 0 (inga) till 5 (omöjligt). Poängen från båda benen läggs ihop. Titta också om bäckenet roterar eller om patienten håller andan. Det tyder på dålig kontroll. Detta är testomgång A.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 4 «Active straight leg raising» testomgång A"
+  },
+  {
+   "id": "aslr-kompression",
+   "q": "ASLR känns lättare med kompression över bäckenet. Vad betyder det?",
+   "a": "Stabilitetsproblem. Nytta av bälte och stabilitetsträning.",
+   "varfor": "Fyndet motiverar direkt bälte och stabilitetsträning i behandlingen.",
+   "las": "I testomgång B trycker du ihop bäckenet över cristakanterna medan patienten lyfter benet igen. Kompressionen ökar formstängningen i SI-leden och minskar belastningen på smärtande strukturer. Blir det tydligt lättare har patienten ett stabilitetsproblem. Testet har utmärkt sensitivitet och specificitet för bäckenledssmärta.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 och 4 (testomgång B)"
+  },
+  {
+   "id": "aslr-b-var",
+   "q": "ASLR B: var komprimerar du?",
+   "a": "Över crista: bakre, mellersta eller främre del.",
+   "varfor": "Där det lättar mest visar var bältet ska sitta.",
+   "las": "Kompressionen kan göras med händerna eller med bälte. Prova bakre, mellersta och främre delen av crista. Det läge där det lättar mest används sedan när du provar ut bäckenbältet.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 4 (testomgång B) + Lathund SI-leden (SIL).docx, tabell 11 «Bäckenbälte»"
+  },
+  {
+   "id": "aslr-a-ont",
+   "q": "ASLR A gör inte ont. Kan du tolka ASLR B?",
+   "a": "Nej.",
+   "varfor": "Utan smärta i A finns inget att jämföra med.",
+   "las": "ASLR B bygger på att kompressionen minskar besvären från A. Gör A inte ont kan B inte bli lättare. Kompendiet säger att A måste göra ont för att nästa steg ska lyckas.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 «Smärtprovokation med avlastning genom kompression av bäcken»"
+  },
+  {
+   "id": "lig-5s",
+   "q": "Palpation av ligament: när räknas det som smärta och inte ömhet?",
+   "a": "Smärtan finns kvar minst 5 s efter att du släppt.",
+   "varfor": "Borta inom 5 s är bara ömhet och ska inte tolkas som fynd.",
+   "las": "Alla ligament kan kännas lite ömma när du trycker. Därför används en tidsgräns. Kvar minst 5 s efter att du tagit bort handen räknas som smärta. Försvinner den inom 5 s är det bara ömhet. Samma regel gäller för symfysen.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 5 «Palpation av långa dorsala SI-leds ligamentet» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Palpation»"
+  },
+  {
+   "id": "ldl-var",
+   "q": "Var palperar du långa dorsala ligamentet?",
+   "a": "Direkt kaudalt om SIPS.",
+   "varfor": "Ett av de rekommenderade testen vid PGP.",
+   "las": "Långa dorsala ligamentet går från SIPS ner mot S3–S4 och går ihop med lig. sacrotuberale. Du palperar direkt under den nedre delen av SIPS. Gravida ligger på sidan och kvinnor efter förlossning på mage. Det är ett av European guidelines test för SIL-smärta.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Provokationstester» (European guidelines) + Undersökning SIL - stor.pdf (kompendium), s. 5"
+  },
+  {
+   "id": "ldl-skala",
+   "q": "Hur skattar du palpation av långa dorsala ligamentet efter förlossning?",
+   "a": "Magliggande, 0–3 per sida, summa 0–6.",
+   "varfor": "Ett mått du kan följa upp efter behandlingen.",
+   "las": "Efter förlossning ligger patienten på mage. Du palperar båda ligamenten direkt under SIPS. Smärtan skattas 0 (ingen) till 3 (outhärdlig) per sida. Summan blir 0–6. Hos gravida används istället 5-sekundersregeln i sidliggande.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 5 «På kvinnor post partum»"
+  },
+  {
+   "id": "lig-omma",
+   "q": "Ligamenten runt SIL gör ont vid palpation. Vad betyder det?",
+   "a": "Irritation av för mycket rörelse kring SIL.",
+   "varfor": "Fyndet motiverar stabilitetsträning, inte mobilisering.",
+   "las": "Ligament gör normalt inte ont när du trycker på dem. Gör de ont är de irriterade, oftast för att leden rör sig för mycket. Det passar ökad rörlighet efter graviditet. Behandlingen blir stabilitetsträning och ev. bälte.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 «Ligament SIL» + Lathund SI-leden (SIL).docx, inledande text «Palpation»"
+  },
+  {
+   "id": "diastas-matning",
+   "q": "Hur mäter du diastas av rectus abdominis?",
+   "a": "3 cm ovan och 2 cm nedan naveln medan patienten lyfter huvud och skuldror.",
+   "varfor": "Diastas påverkar bålstabiliteten och ska bedömas efter graviditet.",
+   "las": "Diastas är en delning av linea alba mellan de raka bukmusklerna. Patienten ligger med böjda knän och gör en liten situp. Du palperar 3 cm ovanför och 2 cm nedanför naveln. En bred diastas med låg stiffness kan ge sämre stabilitet.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Diastas rectus abdominis-undersökning» + Undersökning SIL - stor.pdf (kompendium), s. 3"
+  },
+  {
+   "id": "diastas-notera",
+   "q": "Vad noterar du vid diastas?",
+   "a": "Bredd, längd, lokalisation och stiffness 1–3 (1 bäst).",
+   "varfor": "Ger ett utgångsläge att följa upp.",
+   "las": "Du noterar hur bred och lång delningen är och var den sitter. Stiffness bedömer hur fast det känns i botten av gropen, 1 är bäst och 3 sämst. Stor bredd med dålig stiffness är mest ogynnsamt.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 «Diastas rectus abdominis»"
+  },
+  {
+   "id": "diastas-grans",
+   "q": "När räknas diastasen som för bred?",
+   "a": "3–5 cm beroende på region. Ingen vedertagen gräns.",
+   "varfor": "Säg att gränsen inte är vedertagen så visar du att du kan kunskapsläget.",
+   "las": "Kompendiet anger en gräns på 3–5 cm beroende på var på magen du mäter. Det finns ingen vedertagen gräns. Det viktiga är om patienten har besvär och hur det utvecklas.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 + Lathund SI-leden (SIL).docx, tabell 9"
+  },
+  {
+   "id": "diastas-prognos",
+   "q": "Hur vanlig är diastas och hur går det?",
+   "a": "30–70 % får ökad diastas. De flesta drar ihop sig inom ett år.",
+   "varfor": "Lugnande besked till patienten och stöd för att vänta och träna.",
+   "las": "30–70 % av kvinnor får ökad diastas i samband med förlossningen. För de flesta drar den ihop sig under första året. Drar den inte ihop sig kan den ge besvär, men måste inte. Träningen är vanlig: våga belasta och låt smärta styra. Operation finns om träning inte hjälper.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 + Undersökning SIL - stor.pdf (kompendium), s. 8 «Patienter med ökad diastas»"
+  },
+  {
+   "id": "relaxin",
+   "q": "Varför får gravida ökad rörlighet i bäckenet?",
+   "a": "Hormonet relaxin luckrar upp ligamenten.",
+   "varfor": "Förklarar varför PGP efter graviditet oftast är ökad rörlighet.",
+   "las": "Relaxin frisätts under graviditet och förlossning. Det gör ligamenten mjukare så att bäckenet kan vidgas. Bäckenlederna blir då mer rörliga och kan göra ont. Det brukar gå över, men en del har kvar besvär länge efter förlossningen. Det är en bra förklaring att ge patienten.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 3 «Relaxin» + Grupp 4 - bäckensmärta efter förlossning.pdf, s. 4 «Information/Behandling»"
+  },
+  {
+   "id": "piriformis",
+   "q": "Hur ändras piriformis funktion med höftflexion?",
+   "a": "Utåtrotator 0–60°, abduktor 60–90°, inåtrotator över 90°.",
+   "varfor": "Avgör hur du ställer höften när du testar eller töjer piriformis.",
+   "las": "Gluteerna och piriformis byter funktion när höften böjs, eftersom dragriktningen ändras. Upp till 60° höftflexion roterar piriformis utåt. Mellan 60 och 90° abducerar den. Över 90° roterar den inåt. Därför töjs piriformis på olika sätt under och över ca 80° höftflexion.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Muskelfunktionstest» + S0095H Undersökning- behandling lumbal VT24.docx, avsnitt «Muskulära töjning»"
+  },
+  {
+   "id": "slynga-posterior",
+   "q": "Vilka ingår i posteriora slyngan?",
+   "a": "Glut. max, thorakolumbala fascian och latissimus dorsi på andra sidan.",
+   "varfor": "Svag glut. max vid PGP tränas i den här slyngan.",
+   "las": "Slyngorna är muskler som samarbetar diagonalt via fascior och stabiliserar bäckenet. Posteriora slyngan går från gluteus maximus via thorakolumbala fascian till motsatt sidas latissimus dorsi. Övning: bäckenlyft med armarna som trycker ner.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 8 «Posteriora slyngan» + Grupp 4 - bäckensmärta efter förlossning.pdf, s. 5"
+  },
+  {
+   "id": "slynga-lateral",
+   "q": "Vilka ingår i laterala slyngan?",
+   "a": "Glut. med, glut. min, TFL och tractus iliotibialis.",
+   "varfor": "Svaghet här syns vid enbensstående och tränas med t.ex. musslan.",
+   "las": "Laterala slyngan stabiliserar bäckenet i sidled när patienten står på ett ben. Svaghet syns i Trendelenburg, pricktest och small knee bend där knät faller in. Övningar är musslan och sidoplanka med böjt ben.",
+   "kalla": "S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Patienter med ökad rörlighet SIL» + Lathund SI-leden (SIL).docx, tabell 2 «Styrka höft/bäcken»"
+  },
+  {
+   "id": "slynga-anterior",
+   "q": "Vilka ingår i anteriora slyngan?",
+   "a": "Sneda bukmusklerna och rectus abdominis via bukfascian till motsatt sidas adduktorer.",
+   "varfor": "Kopplar bålen till adduktorerna, viktigt vid symfyssmärta.",
+   "las": "Anteriora slyngan går från obliquus externus, obliquus internus och rectus abdominis via bukfascian. Den fortsätter till adduktorerna på motsatt sida. Vid symfyssmärta är adduktorerna ofta svaga. Då tränas de i den här slyngan. Övning: sidoplanka med böjt undre ben och Köpenhamnsplanka.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 9 «Behandling» (symfys)"
+  },
+  {
+   "id": "slynga-longitudinell",
+   "q": "Vilka ingår i longitudinella slyngan?",
+   "a": "Erector spinae, multifidi, TLF, lig. sacrotuberale, biceps femoris och peroneus.",
+   "varfor": "Förklarar varför biceps femoris påverkar sacrums stabilitet.",
+   "las": "Longitudinella slyngan går på samma sida från ryggens muskler via thorakolumbala fascian. Den fortsätter via lig. sacrotuberale till biceps femoris och ner till peroneerna. Biceps femoris spänns vid nutation. Övning: fyrfota med armlyft.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 8 «Longitudinell slynga» + Grupp 4 - bäckensmärta efter förlossning.pdf, s. 5"
+  },
+  {
+   "id": "stab-steg1",
+   "q": "Stabilitetsträning vid PGP, steg 1?",
+   "a": "Aktivera inner unit: transversus abdominis, multifidus, bäckenbotten och diafragma. Utan viktbärning.",
+   "varfor": "Börja avlastat så att leden inte provoceras.",
+   "las": "Steg 1 handlar om att hitta musklerna. Patienten aktiverar bäckenbotten och transversus abdominis. Naveln ska åka inåt och uppåt. Övningarna görs i ryggliggande, sidliggande, fyrfota eller magliggande. Steg 1 motiveras av dålig kontroll i ASLR eller vid aktivering av bukmusklerna.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Steg 1» + S0095H Undersökning o behandling SIL-bäcken VT24.docx, avsnitt «Patienter med ökad rörlighet SIL»"
+  },
+  {
+   "id": "stab-steg2",
+   "q": "Stabilitetsträning vid PGP, steg 2?",
+   "a": "Styrka, ev. isometriskt först. T.ex. höftlyft, musslan, sidoplanka med böjt ben.",
+   "varfor": "Bygger styrka i slyngorna som stabiliserar bäckenet.",
+   "las": "I steg 2 börjar mer belastande träning. Den kan börja isometriskt. Fokus är sneda bukmuskler, transversus, gluteus maximus och medius, piriformis och biceps femoris. Övningarna ska gärna aktivera slyngorna, till exempel höftlyft, Köpenhamnsplanka och fyrfota med benlyft.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 7 «Steg 2»"
+  },
+  {
+   "id": "stab-steg3",
+   "q": "Stabilitetsträning vid PGP, steg 3?",
+   "a": "Åter till idrott: marklyft, benböj och utfall med vikt.",
+   "varfor": "Visar att du har en plan hela vägen tillbaka till full funktion.",
+   "las": "Steg 3 är återgång till full träning med rörlighet, styrka och snabbhet. Nu används extern belastning som marklyft, benböj, utfallslyft, sumosquat och draken med vikt. Övningarna ska fortfarande aktivera slyngorna.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 7 «Steg 3»"
+  },
+  {
+   "id": "stab-dos",
+   "q": "Dos för stabilitetsövningar vid PGP?",
+   "a": "10–15 × 3, 1–2 gånger per dag. Progression efter 3 veckor.",
+   "varfor": "Dos måste alltid sägas på tentan.",
+   "las": "I kursens patientfall gjordes övningarna en till två gånger per dag med 10–15 repetitioner i 3 set. Efter 3 veckor kom återbesök med progression, till exempel mer lutning i sidoplankan. När smärtan tillät lades enbensövningar och tyngre styrka till ca 3 gånger per vecka.",
+   "kalla": "Grupp 4 - bäckensmärta efter förlossning.pdf, s. 5 «Behandling»"
+  },
+  {
+   "id": "mob-ventral",
+   "q": "Mobilisering av ilium ventralt: hur gör du?",
+   "a": "Sidliggande, tuber i ena handen, crista i andra. Tryck nere och dra uppe.",
+   "varfor": "Används vid nedsatt rörlighet, oftast efter trauma.",
+   "las": "Patienten ligger på sidan med magen mot dig. Du ska rotera det övre ilium framåt. Ta tuber ischii i ena näven och cristakanten i den andra. Tryck nere och dra uppe så att ilium roterar. Fånga tuber ordentligt. Kursdokumentet skriver magliggande, kompendiet sidliggande.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Mobilisering ilium ventralt» (fig 15) + Lathund SI-leden (SIL).docx, tabell 11"
+  },
+  {
+   "id": "mob-dorsal",
+   "q": "Mobilisering av ilium dorsalt: hur gör du?",
+   "a": "Sidliggande, övre benet fram. SIAS i ena handen, andra runt skinkan. Rotera nedåt.",
+   "varfor": "Används vid nedsatt rörlighet, oftast efter trauma.",
+   "las": "Patienten ligger kvar på sidan med magen mot dig och för övre benet framåt. Fånga SIAS med ena näven och lägg andra handen runt skinkan. Arbeta nedåt i en roterande rörelse så att ilium roterar bakåt. Retesta ledspel och smärta efteråt.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Mobilisering ilium dorsalt» (fig 16)"
+  },
+  {
+   "id": "mob-upphakning",
+   "q": "Hur mobiliserar du vid upphakning?",
+   "a": "Snabbare, kortare och gungande.",
+   "varfor": "Skiljer sig från vanlig mobilisering och ska nämnas vid traumafall.",
+   "las": "Vid en upphakning har leden fastnat efter ett trauma. Istället för att hålla kvar i ytterläget gör du rörelsen lite snabbare och kortare. Det blir mer gungande. Retesta efteråt så att du ser att rörligheten kommit tillbaka.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Mobilisering ilium dorsalt»"
+  },
+  {
+   "id": "mob-nar",
+   "q": "När mobiliserar du SIL?",
+   "a": "Vid nedsatt rörlighet, oftast efter trauma. Retesta efteråt.",
+   "varfor": "Manuell ledbehandling kräver ett ledfynd. Vid ökad rörlighet är den fel.",
+   "las": "Mobilisering motiveras av nedsatt ledspel, utebliven self-locking, trauma eller upphakning. Patienter med ökad rörlighet, som efter graviditet, ska inte mobiliseras. De behöver stabilitet. Var försiktig hos gravida. Retesta alltid efter behandlingen.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Behandling SI-leder» + Lathund SI-leden (SIL).docx, tabell 11 «Mobilisering, nedsatt rörlighet»"
+  },
+  {
+   "id": "ki-sil",
+   "q": "Kontraindikation för manuell behandling av SIL?",
+   "a": "Inflammatorisk sjukdom. Försiktighet hos gravida.",
+   "varfor": "Utan KI blir behandlingssvaret ofullständigt.",
+   "las": "Vid inflammatorisk sjukdom behöver patienten läkemedel. Manuell behandling hjälper inte och kan förvärra. Hos gravida ska du vara försiktig med mobilisering. Vid träning hos gravida ska patienten undvika att krysta och hålla andan.",
+   "kalla": "Undersökning SIL - stor.pdf (kompendium), s. 6 «Behandling SI-leder» + Lathund SI-leden (SIL).docx, inledande text «Behandling»"
+  },
+  {
+   "id": "balte",
+   "q": "Hur länge ska patienten använda bäckenbälte?",
+   "a": "Kort tid, för symtomlindring ihop med träning.",
+   "varfor": "Bältet ersätter inte träningen, det är där förbättringen sker.",
+   "las": "Bältet trycker ihop bäckenet på samma sätt som kompressionen i ASLR B. Motiveringen är att ASLR blev lättare med kompression. Bältet är symtomlindring och inte behandling. Det ska användas kort tid ihop med träning. Sätt det där ASLR lättade mest.",
+   "kalla": "Lathund SI-leden (SIL).docx, tabell 11 «Bäckenbälte» + Undersökning SIL - stor.pdf (kompendium), s. 3"
+  },
+  {
+   "id": "rad-trappa",
+   "q": "Ge två vardagsråd vid PGP.",
+   "a": "Båda fötterna på samma trappsteg och kudde mellan knäna.",
+   "varfor": "Råd minskar belastningen på leden mellan behandlingarna.",
+   "las": "Kursens patientfall ger flera råd. Ha båda fötterna på samma trappsteg innan nästa steg. Lägg en kudde mellan låren i sidliggande. Växla mellan stå, gå och sitta. Ta flera korta promenader med korta steg. Bär inte barnet på höften, använd bärsele.",
+   "kalla": "Grupp 4 - bäckensmärta efter förlossning.pdf, s. 4 «Information/Behandling»"
+  },
+  {
+   "id": "rad-vanda",
+   "q": "Hur ska patienten med PGP vända sig i sängen och sätta sig i bilen?",
+   "a": "Med benen ihop.",
+   "varfor": "Minskar asymmetrisk belastning på bäckenet.",
+   "las": "När benen rör sig var för sig belastas bäckenlederna ojämnt. Därför ska patienten hålla benen tätt ihop när hen vänder sig och trycka ifrån med armarna. I bilen sätter hen sig först och lyfter sedan in båda benen samtidigt.",
+   "kalla": "Grupp 4 - bäckensmärta efter förlossning.pdf, s. 4 «Information/Behandling»"
+  },
+  {
+   "id": "tens-gravid",
+   "q": "När får gravida få TENS eller akupunktur?",
+   "a": "Först efter första trimestern.",
+   "varfor": "Visar att du kan försiktighetsregeln för gravida.",
+   "las": "TENS och akupunktur kan lindra smärta vid graviditetsrelaterad bäckensmärta. Riktlinjerna säger att de ges först efter första trimestern. Andra smärtlindrande åtgärder är tejp, värme, avspänning, kryckkäppar och vattengymnastik.",
+   "kalla": "Lathund SI-leden (SIL).docx, tabell 11 «Smärtlindring» (Friberg 2009)"
+  }
+ ],
+ "fall": [
+  {
+   "id": "sil-1",
+   "text": "Kvinna 30 år, mammaledig med en sex månader gammal baby. Under graviditeten fick hon smärta kring ländrygg och bäcken. Besvären har funnits kvar efter förlossningen och hon söker nu hjälp. Det gör mer ont att ta långa steg när hon går. Hon har smärta vid provokation av SI-leden.",
+   "diagnos": "Bäckenledssmärta (PGP) från SIL med nedsatt stabilitet postpartum",
+   "facit": {
+    "struktur": "SI-leden och dess ligament med nedsatt stabilitet. Eftersom smärtan började under graviditeten, finns kvar postpartum, provoceras av långa steg och SIL-provokation är positiv",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning (långa steg). Ev. nociceptiv inflammatorisk från irriterad led och ligament",
+    "patokin": "Kinesiopatologi: nedsatt stabilitet och muskulär kontroll efter graviditeten överbelastar SI-leden",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Smärtan började under graviditeten",
+      "varfor": "Relaxin luckrar ligamenten och ger ökad rörlighet"
+     },
+     {
+      "fynd_i_fallet": "Sex månader gammal baby",
+      "varfor": "Bär och lyfter barnet, ofta på ena höften"
+     },
+     {
+      "fynd_i_fallet": "Långa steg gör ont",
+      "varfor": "Ger stor rörelse och skjuvning i bäckenet"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Ländrygg (disk/facett)",
+      "diffa_bort_med": "Aktiv lumbal rörlighet, dunk, provtraktion, Gloeck, Mennell, FABER"
+     },
+     {
+      "diagnos": "Nervrot",
+      "diffa_bort_med": "Foramenförsnävning, SLR, hälgång/tågång"
+     },
+     {
+      "diagnos": "Symfys",
+      "diffa_bort_med": "Symfysprovokation, mod. Trendelenburg"
+     },
+     {
+      "diagnos": "Höft",
+      "diffa_bort_med": "FABER-avlastning, Mennell steg 1"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Anamnes",
+      "test": "Förlossning, bäckenbotten, urin, dygnsvariation",
+      "varfor": "Inner unit och utesluta inflammation"
+     },
+     {
+      "steg": "Funktionella test",
+      "test": "Pricktest/Trendelenburg, utfall",
+      "varfor": "Svag glut. med."
+     },
+     {
+      "steg": "Gånganalys",
+      "test": "Gång",
+      "varfor": "Korta steg, hälta"
+     },
+     {
+      "steg": "Differentialdiagnostik höft–SIL–länd",
+      "test": "Gloeck, Mennell/FABER, 4 provokationstest, ASLR A och B",
+      "varfor": "Bekräfta SIL och se om kompression hjälper"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "Gapping sidligg, lifting test",
+      "varfor": "Ökad rörlighet och smärta"
+     },
+     {
+      "steg": "Muskelfunktionstest",
+      "test": "Musslan, glut. max magligg",
+      "varfor": "Svaghet i slyngorna"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Långa dorsala ligamentet, sacrotuberale, diastas",
+      "varfor": "Irritation kring SIL, DRA"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information",
+      "motivering": "Vanligt efter förlossning och går oftast över",
+      "dos": "Råd om korta steg och att inte bära barnet på höften",
+      "ki": ""
+     },
+     {
+      "atgard": "Bäckenbälte",
+      "motivering": "Om ASLR B blir lättare",
+      "dos": "Kort tid ihop med träning",
+      "ki": ""
+     },
+     {
+      "atgard": "Glutealträning i slyngorna: musslan, höftlyft med diagonalt armtryck",
+      "motivering": "Om musslan och glut. max visar svaghet",
+      "dos": "1–2 ggr/dag 10–15 × 3, progression (gummiband, ett ben) efter ca 3 v",
+      "ki": "Smärtfritt"
+     },
+     {
+      "atgard": "Aktivering inner unit",
+      "motivering": "Nedsatt stabilitet",
+      "dos": "Ej viktbärande lägen först",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Mobilisera en led som är för rörlig",
+     "Hitta på fynd: fallet säger bara positiv SIL-provokation och långa steg",
+     "Glömma att utesluta ländryggen först"
+    ]
+   },
+   "kalla": "Kursens patientfall (Nyföderska SIL)"
+  },
+  {
+   "id": "sil-2",
+   "text": "Kvinna 35 år, tvåbarnsmamma och lärare. Yngsta barnet föddes vaginalt för ett år sedan. Hon har haft kvarstående smärta i bäckenet sedan foglossning under graviditeten. Det gör ont i trappor, vid vändning i sängen och in och ur bilen. Hon visar på symfysen. Hon går smärtfritt med korta steg. Det värker på kvällen och hon får huggsmärta vid snabba pareringar. Besvären ökar av långa promenader, att stå på ett ben och att bära barnet på höften.",
+   "diagnos": "Symfyssmärta med ökad rörlighet i bäckenlederna postpartum",
+   "facit": {
+    "struktur": "Symfysen med ökad rörlighet. Eftersom hon pekar på symfysen, smärtan kommer vid enbensbelastning, trappor och in och ur bil och började med foglossning",
+    "smarttyp": "Nociceptiv mekanisk eftersom värken kommer under rörelse och avtar när rörelsen är klar",
+    "patokin": "Kinesiopatologi: ökad rörlighet och svag muskulatur kring bäckenet ger överbelastning av symfysen",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Foglossning under graviditet",
+      "varfor": "Relaxin och överrörlighet i bäckenlederna"
+     },
+     {
+      "fynd_i_fallet": "Bär barnet på höften",
+      "varfor": "Ensidig belastning på bäckenet"
+     },
+     {
+      "fynd_i_fallet": "Långa promenader och enbensstående",
+      "varfor": "Skjuvning i symfysen"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "SIL",
+      "diffa_bort_med": "Hon pekar fram. Vid ren symfyssmärta görs inte SIL-testerna, annars 2 av 4"
+     },
+     {
+      "diagnos": "Adduktorer",
+      "diffa_bort_med": "Svårt att diffa. Palpation symfys kontra senfäste"
+     },
+     {
+      "diagnos": "Ländrygg",
+      "diffa_bort_med": "Aktiv lumbal rörlighet"
+     },
+     {
+      "diagnos": "Höft",
+      "diffa_bort_med": "Höftrörlighet"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Hållning",
+      "varfor": "Swayback vanligt vid symfyssmärta"
+     },
+     {
+      "steg": "Funktionella test",
+      "test": "Mod. Trendelenburg, trapp, utfall, tyngdöverföring",
+      "varfor": "Provocera symfysen, knäkontroll"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "Ledspel symfys, rotation ilium, lifting test",
+      "varfor": "Ökad rörlighet"
+     },
+     {
+      "steg": "European guidelines och symfys",
+      "test": "MAT-test, ASLR med och utan kompression",
+      "varfor": "Symfys och nytta av bälte"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Symfysen, lig. sacroiliaca, diastas",
+      "varfor": "Smärta > 5 s"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information och råd",
+      "motivering": "Relaxin och överrörlighet",
+      "dos": "Variera ställning, flera korta promenader, korta steg, båda fötter på samma trappsteg, kudde mellan låren, benen ihop in i bil, bärsele",
+      "ki": ""
+     },
+     {
+      "atgard": "Bäckenbälte",
+      "motivering": "ASLR lättar när bäckenet stabiliseras",
+      "dos": "Kort tid ihop med träning",
+      "ki": ""
+     },
+     {
+      "atgard": "Slyngövningar: sidoplanka med boll mellan knäna, bäckenlyft med handtryck, fyrfota armlyft, deadbug",
+      "motivering": "Nedsatt knäkontroll, svag runt bäckenet",
+      "dos": "1–2 ggr/dag 10–15 × 3, progression efter 3 v",
+      "ki": "Adduktorer känsliga, börja isometriskt"
+     }
+    ],
+    "fallgropar": [
+     "Göra SIL-provokationstesten trots tydlig symfyssmärta",
+     "Säga SIL-diagnos fast hon pekar fram",
+     "Föreslå mobilisering av en för rörlig led"
+    ]
+   },
+   "kalla": "Kursens patientfall (Grupp 4 bäckensmärta efter förlossning)"
+  },
+  {
+   "id": "sil-3",
+   "text": "Man 45 år, lastbilschaufför. För tre veckor sedan hoppade han ner från hytten och landade hårt på höger ben. Sedan dess har han ont i höger skinka strax nedanför bäckenkammen. Det gör ont att stå på höger ben och att gå i trappor. Smärtan strålar inte ner i benet. Han har ingen morgonstelhet och sover bra.",
+   "diagnos": "SIL höger med nedsatt rörlighet efter trauma",
+   "facit": {
+    "struktur": "Höger SI-led med nedsatt rörlighet (upphakning). Eftersom han landade på ett ben och har ont över SIL vid enbensbelastning utan utstrålning",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan kommer vid belastning. Ingen inflammatorisk bild (ingen morgonstelhet)",
+    "patokin": "Patokinesiologi: ledfelet efter traumat ger smärta och avlastande rörelsemönster",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Hopp ner från hytten på ett ben",
+      "varfor": "Typisk traumamekanism för SIL"
+     },
+     {
+      "fynd_i_fallet": "Lastbilschaufför",
+      "varfor": "Mycket sittande och upprepade hopp ur hytten"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Ländrygg",
+      "diffa_bort_med": "Aktiv lumbal rörlighet, Gloeck, Mennell, FABER"
+     },
+     {
+      "diagnos": "Fraktur",
+      "diffa_bort_med": "Kan han belasta? Kraftigt trauma eller benskörhet = remiss"
+     },
+     {
+      "diagnos": "Höft",
+      "diffa_bort_med": "Höftrörlighet"
+     },
+     {
+      "diagnos": "Myofasciell glut. med.",
+      "diffa_bort_med": "TrP-palpation, provokationstest"
+     },
+     {
+      "diagnos": "Inflammatorisk",
+      "diffa_bort_med": "Ingen morgonstelhet eller nattsmärta"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Bäckenets ställning, self-locking",
+      "varfor": "Rotation av bäckenhalvan, uteblir self-locking"
+     },
+     {
+      "steg": "Funktionella test",
+      "test": "Enbensstående, trapp",
+      "varfor": "Återskapa smärtan"
+     },
+     {
+      "steg": "Differentialdiagnostik höft–SIL–länd",
+      "test": "Gloeck, Mennell, FABER, 4 provokationstest",
+      "varfor": "Bekräfta SIL"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "Rotation ilium, lifting test, gapping",
+      "varfor": "Nedsatt rörlighet höger jämfört med vänster"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Sulcus, långa dorsala ligamentet",
+      "varfor": "Lokal smärta"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Mobilisering ilium dorsalt eller ventralt",
+      "motivering": "Om ledspelet är nedsatt",
+      "dos": "Snabbare, kortare, gungande vid upphakning. Retesta",
+      "ki": "Inflammatorisk sjukdom, fraktur"
+     },
+     {
+      "atgard": "Mulligan MWM magligg",
+      "motivering": "Smärta vid rörelse",
+      "dos": "Stabilisera sacrum, rotera ilium dorsalt",
+      "ki": "Ska inte göra ont"
+     },
+     {
+      "atgard": "Stabilitet och höftstyrka",
+      "motivering": "Om muskeltest visar svaghet",
+      "dos": "Slyngövningar",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Hitta på att ledspelet är nedsatt: säg att du testar det",
+     "Föreslå bälte och stabilitetsträning först när traumat talar för nedsatt rörlighet"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån Undersökning SIL stor (traumaorsaker)"
+  },
+  {
+   "id": "sil-4",
+   "text": "Man 26 år, student. Sedan ett halvår har han fått smygande värk djupt i båda skinkorna. Värken är värst på natten och han vaknar stel. Morgonstelheten sitter i en timme. Det blir bättre när han rör på sig och sämre när han vilar. Hans pappa har haft ryggproblem sedan ung ålder.",
+   "diagnos": "Misstänkt inflammatorisk sacroiliit (Bechterew)",
+   "facit": {
+    "struktur": "SI-lederna bilateralt, inflammation. Eftersom han är ung, debuten smygande, värken är värst på natten och i vila, han är morgonstel och blir bättre av rörelse",
+    "smarttyp": "Nociceptiv inflammatorisk eftersom smärtan är värst i vila och på morgonen och lättar av rörelse",
+    "patokin": "Patokinesiologi: sjukdomen ger stelhet och smärta",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Pappa med ryggproblem sedan ung ålder",
+      "varfor": "Ärftlighet vid Bechterew"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Mekanisk SIL-smärta",
+      "diffa_bort_med": "Mekanisk blir värre av belastning, inte av vila"
+     },
+     {
+      "diagnos": "Mekanisk ländryggssmärta",
+      "diffa_bort_med": "Dygnsvariation, aktiv lumbal rörlighet, Gloeck"
+     },
+     {
+      "diagnos": "Tumör/infektion",
+      "diffa_bort_med": "Röda flaggor: feber, viktminskning, konstant smärta"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Anamnes",
+      "test": "Röda flaggor, irit, hudutslag, tarmbesvär, perifera leder",
+      "varfor": "Stärka misstanken och utesluta annat"
+     },
+     {
+      "steg": "Differentialdiagnostik höft–SIL–länd",
+      "test": "Ländrygg och bröstrygg",
+      "varfor": "Nedsatt rörlighet"
+     },
+     {
+      "steg": "Provokationstester",
+      "test": "SIL-provokationstest",
+      "varfor": "Kan vara positiva bilateralt"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Remiss till läkare",
+      "motivering": "Inflammatorisk bild",
+      "dos": "",
+      "ki": "Ingen manuell behandling av SIL, behöver läkemedel"
+     },
+     {
+      "atgard": "Rörlighets-, hållnings- och styrketräning",
+      "motivering": "Stelhet som lättar av rörelse",
+      "dos": "Regelbundet, dagligen",
+      "ki": "Anpassa efter sjukdomsaktivitet"
+     }
+    ],
+    "fallgropar": [
+     "Mobilisera SI-leden",
+     "Missa dygnsvariationen och kalla det mekaniskt"
+    ]
+   },
+   "kalla": "Egen konstruktion utifrån kursens diagnoskunskap och SIL-dokumentet (inflammatoriskt → läkemedel)"
+  }
+ ]
+}

@@ -1,0 +1,1981 @@
+{
+ "id": "fot",
+ "namn": "Fot och underben",
+ "schema": [
+  {
+   "steg": "Anamnes",
+   "kalla": "7.-Fot.pdf, s. 1",
+   "punkter": [
+    {
+     "vad": "Ålder, arbete, fritid, aktivitetsnivå",
+     "varfor": "Ger belastningen och kraven som besvären ska jämföras med"
+    },
+    {
+     "vad": "Debut: akut eller smygande, trauma, vilken aktivitet, ljud vid skadan",
+     "varfor": "Trauma pekar på ligament/fraktur, smygande på överbelastning (sena, fascia)"
+    },
+    {
+     "vad": "Svullnad, blåmärke, kunde aktiviteten fortsätta",
+     "varfor": "Snabb svullnad och blånad efter vridning talar för ligamentskada. Smäll + kan inte stå på tå: hälseneruptur"
+    },
+    {
+     "vad": "Lokalisation, vilovärk, belastningssmärta, karaktär, VAS",
+     "varfor": "Lokal belastningssmärta = nociceptiv mekanisk. Vilovärk/nattvärk = inflammation eller röd flagga"
+    },
+    {
+     "vad": "Domningar, stickningar, utstrålning",
+     "varfor": "Ja → nerv (n. suralis, peroneus, tibialis) eller ländrygg → lumbal screening"
+    },
+    {
+     "vad": "Tidigare stukningar och rehab, tidigare behandling, röntgen",
+     "varfor": "Tidigare stukning är största riskfaktorn för ny stukning och kvarstående besvär"
+    },
+    {
+     "vad": "Mediciner, sjukdomar (diabetes, RA, gikt), sömn",
+     "varfor": "Diabetes: neuropati och tendinopati. Gikt: stortåns grundled. RA: flera leder"
+    },
+    {
+     "vad": "Skor, underlag, ändrad träningsmängd",
+     "varfor": "Nya skor, hårt underlag och snabb ökning är bidragande orsaker vid tendinopati/plantarfasciit"
+    },
+    {
+     "vad": "Förväntningar, egna teorier, största problemet (PSFS)",
+     "varfor": "Mål och utvärderingsmått"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i vila",
+   "kalla": "7.-Fot.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Hållning i hela nedre extremiteten",
+     "varfor": "felställning ovanför kan belasta foten"
+    },
+    {
+     "vad": "Svullnad, blånad",
+     "varfor": "akut skada"
+    },
+    {
+     "vad": "Fotställning: fotvalv (pes planus/pes cavus), främre transversella valvet",
+     "varfor": "över- eller underpronation, Mortons neurom"
+    },
+    {
+     "vad": "Calcaneus: fettkudde, knölar, inversion/eversion",
+     "varfor": "hälsmärta och bakfotens ställning"
+    },
+    {
+     "vad": "Toe in/out och tår (hammartå, hallux valgus)",
+     "varfor": "felställning"
+    },
+    {
+     "vad": "Muskulatur: vader, framsida underben, M extensor digitorum brevis (\"köttbullen\")",
+     "varfor": "atrofi av köttbullen kan tyda på L5"
+    },
+    {
+     "vad": "Skor: nötning",
+     "varfor": "visar belastningsmönster"
+    }
+   ]
+  },
+  {
+   "steg": "Inspektion i rörelse/funktionella test",
+   "kalla": "7.-Fot.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Gång: gångmönster, häl/tå, ut- eller insida, instabilitet",
+     "varfor": "hälta och avrullning"
+    },
+    {
+     "vad": "Huksitt, trappgång, utfallssteg och balans",
+     "varfor": "dorsalflexion, belastning och proprioception"
+    },
+    {
+     "vad": "M soleus muskellängd vid vägg med måttband (3–8 cm)",
+     "varfor": "kort soleus"
+    },
+    {
+     "vad": "Navicular drop test",
+     "varfor": "över 1 cm = överpronation"
+    },
+    {
+     "vad": "Windlass-mekanismen: passiv extension MTP 1 i belastning",
+     "varfor": "det mediala valvet ska höjas"
+    },
+    {
+     "vad": "M flexor hallucis längd: MTP 1 i extension i stående och i SKB (45 grader)",
+     "varfor": "kort FHL"
+    }
+   ]
+  },
+  {
+   "steg": "Lumbal screening",
+   "kalla": "7.-Fot.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Lumbal screening vid misstanke om ländryggsbesvär (ffa utstrålning)",
+     "varfor": "smärtan kan komma från ländryggen"
+    }
+   ]
+  },
+  {
+   "steg": "Provokation/avlastning (Gloeck)",
+   "kalla": "7.-Fot.pdf, s. 2",
+   "punkter": [
+    {
+     "vad": "Belasta onda sidan till smärtgräns och ge traktion via tibia",
+     "varfor": "minskar smärtan är det sannolikt talocruralleden"
+    },
+    {
+     "vad": "Smärta i dorsalflexion: komprimera distala tibiofibularleden och gör om",
+     "varfor": "minskar smärtan finns risk för syndesmosskada"
+    }
+   ]
+  },
+  {
+   "steg": "Ledtest tibiofibularlederna",
+   "kalla": "7.-Fot.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Proximala tibiofibularleden: ledspel anterolateralt (fig 61b) och dorsalt-medialt (fig 61c)",
+     "varfor": "nedsatt eller smärtsamt ledspel"
+    },
+    {
+     "vad": "Kompressionstest av fibula mot tibia och palpation runt fibulahuvudet",
+     "varfor": "smärta i leden eller fibula"
+    },
+    {
+     "vad": "Distala tibiofibularleden: ledspel dorsalt (fig 60a)",
+     "varfor": "syndesmosen"
+    }
+   ]
+  },
+  {
+   "steg": "Aktiv/passiv rörlighet",
+   "kalla": "7.-Fot.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Plantarflexion 40 och dorsalflexion 20 (talocruralleden)",
+     "varfor": "nedsatt dorsalflexion är vanligt efter stukning"
+    },
+    {
+     "vad": "Supination och pronation (subtalarled och Choparts led)",
+     "varfor": "jämför sidor"
+    },
+    {
+     "vad": "Inversion och eversion (subtalarleden)",
+     "varfor": "subtalar rörlighet"
+    }
+   ]
+  },
+  {
+   "steg": "Ledspelstest",
+   "kalla": "7.-Fot.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Talocruralleden: traktion i ryggliggande (fig 56a)",
+     "varfor": "ledspel och smärta"
+    },
+    {
+     "vad": "Talocruralleden: anterior glidning av talus (fig 57a)",
+     "varfor": "även stabilitetstest för lig fibulotalare anterius"
+    },
+    {
+     "vad": "Subtalarleden: traktion i magliggande (fig 54a)",
+     "varfor": "ledspel"
+    }
+   ]
+  },
+  {
+   "steg": "Specifika test",
+   "kalla": "7.-Fot.pdf, s. 3",
+   "punkter": [
+    {
+     "vad": "Talar tilt i max dorsalflexion",
+     "varfor": "syndesmosen"
+    },
+    {
+     "vad": "Windlass-test obelastat och belastat",
+     "varfor": "hälsmärta i slutläget = plantarfasciit"
+    },
+    {
+     "vad": "Thompsons prov",
+     "varfor": "hälseneruptur"
+    },
+    {
+     "vad": "Draglådetest",
+     "varfor": "stabilitet för lig FTA"
+    },
+    {
+     "vad": "Ligamenttest sittande: FTA (PF + inversion), CF (neutral + inversion), FTP (max DF + inversion), deltoideum (neutral + eversion)",
+     "varfor": "vilket ligament som är skadat"
+    }
+   ]
+  },
+  {
+   "steg": "Muskelfunktion (och neurologi)",
+   "kalla": "7.-Fot.pdf, s. 4–5",
+   "punkter": [
+    {
+     "vad": "Isometrisk belastning i alla riktningar: PF-supination (tibialis posterior, FDL, FHL), PF-pronation (peroneus longus och brevis), DF-supination (EHL, tibialis anterior), DF-pronation (EDL, peroneus tertius)",
+     "varfor": "ingen ska kunna brytas hos en aktiv person"
+    },
+    {
+     "vad": "Tåhävning: 25 enbens tåhäv genom full ROM, inner range 25 s",
+     "varfor": "benchmark för löpning, se felkällor"
+    },
+    {
+     "vad": "M soleus styrka i magliggande med 90 graders knäflexion",
+     "varfor": "isolerar soleus"
+    },
+    {
+     "vad": "M peroneus longus och brevis i krokligg: lyft hälarna utan att malleolerna separerar",
+     "varfor": "svaga peroneer efter stukning"
+    },
+    {
+     "vad": "Motståndstest för tendinopati",
+     "varfor": "återskapa smärtan från senan"
+    }
+   ]
+  },
+  {
+   "steg": "Palpation",
+   "kalla": "7.-Fot.pdf, s. 5–7",
+   "punkter": [
+    {
+     "vad": "Ottawa-kriterierna först",
+     "varfor": "risk för fraktur = röntgen"
+    },
+    {
+     "vad": "Hälsenans fäste, bursan och senan",
+     "varfor": "ska vara jämn och slät"
+    },
+    {
+     "vad": "Medialt: Tom, Dick and Harry, lig deltoideum, plantarfascians fäste på calcaneus",
+     "varfor": "sena, nerv eller plantarfasciit"
+    },
+    {
+     "vad": "Ovansidan: A dorsalis pedis, N peroneus superficialis",
+     "varfor": "kärl och nerv"
+    },
+    {
+     "vad": "Lateralt: basen av metatarsale 5, cuboideum, lig FTA och FC, peroneussenor, N suralis, syndesmosen",
+     "varfor": "ligamentskada eller sena"
+    },
+    {
+     "vad": "Underben: tibialis anterior, tibialis posterior, popliteus, soleus, gastrocnemius, peroneer, N peroneus communis",
+     "varfor": "triggerpunkter och nerv"
+    }
+   ]
+  }
+ ],
+ "diagnoser": [
+  {
+   "namn": "Lateral fotledsstukning (lig. FTA ± CF)",
+   "kanns_igen_pa": [
+    "Landade eller vek sig i supination (handboll, fotboll)",
+    "Ont vid yttre fotknölen",
+    "Snabb svullnad och blånad",
+    "Svårt att belasta, känns ostadig",
+    "Tidigare stukningar"
+   ],
+   "struktur": "Lig. fibulotalare anterius (FTA). Svagast, del av kapseln, sträckt i PF. Skadas nästan alltid vid supination (PF + inv + add). Näst vanligast CF",
+   "smarttyp": "Nociceptiv inflammatorisk akut (svullnad, värme, vilovärk de första dygnen) eftersom vävnaden är skadad. Blir nociceptiv mekanisk när det läker (ont vid PF + inv och belastning)",
+   "patokin": "Patokinesiologi eftersom skadan ger ändrad rörelse: hälta, avlastning, nedsatt DF i huksitt, nedsatt balans och proprioception",
+   "bidragande_leta_efter": [
+    "Tidigare stukning (störst risk)",
+    "Ofullständig rehab, bara tejp",
+    "Snabb återgång",
+    "Hopp och riktningsändringar",
+    "Ojämnt underlag",
+    "Generell ledlaxitet",
+    "Svaga peroneii, dålig balans"
+   ],
+   "diff": [
+    {
+     "diagnos": "Fraktur (lat. malleol, bas MT 5, naviculare, prox. fibula)",
+     "skiljer_sig": "Benömhet, kan inte belasta",
+     "diffa_bort_med": "Ottawa-kriterierna + palpera hela fibula"
+    },
+    {
+     "diagnos": "Syndesmosskada",
+     "skiljer_sig": "DF + utåtrotation, ont högre upp och framför",
+     "diffa_bort_med": "Gloeck syndesmos, kompressionstest, talar tilt"
+    },
+    {
+     "diagnos": "Peroneussenskada",
+     "skiljer_sig": "Svullnad/ömhet bakom lat. malleol",
+     "diffa_bort_med": "Palpation, motstånd PF–pron. Lätt att missa"
+    },
+    {
+     "diagnos": "Annat ligament (CF, FTP, deltoideum)",
+     "skiljer_sig": "Annan mekanism och ömhet",
+     "diffa_bort_med": "Ligamenttesten. FTP bara vid svårt trauma"
+    },
+    {
+     "diagnos": "Nervpåverkan (n. suralis/peroneus)",
+     "skiljer_sig": "Domningar, stickningar",
+     "diffa_bort_med": "Tinel, SLR suralis/peroneus, sensibilitet"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i rörelse/funktionella test",
+     "test": "Gång, huksitt",
+     "positivt_betyder": "Hälta, nedsatt DF"
+    },
+    {
+     "steg": "Aktiv/passiv rörlighet",
+     "test": "PF + inversion",
+     "positivt_betyder": "Smärta = FTA sträcks"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Talus dorsalt, fibula, cuboideum, subtalar",
+     "positivt_betyder": "Nedsatt = behandlingsriktning"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Draglåda, FTA-test (PF + inv), CF-test",
+     "positivt_betyder": "Ökat glid/smärta = ligamentskada"
+    },
+    {
+     "steg": "Muskelfunktion (och neurologi)",
+     "test": "Peroneustest, tåhäv, enbensstående",
+     "positivt_betyder": "Svaga peroneii, dålig balans → träning"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Ottawa först",
+     "positivt_betyder": "Röntgen innan något annat"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "PEACE & LOVE, information",
+     "motivering": "Akut svullnad och smärta → skydda kort, högläge, kompression, belasta tidigt till smärtgräns",
+     "dos": "Lite smärta ok men inte värre dagen efter",
+     "ki": "Fraktur ej utesluten"
+    },
+    {
+     "atgard": "Vecka 1: A–Ö-rörelser, handduk med tårna, viktöverföring, normal gång",
+     "motivering": "Nedsatt ROM och svullnad",
+     "dos": "A–Ö 2–3 ggr/dag, handduk 30 s x3, viktöverföring 10x3",
+     "ki": "Pressa inte smärtgränsen akut"
+    },
+    {
+     "atgard": "Vecka 2: gummiband DF och sup/pron, tåhäv, enbensstående",
+     "motivering": "Svaga peroneii, nedsatt balans",
+     "dos": "10x3, enbensstående 30 s x3",
+     "ki": ""
+    },
+    {
+     "atgard": "Vecka 3: enbens tåhäv rakt/böjt knä, klockan, balansbräda, enbenshopp, skater jumps → idrottsspecifikt",
+     "motivering": "Funktion och återgång. Neuromuskulär träning är bäst som sekundärprevention",
+     "dos": "10–15x3, hopp 6–12x3",
+     "ki": ""
+    },
+    {
+     "atgard": "Glid talus dorsalt grad III (fig 59a)",
+     "motivering": "Bara vid ledfynd: nedsatt DF + nedsatt dorsalt talusglid",
+     "dos": "Grad III i aktuellt DF-ytterläge, retest",
+     "ki": "Ingen grad III akut eller i riktning med ökat glid. Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet/ökat glid, hårt end-feel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma, fraktur ej utesluten"
+    },
+    {
+     "atgard": "Tejp/ortos vid återgång",
+     "motivering": "Minskar risken för ny stukning",
+     "dos": "Vid behov första tiden",
+     "ki": ""
+    }
+   ]
+  },
+  {
+   "namn": "Kvarstående besvär efter stukning (stel fotled, låst cuboideum, instabilitet)",
+   "kanns_igen_pa": [
+    "Stukning för veckor/månader sedan",
+    "Fortfarande stel vid huksitt/löpning",
+    "Ont lateralt i mellanfoten",
+    "Känns ostadig, nya stukningar",
+    "Rehab avbruten"
+   ],
+   "struktur": "Beror på fynden: stel talocruralled (nedsatt dorsalt talusglid), distala fibula fast ventralt, låst cuboideum, subtalar. Eller funktionell instabilitet (proprioception, peroneii), peroneussena, n. suralis",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är rörelse- och belastningsberoende. Neuropatisk om brännande/stickningar i n. suralis-området och positiv neurodynamik",
+   "patokin": "Patokinesiologi: skadan gav nedsatt DF och balans → kompensation (foten vinklas ut och pronerar i huksitt, kort steg). Kan överbelasta knä och hälsena",
+   "bidragande_leta_efter": [
+    "Avbruten eller ingen rehab",
+    "För tidig återgång",
+    "Bara tejp",
+    "Upprepade stukningar",
+    "Generell ledlaxitet",
+    "Ingen balansträning",
+    "Kort FHL"
+   ],
+   "diff": [
+    {
+     "diagnos": "Mekanisk instabilitet",
+     "skiljer_sig": "Ökad laxitet",
+     "diffa_bort_med": "Draglåda/ligamenttest (funktionell instabilitet = normal laxitet, dålig balans)"
+    },
+    {
+     "diagnos": "Missad syndesmosskada",
+     "skiljer_sig": "Ont vid belastad DF, högre upp",
+     "diffa_bort_med": "Gloeck syndesmos, kompressionstest"
+    },
+    {
+     "diagnos": "Peroneussenskada",
+     "skiljer_sig": "Svullnad bakom lat. malleol",
+     "diffa_bort_med": "Palpation, motstånd PF–pron"
+    },
+    {
+     "diagnos": "N. suralis/peroneus",
+     "skiljer_sig": "Stickningar, brännande",
+     "diffa_bort_med": "SLR suralis, Tinel"
+    },
+    {
+     "diagnos": "Osteokondral talusskada/missad fraktur bas MT 5",
+     "skiljer_sig": "Djup kvarstående smärta och svullnad",
+     "diffa_bort_med": "Långdragna besvär → ortoped"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i rörelse/funktionella test",
+     "test": "Huksitt, utfall mot vägg",
+     "positivt_betyder": "Nedsatt DF jämfört med frisk sida"
+    },
+    {
+     "steg": "Ledspelstest",
+     "test": "Talus dorsalt, distala fibula dorsalt, prox. fibula, cuboideum, subtalar",
+     "positivt_betyder": "Nedsatt + fast end-feel = stel led → mobilisera"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Draglåda, ligamenttest",
+     "positivt_betyder": "Ökat glid = instabilitet, ingen mob åt det hållet"
+    },
+    {
+     "steg": "Muskelfunktion (och neurologi)",
+     "test": "Peroneustest, tåhäv, enbensstående",
+     "positivt_betyder": "Svaga peroneii/dålig balans → träning"
+    },
+    {
+     "steg": "Muskelfunktion (och neurologi)",
+     "test": "SLR suralis, Tinel",
+     "positivt_betyder": "Nervkomponent"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Glid talus dorsalt grad III (fig 59a), Mulligan stående tibia ventralt",
+     "motivering": "Nedsatt DF + nedsatt dorsalt talusglid",
+     "dos": "Grad III i ytterläget, retest DF. Hemma utfall mot vägg",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet/ökat glid, hårt end-feel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma, fraktur ej utesluten"
+    },
+    {
+     "atgard": "Glid distala fibula dorsalt (fig 60b–c), Mulligan + tejp fibula dorsalt",
+     "motivering": "Distala fibula fast ventralt",
+     "dos": "Grad III, retest huksitt",
+     "ki": "Inte vid ökat glid"
+    },
+    {
+     "atgard": "Cuboideum dorsalt (fig 52b), manipulation efter supinationsvåld",
+     "motivering": "Nedsatt dorsalglid cuboideum (konvex)",
+     "dos": "Litet snabbt tryck vid manipulation",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet/ökat glid, hårt end-feel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma, fraktur ej utesluten"
+    },
+    {
+     "atgard": "Balans och peroneusträning: enbensstående, klockan, balansbräda, hopp, peroneii inre bana i krokligg, tåhäv med loop",
+     "motivering": "Funktionell instabilitet, svaga peroneii",
+     "dos": "Tåhäv med loop upp mot 15 reps 2–3 set",
+     "ki": ""
+    },
+    {
+     "atgard": "Töj FHL + glid prox. fibula antero-lateralt (fig 61b)",
+     "motivering": "Prox. fibula dorsalställd + kort FHL",
+     "dos": "Grad III",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet/ökat glid, hårt end-feel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma, fraktur ej utesluten"
+    }
+   ]
+  },
+  {
+   "namn": "Akillestendinopati (mitt på senan)",
+   "kanns_igen_pa": [
+    "Smygande debut efter snabbt ökad träning",
+    "Ont mitt på hälsenan",
+    "Stel i början av passet, avtar under träning",
+    "Morgonstel dagen efter",
+    "Ont i trappan",
+    "Nya skor"
+   ],
+   "struktur": "Hälsenan (gastrocnemius + soleus) mitt på senan. Förtjockad, palpationsöm. Överbelastad sena som inte hunnit anpassa sig",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är belastningsberoende, lokal, startsmärta som avtar och återskapas av tåhäv/hopp",
+   "patokin": "Kinesiopatologi eftersom för snabbt ökad belastning ger besvären. Fynd: ont vid frånskjut, smärtsamma enbens tåhäv, nedsatt DF pga smärta",
+   "bidragande_leta_efter": [
+    "Snabb ökning av träning",
+    "Nya skor, nytt underlag",
+    "Otillräcklig återhämtning",
+    "Övervikt, ålder, diabetes typ 2",
+    "Tidigare vadskada",
+    "Fel teknik, muskelobalans, felställning"
+   ],
+   "diff": [
+    {
+     "diagnos": "Hälseneruptur",
+     "skiljer_sig": "Plötslig smäll, svårt att stå på tå",
+     "diffa_bort_med": "Thompson, inspektion (senan syns inte)"
+    },
+    {
+     "diagnos": "Bursit",
+     "skiljer_sig": "Lokal svullnad och värme just proximalt om fästet, skotryck",
+     "diffa_bort_med": "Palpation av bursan"
+    },
+    {
+     "diagnos": "Plantarfasciit",
+     "skiljer_sig": "Ont under hälen, första stegen",
+     "diffa_bort_med": "Windlass-test, palpera calcaneus anteromedialt"
+    },
+    {
+     "diagnos": "FHL-tendinopati",
+     "skiljer_sig": "Insida fot, dansare/för stora skor",
+     "diffa_bort_med": "Töj stortåext i max PF + kraft stortåflex"
+    },
+    {
+     "diagnos": "Tib. post.-tendinopati",
+     "skiljer_sig": "Insida underben/med. malleol",
+     "diffa_bort_med": "Isometrisk PF–sup, palpation"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Svullnad, atrofi vad",
+     "positivt_betyder": "Atrofi = längre förlopp"
+    },
+    {
+     "steg": "Aktiv/passiv rörlighet",
+     "test": "DF, soleuslängd mot vägg",
+     "positivt_betyder": "Nedsatt DF/kort soleus"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Thompson",
+     "positivt_betyder": "Utesluta ruptur"
+    },
+    {
+     "steg": "Muskelfunktion (och neurologi)",
+     "test": "Enbens tåhäv (antal och när smärtan kommer)",
+     "positivt_betyder": "Utvärderingsmått"
+    },
+    {
+     "steg": "Muskelfunktion (och neurologi)",
+     "test": "Isometrisk PF, soleus i magligg",
+     "positivt_betyder": "Smärta + nedsatt kraft = sena"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Senan, fästet, bursan",
+     "positivt_betyder": "Förtjockning och ömhet mitt på = tendinopati mitt på senan"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information + pausa/minska utlösande aktivitet",
+     "motivering": "Belastningen översteg senans kapacitet. Vila helt är fel",
+     "dos": "NRS 3–4 ok under träning, inte mer ont morgonen efter",
+     "ki": ""
+    },
+    {
+     "atgard": "Isometrisk tåhäv (Cook steg 1)",
+     "motivering": "Irritabel smärtande sena, isometri smärtlindrar",
+     "dos": "70 % av tåhävshöjd, 45 s, vila 2 min, 5 ggr, 1–2 ggr/dag",
+     "ki": "Hög irritabilitet: inga hopp"
+    },
+    {
+     "atgard": "Excentrisk tåhäv på trappkant",
+     "motivering": "Svag sena. Böjt knä = soleus",
+     "dos": "Upp på två, ned på ett, 3x15 2 ggr/dag, rakt + böjt knä, 12 v",
+     "ki": ""
+    },
+    {
+     "atgard": "Stegra: exc–konc, sittande tåhäv med vikt, enbens tåhäv → plyometri → återgång",
+     "motivering": "Senan ska klara kraven i idrotten",
+     "dos": "När föregående steg tolereras",
+     "ki": ""
+    },
+    {
+     "atgard": "Lätt vadtöjning, se över skor",
+     "motivering": "Kort soleus, nya skor",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "Glid talus dorsalt grad III",
+     "motivering": "Bara om nedsatt DF + nedsatt dorsalt talusglid",
+     "dos": "Grad III",
+     "ki": "Thompson positiv → läkare. Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet/ökat glid, hårt end-feel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma, fraktur ej utesluten"
+    }
+   ]
+  },
+  {
+   "namn": "Plantarfasciit (plantar fasciopati)",
+   "kanns_igen_pa": [
+    "Ont under hälen, värst första stegen på morgonen och efter att ha suttit",
+    "Bättre efter några minuter, värre igen efter mycket stående",
+    "Hårt golv, mer promenader, viktuppgång",
+    "Inget trauma, inga domningar"
+   ],
+   "struktur": "Plantarfascians fäste anteriort–medialt på calcaneus. Fascian håller mediala valvet (windlass)",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är belastningsberoende med startsmärta och lokal ömhet",
+   "patokin": "Kinesiopatologi eftersom belastningen och fotställningen ger besvären. Fynd: ökat navicular drop, valvet höjs inte vid MTP 1-ext, kort soleus",
+   "bidragande_leta_efter": [
+    "Långvarigt stående på hårt golv",
+    "Snabbt ökad gång/löpning",
+    "Övervikt",
+    "Platta/slitna skor",
+    "Pes planus eller pes cavus",
+    "Stram vad, nedsatt stortåext"
+   ],
+   "diff": [
+    {
+     "diagnos": "Fettkudden under hälen",
+     "skiljer_sig": "Ont mitt under hälen",
+     "diffa_bort_med": "Palpation: tunn/öm fettkudde"
+    },
+    {
+     "diagnos": "Tarsaltunnelsyndrom (n. tibialis)",
+     "skiljer_sig": "Stickningar/brännande i fotsulan",
+     "diffa_bort_med": "Tinel bakom med. malleol, SLR tibialis"
+    },
+    {
+     "diagnos": "Akillestendinopati/bursit",
+     "skiljer_sig": "Ont baktill på hälen",
+     "diffa_bort_med": "Palpation hälsena/bursa, tåhäv"
+    },
+    {
+     "diagnos": "Sever (apofysit calcaneus)",
+     "skiljer_sig": "Idrottande barn",
+     "diffa_bort_med": "Ålder"
+    },
+    {
+     "diagnos": "Entesit vid inflammatorisk sjukdom",
+     "skiljer_sig": "Andra leder, ryggen, båda hälarna",
+     "diffa_bort_med": "Anamnes → läkare"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Valv, calcaneus, fettkudde, skor",
+     "positivt_betyder": "Planus/cavus"
+    },
+    {
+     "steg": "Inspektion i rörelse/funktionella test",
+     "test": "Navicular drop, windlass belastad",
+     "positivt_betyder": "> 1 cm drop, valvet höjs inte"
+    },
+    {
+     "steg": "Inspektion i rörelse/funktionella test",
+     "test": "Soleuslängd, FHL-längd",
+     "positivt_betyder": "Kort = bidragande"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Windlass-test obelastat och belastat",
+     "positivt_betyder": "Hälsmärta i slutläget = plantarfasciit"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Calcaneus anteromedialt",
+     "positivt_betyder": "Öm = fascians fäste"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information + belastningsanpassning, mjuka fotbäddar, dämpande skor",
+     "motivering": "Överbelastning",
+     "dos": "Minska stående/promenader en tid",
+     "ki": ""
+    },
+    {
+     "atgard": "Low dye-tejp",
+     "motivering": "Positiv windlass/överpronation, avlastar fascian",
+     "dos": "",
+     "ki": "Hudåkomma"
+    },
+    {
+     "atgard": "Fotgymnastik (foot shortening, handduk, stigbygeln)",
+     "motivering": "Stort navicular drop, svag valvkontroll",
+     "dos": "Foot shortening 5 s x10, handduk 30 s x3",
+     "ki": ""
+    },
+    {
+     "atgard": "Töj vad/soleus",
+     "motivering": "Kort soleus, nedsatt DF",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "Glid falangbas MTP 1 dorsalt grad III (fig 45a)",
+     "motivering": "Bara vid nedsatt MTP 1-ext + nedsatt dorsalt glid",
+     "dos": "Grad III i ext-ytterläget",
+     "ki": "Allmän KI grad III: patienten vill inte, ledinflammation, hypermobilitet/ökat glid, hårt end-feel, ökad smärta/spasm, kärlsjukdom, blödarsjuka, osteoporos, hudåkomma, fraktur ej utesluten"
+    }
+   ]
+  },
+  {
+   "namn": "Tibialis posterior-tendinopati/dysfunktion",
+   "kanns_igen_pa": [
+    "Smärta insida underben och bakom/under mediala malleolen",
+    "Aktivitetsrelaterad",
+    "Plattfot, valvet sjunker, too many toes"
+   ],
+   "struktur": "Senan m. tibialis posterior bakom mediala malleolen (Tom) ner mot naviculare. Dysfunktion → mediala valvet sjunker",
+   "smarttyp": "Nociceptiv mekanisk eftersom smärtan är belastningsberoende, lokal och kommer vid motstånd PF–sup",
+   "patokin": "Kinesiopatologi eftersom överpronation/plattfot belastar senan. Fynd: navicular drop > 1 cm, everterad calcaneus. Ond cirkel: svag sena → lägre valv",
+   "bidragande_leta_efter": [
+    "Ökad aktivitet",
+    "Pes planus",
+    "Övervikt",
+    "Nya/platta skor",
+    "Obalans peroneii mot tib. post.",
+    "Nedsatt DF"
+   ],
+   "diff": [
+    {
+     "diagnos": "FHL-tendinopati",
+     "skiljer_sig": "Smärta vid stortåflex, dansare",
+     "diffa_bort_med": "Töj stortåext i max PF + kraft stortåflex"
+    },
+    {
+     "diagnos": "Tarsaltunnel (n. tibialis)",
+     "skiljer_sig": "Stickningar i fotsulan",
+     "diffa_bort_med": "Tinel, SLR tibialis"
+    },
+    {
+     "diagnos": "Stressfraktur (tibia, naviculare)",
+     "skiljer_sig": "Punktöm ben",
+     "diffa_bort_med": "Palpation → läkare"
+    },
+    {
+     "diagnos": "Periostit/shin splints",
+     "skiljer_sig": "Diffus ömhet längs tibiakanten, löpare",
+     "diffa_bort_med": "Palpation längs tibia"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Inspektion i vila",
+     "test": "Pes planus, too many toes, calcaneus",
+     "positivt_betyder": "Överpronation"
+    },
+    {
+     "steg": "Inspektion i rörelse/funktionella test",
+     "test": "Navicular drop",
+     "positivt_betyder": "> 1 cm"
+    },
+    {
+     "steg": "Muskelfunktion (och neurologi)",
+     "test": "Isometrisk PF–supination, enbens tåhäv",
+     "positivt_betyder": "Smärta = tendinopati. Valvet ska lyftas i tåhäv"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Senan bakom med. malleol, fäste naviculare",
+     "positivt_betyder": "Öm sena"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Information, minska utlösande aktivitet, inlägg för längsvalvet",
+     "motivering": "Överpronation belastar senan",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "Theraband: framfot abd → add med hälen i golvet",
+     "motivering": "Svag tib. post.",
+     "dos": "3x15 2 ggr/dag, 10 v",
+     "ki": ""
+    },
+    {
+     "atgard": "Excentrisk tib. post.: mediala halva foten utanför pall, sänk",
+     "motivering": "Stort navicular drop, senan behöver belastas",
+     "dos": "Hjälp upp med andra foten, sedan båda",
+     "ki": "Smärtsam sena: börja isometriskt"
+    },
+    {
+     "atgard": "Stigbygeln: foot shortening, handduk, stående inversion",
+     "motivering": "Valvkontroll",
+     "dos": "30 s x3, stående inversion 1–2 min",
+     "ki": "Misstänkt ruptur/stressfraktur → läkare"
+    }
+   ]
+  },
+  {
+   "namn": "Syndesmosskada (distala tibiofibularleden)",
+   "kanns_igen_pa": [
+    "Trauma med utåtrotation och DF/hyperextension",
+    "Ont framtill-lateralt ovanför fotleden",
+    "Ont vid belastad DF (trappa, huksitt)"
+   ],
+   "struktur": "Lig. tibiofibulare anterius, ev. membrana interossea. Talus breda främre del spränger isär gaffeln i DF",
+   "smarttyp": "Nociceptiv inflammatorisk akut → nociceptiv mekanisk eftersom smärtan kommer vid belastad DF och utåtrotation",
+   "patokin": "Patokinesiologi: skadan gör att patienten undviker belastad DF. Kort steg, svårt med trappa och huksitt",
+   "bidragande_leta_efter": [
+    "Mekanism med utåtrotation + DF",
+    "Svårt trauma",
+    "Smärta högre upp än FTA"
+   ],
+   "diff": [
+    {
+     "diagnos": "Fraktur (lat. malleol, prox. fibula)",
+     "skiljer_sig": "Benömhet",
+     "diffa_bort_med": "Ottawa + palpera hela fibula"
+    },
+    {
+     "diagnos": "FTA-skada",
+     "skiljer_sig": "Supinationsmekanism, öm FTA",
+     "diffa_bort_med": "Draglåda, FTA-test"
+    },
+    {
+     "diagnos": "Deltoideumskada",
+     "skiljer_sig": "Eversion, ömt medialt",
+     "diffa_bort_med": "Eversionstest, palpation"
+    },
+    {
+     "diagnos": "Osteokondral talusskada",
+     "skiljer_sig": "Djup kvarstående smärta",
+     "diffa_bort_med": "Läkare"
+    }
+   ],
+   "undersokning_fokus": [
+    {
+     "steg": "Provokation/avlastning (Gloeck)",
+     "test": "Gloeck syndesmos",
+     "positivt_betyder": "Mindre smärta vid kompression = syndesmos"
+    },
+    {
+     "steg": "Ledtest tibiofibularlederna",
+     "test": "Distala tibiofib.",
+     "positivt_betyder": "Smärta/ökat glid"
+    },
+    {
+     "steg": "Specifika test",
+     "test": "Talar tilt i max DF, kompressionstest",
+     "positivt_betyder": "Smärta = gaffeln breddas"
+    },
+    {
+     "steg": "Palpation",
+     "test": "Ottawa, hela fibula, syndesmosen",
+     "positivt_betyder": "Fraktur/syndesmos"
+    }
+   ],
+   "behandling": [
+    {
+     "atgard": "Läkare vid misstänkt fraktur eller tydlig instabilitet",
+     "motivering": "Svårdiagnostiserat",
+     "dos": "",
+     "ki": ""
+    },
+    {
+     "atgard": "PEACE & LOVE, rehab som ligamentskada men längre",
+     "motivering": "Syndesmosen läker långsamt",
+     "dos": "Ca 12 v",
+     "ki": "Ingen grad III akut"
+    },
+    {
+     "atgard": "Successiv belastning: rörlighet, styrka, balans, funktion, hopp sist. Tejp/ortos vid återgång",
+     "motivering": "Belastad DF breddar gaffeln, öka stegvis",
+     "dos": "",
+     "ki": "Ingen mobilisering av distala tibiofib. vid ökat glid"
+    }
+   ]
+  }
+ ],
+ "forvaxlingar": [
+  {
+   "a": "Lateral stukning (FTA)",
+   "b": "Syndesmosskada",
+   "skiljer": [
+    "Mekanism: supination vs utåtrotation + DF",
+    "Ömhet: FTA framför lat. malleol vs högre upp över syndesmosen",
+    "Test: draglåda/FTA-test vs Gloeck syndesmos, kompressionstest, talar tilt",
+    "Rehabtid: ca 3 v vs ca 12 v"
+   ]
+  },
+  {
+   "a": "Akillestendinopati",
+   "b": "Plantarfasciit",
+   "skiljer": [
+    "Plats: mitt på hälsenan vs under hälen anteromedialt",
+    "Test: tåhäv/isometrisk PF vs windlass",
+    "Palpation: förtjockad sena vs calcaneus anteromedialt"
+   ]
+  },
+  {
+   "a": "Akillestendinopati",
+   "b": "Hälseneruptur",
+   "skiljer": [
+    "Debut: smygande vs plötslig smäll",
+    "Kraft: kan stå på tå vs kan inte",
+    "Thompson: negativt vs ingen PF"
+   ]
+  },
+  {
+   "a": "Plantarfasciit",
+   "b": "Tarsaltunnelsyndrom",
+   "skiljer": [
+    "Symtom: startsmärta under hälen vs stickningar/brännande i fotsulan",
+    "Test: windlass vs Tinel bakom med. malleol, SLR tibialis"
+   ]
+  },
+  {
+   "a": "Mekanisk instabilitet",
+   "b": "Funktionell instabilitet",
+   "skiljer": [
+    "Draglåda: ökat glid vs normalt",
+    "Fynd: laxitet vs dålig balans/svaga peroneii",
+    "Behandling: ingen mob i instabil riktning, träning i båda"
+   ]
+  }
+ ],
+ "kort": [
+  {
+   "id": "rot-l4",
+   "q": "Patienten har svag DF och supination (tib. ant.). Vilken rot?",
+   "a": "L4.",
+   "varfor": "Svag DF utan fotledsfynd ska få dig att undersöka ländryggen.",
+   "las": "Tibialis anterior gör DF och supination och försörjs främst från L4. Är den svag utan att foten har ett trauma ska du tänka rot och inte fot. Kontrollera då L4-dermatomet på insidan av underbenet och patellarreflexen (L3–L4). Fallgropen är att tro att svag DF bara beror på en stel fotled. En stel led ger nedsatt rörlighet men inte nedsatt kraft.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "rot-l5",
+   "q": "Svag stortåextension (EHL). Vilken rot?",
+   "a": "L5.",
+   "varfor": "EHL är det renaste L5-testet, så det avgör om foten eller ryggen är orsaken.",
+   "las": "M. extensor hallucis longus lyfter stortån och är kursens nyckelmuskel för L5. Testa den isometriskt och jämför sidorna. Hittar du svaghet letar du vidare efter L5-dermatomet, tibialis posterior-reflexen och atrofi i EDB. Fallgrop: om både eversion och tåextension är svaga kan det i stället vara n. peroneus communis vid fibulahuvudet.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "rot-s1",
+   "q": "Svag eversion (peroneii). Vilken rot?",
+   "a": "S1.",
+   "varfor": "Svag eversion kan vara S1 men också svaga peroneii efter stukning, så kolla reflex och dermatom.",
+   "las": "Peroneus longus och brevis gör pronation och eversion och räknas till S1. Efter en stukning är peroneii ofta svaga av skadan i sig. Därför räcker inte kraften för att säga S1. Det är när akillesreflexen är nedsatt och känseln på utsidan av foten är påverkad som rotpåverkan blir trolig.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "dermatom-l4",
+   "q": "Känselnedsättning på insidan av underbenet ner mot mediala malleolen. Vilken rot?",
+   "a": "L4.",
+   "varfor": "Dermatomet hjälper dig skilja rotpåverkan från lokal fotledsskada.",
+   "las": "L4 ger känsel på insidan av underbenet ner mot mediala malleolen. Känselbortfall i ett dermatom pekar på rot, medan bortfall i en perifer nervs område pekar på nerven. Testa alltid båda sidor med lätt beröring. Fallgrop: att hitta på känselfynd som inte står i fallet.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "dermatom-l5",
+   "q": "Domning på insidan av foten och stortån. Vilken rot?",
+   "a": "L5.",
+   "varfor": "Domning i foten utan trauma pekar mot ryggen och då ska neurologin göras.",
+   "las": "L5-dermatomet täcker insidan av foten, stortån och området mellan dig I och II. Domning här utan fotskada ska leda till lumbal screening, som kursen säger ska göras vid misstanke om ländryggsbesvär. Ta sedan EHL och tibialis posterior-reflexen. Fallgrop: att stanna i foten och missa ryggen.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Inspektion i rörelse (lumbal screening)"
+  },
+  {
+   "id": "dorsum-dig1-2",
+   "q": "Domning på fotryggen mellan dig I och II. Vilka två orsaker?",
+   "a": "L5 eller n. peroneus profundus.",
+   "varfor": "Du måste kunna skilja rot från perifer nerv: rot ger fler ryggfynd och utbredd neurologi.",
+   "las": "Huden mellan dig I och II ligger både i L5-dermatomet och i n. peroneus profundus område. Profundus gör också DF och stortåextension, så kraften hjälper inte alltid. Skillnaden är att rotpåverkan ger fler fynd: ryggsmärta, positiv lumbal screening och nedsatt tibialis posterior-reflex. Perifer nerv ger fynd bara i nervens område och kan provoceras med SLR peroneus eller Tinel.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi och Nerver"
+  },
+  {
+   "id": "lateral-fotrand",
+   "q": "Domning på laterala fotranden och lilltån. Vilka två orsaker?",
+   "a": "S1-dermatom eller n. suralis.",
+   "varfor": "Efter stukning är n. suralis troligare. Med ryggsmärta tänker du S1.",
+   "las": "Laterala fotranden täcks både av S1-dermatomet och av n. suralis som går bakom laterala malleolen. Har patienten stukat foten kan suralis ha skadats. Har patienten ryggsmärta och nedsatt akillesreflex är S1 troligare. Testa SLR suralis och Tinel bakom laterala malleolen för att skilja dem.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi och Nerver"
+  },
+  {
+   "id": "reflex-akilles",
+   "q": "Akillesreflexen är nedsatt. Vilken rot?",
+   "a": "S1.",
+   "varfor": "Reflexen är ett objektivt fynd som stärker rotpåverkan S1.",
+   "las": "Akillesreflexen går via S1. Reflexen kan patienten inte påverka, så den är ett av de säkraste neurologiska fynden. Jämför alltid sidorna eftersom reflexer kan vara svaga hos båda. Fallgrop: en nedsatt reflex efter en hälseneruptur betyder inte S1, eftersom senan inte fungerar.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "tagang",
+   "q": "Patienten klarar inte att gå på tå. Vilka rötter?",
+   "a": "S1–S2.",
+   "varfor": "Tågång är ett snabbt funktionellt screeningtest för S1 innan du testar enskilda muskler.",
+   "las": "Att gå på tå kräver plantarflexorerna som försörjs av S1–S2. Det är ett snabbt test i stående innan du går ner på britsen. Svag tågång kan också bero på smärta i hälsenan eller ruptur, så fråga dig varför det inte går. Smärta talar för sena, ren svaghet med neurologi för rot.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "halgang",
+   "q": "Patienten klarar inte att gå på hälarna. Vilka rötter?",
+   "a": "L4–L5.",
+   "varfor": "Hälgång screenar DF-kraften och därmed L4–L5.",
+   "las": "Hälgång kräver att tibialis anterior och tåextensorerna lyfter framfoten. De försörjs av L4 och L5. Går det inte testar du sedan tibialis anterior (L4) och EHL (L5) var för sig. Det visar vilken rot det gäller.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Neurologi"
+  },
+  {
+   "id": "edb-atrofi",
+   "q": "Atrofi i m. extensor digitorum brevis (köttbullen). Vad tyder det på?",
+   "a": "L5-påverkan.",
+   "varfor": "Atrofin syns i inspektionen och talar för långvarig rotpåverkan.",
+   "las": "EDB är den lilla muskelbulan på fotryggens utsida som kursen kallar köttbullen. Kursen tar upp atrofi i den under inspektion i vila som tecken på L5. Atrofi tar tid att utvecklas, så den tyder på en påverkan som pågått ett tag. Jämför alltid sidorna.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 2 Inspektion i vila"
+  },
+  {
+   "id": "rom-talocrural",
+   "q": "Normal PF och DF i talocruralleden?",
+   "a": "PF 40°, DF 20°.",
+   "varfor": "Du behöver normalvärdet för att säga att DF är nedsatt efter en stukning.",
+   "las": "Kursen anger 40° PF och 20° DF i talocruralleden både aktivt och passivt. Efter stukning är DF ofta nedsatt eftersom talus inte glider dorsalt. Mät och jämför med friska sidan och med normalvärdet. Bedöm också kvalitet och end-feel i passiv rörelse.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Rörlighet passiv/aktiv"
+  },
+  {
+   "id": "gang-df",
+   "q": "Hur mycket DF krävs för normal gång?",
+   "a": "10°.",
+   "varfor": "Mindre DF än så förklarar kompensationer i gången och motiverar talusglid.",
+   "las": "Under gång måste tibia kunna föras fram över foten och det kräver ca 10° DF. Saknas det kompenserar patienten med att vrida ut foten, lyfta hälen tidigt eller pronera mer. Det kan bidra till överbelastning på andra ställen. Därför är nedsatt DF ett viktigt fynd att koppla till gången.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 1 inledningen"
+  },
+  {
+   "id": "gang-mtp1",
+   "q": "Hur mycket stortåextension krävs för normal gång?",
+   "a": "45°.",
+   "varfor": "Nedsatt MTP 1-extension stör frånskjutet och kan bidra till plantarfasciit.",
+   "las": "I frånskjutet extenderas stortån och spänner plantarfascian som lyfter valvet (windlass). Kursen kräver 45° för normal gång. Har patienten mindre, t.ex. vid hallux rigidus, fungerar windlass sämre. Det är ett fynd som kan motivera glid av falangbasen dorsalt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 1 inledningen; Pluggblad Fot och underben.pdf, s. 6 Hallux rigidus"
+  },
+  {
+   "id": "supination",
+   "q": "Vilka tre rörelser bildar supination i foten?",
+   "a": "Inversion, adduktion och plantarflexion.",
+   "varfor": "Det är stukningsmekanismen och förklarar varför FTA skadas.",
+   "las": "Supination är en kombinerad rörelse i subtalarleden och Choparts led. När foten viker sig i supination sträcks FTA mest eftersom det redan är sträckt i PF. Därför skadas FTA vid nästan varje vanlig stukning. Fallgrop: kursens quiz testar att supination inte innehåller DF eller eversion.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Rörlighet passiv/aktiv; Facit Quiz Fot-underben, fråga 8, 9 och 12"
+  },
+  {
+   "id": "cpp-talocrural",
+   "q": "Vilket är talocruralledens CPP?",
+   "a": "Maximal dorsalflexion.",
+   "varfor": "I max DF testas syndesmosen, eftersom talus breda del spränger isär gaffeln.",
+   "las": "Talus är bredare fram än bak. I max DF kilas den breda delen in i malleolgaffeln och leden blir låst. Därför är max DF ledens CPP och därför testas syndesmosen där med talar tilt. Ledspel testas inte i CPP eftersom leden inte ger efter.",
+   "kalla": "Facit Quiz Fot-underben, fråga 10, 11 och 25; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 4 Specifika test"
+  },
+  {
+   "id": "vilolage-talocrural",
+   "q": "Var ligger talocruralledens viloläge?",
+   "a": "Ca 10° PF, mitt mellan inversion och eversion.",
+   "varfor": "Där gör du grad I–II för smärtlindring.",
+   "las": "I viloläget är kapseln som mest slapp och leden har mest ledspel. Där testar du ledspel och ger traktion grad I–II när leden är irriterad. Grad III för rörelseökning görs i stället i aktuellt ytterläge. Samma viloläge gäller tibiofibularlederna.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Viloläge/CPP/kapsel; Facit Quiz Fot-underben, fråga 28"
+  },
+  {
+   "id": "kapsel-talocrural",
+   "q": "Vilket är talocruralledens kapselmönster?",
+   "a": "PF mer nedsatt än DF.",
+   "varfor": "Ser du det mönstret i passiv ROM pekar det mot leden och inte mot muskel.",
+   "las": "Ett kapselmönster är det typiska sättet en led blir stel på när hela kapseln är påverkad. För talocruralleden är PF mer nedsatt än DF. Ser du det i passiv rörlighet talar det för ledpåverkan, t.ex. artros eller efter immobilisering. Är bara DF nedsatt efter stukning är det oftare ett nedsatt talusglid.",
+   "kalla": "Facit Quiz Fot-underben, fråga 19; Pluggblad Fot och underben.pdf, s. 1 Viloläge/CPP/kapsel"
+  },
+  {
+   "id": "talus-glid",
+   "q": "Nedsatt DF efter stukning. Åt vilket håll glider du talus?",
+   "a": "Dorsalt, eftersom talus är konvex (fig 59a).",
+   "varfor": "Konvex led glider motsatt rörelsen, så regeln ger dig behandlingen direkt.",
+   "las": "Talus är den konvexa delen och glider åt motsatt håll mot rörelsen. Vid DF rullar talus framåt men glider bakåt. Därför ger du glid talus dorsalt i ryggliggande i aktuellt DF-ytterläge, grad III. Gör det bara om du har hittat nedsatt dorsalt talusglid och gör retest av DF efteråt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 10 Glidmobilisering (fig 59a); Pluggblad Fot och underben.pdf, s. 1 Konvex/konkav"
+  },
+  {
+   "id": "fibula-konkav",
+   "q": "Proximala tibiofibularleden: är fibulahuvudet konvext eller konkavt?",
+   "a": "Konkavt.",
+   "varfor": "Avgör glidriktningen när du mobiliserar proximala fibula.",
+   "las": "Fibulahuvudet är den konkava delen i proximala tibiofibularleden. Konkav yta glider åt samma håll som rörelsen. I praktiken glider du fibula åt det håll ledspelet är nedsatt: antero-lateralt (fig 61b) eller dorsalt-medialt (fig 61c). Fibula följer fotens rörelser, så en stel fibula kan begränsa fotleden.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Ledtest och s. 10 Glidmobilisering"
+  },
+  {
+   "id": "fibula-glid-normal",
+   "q": "Normal antero-posterior glidning av proximala fibula?",
+   "a": "1–3 mm.",
+   "varfor": "Normalvärdet behövs för att bedöma om glidet är nedsatt eller ökat.",
+   "las": "Fibula ska glida 1–3 mm mot tibia. Mindre än så är ett nedsatt ledspel som kan behandlas med glid. Mer än så är ett ökat glid och då ska du inte mobilisera i den riktningen. Jämför alltid med andra sidan.",
+   "kalla": "Facit Quiz Fot-underben, fråga 33"
+  },
+  {
+   "id": "cuboid-glid",
+   "q": "Ont lateralt i mellanfoten efter stukning. Vilket glid behöver cuboideum oftast?",
+   "a": "Dorsalt. Cuboideum är konvext (fig 52b).",
+   "varfor": "Låst cuboideum är en vanlig orsak till kvarstående besvär efter stukning.",
+   "las": "Vid supinationsvåld kan cuboideum hamna fel och låsa sig. Kursen säger att behov av dorsalglid är vanligast efter fotledsdistorsion. Testa ledspelet mot naviculare/cuneiforme III och mot calcaneus (fig 52a och 53a). Är det segt dorsalt behandlar du med glid dorsalt grad III och gör retest.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 11 Glidmobilisering (fig 52b)"
+  },
+  {
+   "id": "mtp1-glid",
+   "q": "Nedsatt stortåextension. Åt vilket håll glider du falangbasen?",
+   "a": "Dorsalt, falangbasen är konkav (fig 45a).",
+   "varfor": "Används vid plantarfasciit och hallux rigidus när MTP 1-extension är nedsatt.",
+   "las": "I MTP 1 är falangbasen konkav och glider åt samma håll som rörelsen. Extension betyder att tån går uppåt, så falangbasen glids dorsalt. Gör det grad III i extensionsytterläget när ledspelet är nedsatt. Är leden irriterad börjar du med traktion grad I–II i viloläget (fig 43b).",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 11 Glidmobilisering (fig 45a); Pluggblad Fot och underben.pdf, s. 6 Hallux rigidus"
+  },
+  {
+   "id": "fhl-fibula",
+   "q": "Patienten har kort FHL. Vilken led kan påverkas?",
+   "a": "Proximala tibiofib.: fibula blir dorsalställd.",
+   "varfor": "Därför töjer du FHL och glider proximala fibula antero-lateralt.",
+   "las": "FHL fäster på fibula. Är muskeln kort drar den fibula bakåt så att den står dorsalt. Kursen säger att du ska kolla FHL-längden när du behandlar proximala fibula. Behandlingen blir att töja FHL och glida fibula antero-lateralt (fig 61b).",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 10 Glidmobilisering (fig 61b)"
+  },
+  {
+   "id": "fhl-langd",
+   "q": "Hur mycket MTP 1-extension ska FHL tillåta i small knee bend?",
+   "a": "45°.",
+   "varfor": "Kort FHL kan ge både stortåsbesvär och fibulapåverkan.",
+   "las": "Testet görs i två steg: först MTP 1-extension i vanligt stående och sedan i small knee bend. I small knee bend är FHL mer sträckt och stortån ska ändå nå 45°. Når den inte det är FHL kort. Det kan bidra till dorsalställd fibula och sämre windlass.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Inspektion i rörelse"
+  },
+  {
+   "id": "navicular-drop",
+   "q": "När är navicular drop positivt?",
+   "a": "När naviculare sjunker mer än 1 cm.",
+   "varfor": "Visar att mediala valvet sjunker, viktigt vid tib. post. och plantarfasciit.",
+   "las": "Markera tuberositas naviculare och mät höjden till golvet med talus i neutral, sittande. Låt sedan patienten belasta foten och mät igen. Sjunker naviculare mer än 1 cm är testet positivt. Kursen kopplar ökat drop till överbelastning som plantarfasciit och tibialt medialt stressyndrom.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 2 Inspektion i rörelse"
+  },
+  {
+   "id": "soleus-langd",
+   "q": "Normal soleuslängd vid utfall mot vägg?",
+   "a": "3–8 cm från väggen.",
+   "varfor": "Kortare än 3 cm betyder nedsatt DF som du behöver förklara och behandla.",
+   "las": "Patienten gör ett utfall mot väggen med böjt knä och hälen i golvet. Avståndet mellan tårna och väggen mäts med måttband. Kursen anger 3–8 cm som normalt. Är det kortare beror det antingen på kort soleus eller på stel talocruralled. Det skiljer du med ledspelet.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 2 Inspektion i rörelse"
+  },
+  {
+   "id": "tahav-benchmark",
+   "q": "Hur många enbens tåhäv ska patienten klara för att springa milen?",
+   "a": "25 genom full ROM.",
+   "varfor": "Ett tydligt kriterium för återgång efter akilles eller stukning.",
+   "las": "Kursen använder 25 enbens tåhäv genom full ROM som benchmark för att springa milen. Fler eller färre beroende på vad patienten ska tillbaka till. Det ger ett mätbart mål i rehaben. Räkna bara korrekt utförda tåhäv.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 6 Muskelfunktion"
+  },
+  {
+   "id": "tahav-felkallor",
+   "q": "Nämn tre felkällor vid tåhäv.",
+   "a": "För lågt, inte rakt, böjer knät, för snabbt, lutar fram.",
+   "varfor": "Utan att se felen räknar du fel och missar svagheten.",
+   "las": "Kursen listar fem felkällor: för lågt, inte rakt, böjer knät, för snabbt och lutar sig fram. Varje fel gör att patienten fuskar sig till fler tåhäv. Tåhäv som inte går rakt upp beror ofta på dåliga peroneii, foten går då upp i supination. Rätta tekniken innan du räknar.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 6 Muskelfunktion och s. 13 Tåhävning"
+  },
+  {
+   "id": "rakt-bojt-kna",
+   "q": "Varför gör du tåhäv både med rakt och böjt knä?",
+   "a": "Rakt knä belastar gastrocnemius, böjt knä soleus.",
+   "varfor": "Då tränar du båda delarna av hälsenan vid tendinopati.",
+   "las": "Gastrocnemius går över knät och sträcks bara när knät är rakt. Med böjt knä är gastrocnemius slak och soleus får ta jobbet. Hälsenan består av båda musklernas senor. Därför görs excentrisk träning både rakt och böjt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 13 Tåhävning (soleus med flexion i knä); Pluggblad Fot och underben.pdf, s. 3 Akillestendinopati behandling"
+  },
+  {
+   "id": "windlass",
+   "q": "Hälsmärta i slutläget när du passivt extenderar stortån. Vad tyder det på?",
+   "a": "Plantarfasciit (windlass positivt).",
+   "varfor": "Windlass skiljer plantarfasciit från hälsena och nerv.",
+   "las": "När stortån extenderas spänns plantarfascian som ett rep runt en vinsch. Är fascians fäste på calcaneus överbelastat gör det ont i slutläget. Testet görs sittande med knät 90° och fixerad calcaneus, eller belastat i trappa. Positivt test är hälsmärta i slutet av MTP-extensionen.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 4–5 Specifika test (Windlass-test)"
+  },
+  {
+   "id": "plantarfasciit-igenkanning",
+   "q": "Ont under hälen värst de första stegen på morgonen. Vad misstänker du?",
+   "a": "Plantarfasciit.",
+   "varfor": "Startsmärtan är typisk och styr dig till windlass och palpation anteromedialt på calcaneus.",
+   "las": "Plantarfasciit är en överbelastning av fascians fäste under hälen. Det typiska är smärta de första stegen på morgonen och efter att ha suttit. Det blir bättre efter några minuter och värre igen efter mycket stående. Bekräfta med windlass-test och palpation anteriort-medialt på calcaneus.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 8 Plantarfasciit; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 7 Palpation på medialsidan"
+  },
+  {
+   "id": "tarsaltunnel",
+   "q": "Stickningar i fotsulan och Tinel positiv bakom mediala malleolen. Vilken nerv?",
+   "a": "N. tibialis (tarsaltunnelsyndrom).",
+   "varfor": "Det är diffen mot plantarfasciit när hälsmärtan har nervsymtom.",
+   "las": "N. tibialis går bakom mediala malleolen mellan Dick och Harry och vidare till fotsulan. Kläms den i tarsaltunneln ger den stickningar och brännande smärta i fotsulan. Plantarfasciit ger inte stickningar. Testa Tinel bakom mediala malleolen och SLR tibialis.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 8 Tarsaltunnelsyndrom; Pluggblad Fot och underben.pdf, s. 3 Plantarfasciit diff"
+  },
+  {
+   "id": "tom-dick-harry",
+   "q": "Vilka senor ligger bakom mediala malleolen (Tom, Dick and Harry)?",
+   "a": "Tib. post., flexor digitorum longus, flexor hallucis longus.",
+   "varfor": "Du måste veta vad du palperar vid medial smärta.",
+   "las": "Tom = tibialis posterior, Dick = flexor digitorum longus, Harry = flexor hallucis longus. Kursens minnesregel är TIB-DIG-VAN-HAL. Tom ligger närmast malleolen. Vid medial smärta palperar du dem i tur och ordning och testar dem med motstånd.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 7 Palpation på medialsidan"
+  },
+  {
+   "id": "fhl-test",
+   "q": "Vilket test pekar på FHL-tendinopati?",
+   "a": "Smärta vid töjd stortåextension i max PF och vid kraft stortåflexion.",
+   "varfor": "Skiljer FHL från tib. post. vid medial smärta.",
+   "las": "FHL går bakom mediala malleolen precis som tib. post., så smärtan kan ligga på samma ställe. FHL böjer stortån, tib. post. gör PF och supination. Gör det ont när du töjer stortån i extension med foten i max PF, eller vid stortåflexion mot motstånd, är det FHL. Det är vanligt hos dansare och vid för stora skor.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 2 Akillestendinopati diff och s. 5 Tib. post. diff"
+  },
+  {
+   "id": "thompson",
+   "q": "Plötslig smäll i hälsenan. Du klämmer vaden och foten plantarflexerar inte. Vad gör du?",
+   "a": "Hälseneruptur. Remiss till läkare.",
+   "varfor": "Ruptur ska aldrig tränas som tendinopati.",
+   "las": "Thompson görs i magliggande med foten utanför britsen. Du klämmer mitt på vaden och en hel sena ger en liten PF. Ingen rörelse betyder att senan är av. Det är en röd flagga som ska till läkare, inte till träning.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 5 Specifika test; Pluggblad Fot och underben.pdf, s. 3 Tekniker akilles"
+  },
+  {
+   "id": "bursit",
+   "q": "Lokal svullnad och värme just ovanför hälsenefästet och skotryck. Vad tänker du?",
+   "a": "Bursit.",
+   "varfor": "Diffas från tendinopati genom att palpera bursan och inte mitt på senan.",
+   "las": "Det finns en slemsäck precis proximalt om hälsenans fäste på calcaneus. Den irriteras ofta av tryck från skon. Akillestendinopati sitter i stället mitt på senan, som känns förtjockad. Palpera senan och fästet var för sig för att skilja dem.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 6 Palpation; Pluggblad Fot och underben.pdf, s. 2 Akillestendinopati diff"
+  },
+  {
+   "id": "draglada",
+   "q": "Vilket ligament testar främre draglådan?",
+   "a": "Lig. fibulotalare anterius (FTA).",
+   "varfor": "FTA skadas vid nästan varje supinationsstukning.",
+   "las": "Patienten ligger på rygg med hälen i britsen och lätt böjt knä. Du drar tibia dorsalt med foten fixerad, vilket är samma sak som att talus går fram. FTA håller emot den rörelsen. Ökat glid jämfört med friska sidan betyder att FTA är skadat.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 5 Specifika test; ABC fotledsdistortion Ottawa-kriterier Läkartidningen 2014, s. 2"
+  },
+  {
+   "id": "draglada-tid",
+   "q": "När är draglådan mest pålitlig?",
+   "a": "4–7 dagar efter skadan.",
+   "varfor": "Akut svullnad och smärta gör testet osäkert.",
+   "las": "De första dagarna är foten svullen och patienten spänner emot. Då kan testet både missa en skada och ge falskt positivt svar. Läkartidningen anger att diagnostiken är pålitligast 4–7 dagar efter skadan. Säg därför att du testar igen om du ser patienten akut.",
+   "kalla": "ABC fotledsdistortion Ottawa-kriterier Läkartidningen 2014, s. 3"
+  },
+  {
+   "id": "fta-test",
+   "q": "I vilket läge testar du FTA?",
+   "a": "PF + inversion.",
+   "varfor": "FTA är sträckt i PF, så det är där det belastas.",
+   "las": "Patienten sitter med underbenet hängande över britskanten. Du sätter talocruralleden i PF och ger inversion. FTA sträcks då och smärta eller ökat glid pekar på skada. Det är ett av kursens fyra ligamenttest som Physiotutors kallar talar tilt.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 5 Specifika test"
+  },
+  {
+   "id": "cf-test",
+   "q": "I vilket läge testar du CF?",
+   "a": "Neutral + inversion.",
+   "varfor": "Skiljer CF från FTA, det näst vanligaste ligamentet vid stukning.",
+   "las": "CF är det näst vanligaste ligamentet efter FTA vid stukning. Det sträcks av inversion när fotleden står neutralt. Smärta i det läget men inte i PF talar för CF. Kombinerad skada på FTA och CF förekommer i 20–25 %.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 5 Specifika test; Pluggblad Fot och underben.pdf, s. 1 Lateral fotledsstukning"
+  },
+  {
+   "id": "syndesmos-igenkanning",
+   "q": "Ont framtill-lateralt ovanför fotleden efter utåtrotation och DF. Vad misstänker du?",
+   "a": "Syndesmosskada.",
+   "varfor": "Mekanismen skiljer syndesmos från vanlig supinationsstukning.",
+   "las": "Syndesmosen håller ihop tibia och fibula ovanför fotleden. Vid DF och utåtrotation pressar talus isär gaffeln och ligamentet kan gå sönder. Smärtan sitter högre upp och framför jämfört med FTA. Patienten får ofta ont vid belastad DF som i trappa och huksitt.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 4 Syndesmosskada"
+  },
+  {
+   "id": "talar-tilt",
+   "q": "Vad testar talar tilt enligt kursen?",
+   "a": "Syndesmosen, i max DF.",
+   "varfor": "Ett av testen som diffar syndesmos från FTA-skada.",
+   "las": "I max DF kilas talus breda del in i gaffeln och syndesmosen belastas. Kursen kallar detta talar tilt och använder det för syndesmosen. Physiotutors använder samma namn för ligamenttesten i sittande. Säg på tentan att du menar kursens version i max DF.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 4 Specifika test"
+  },
+  {
+   "id": "gloeck-syndesmos",
+   "q": "Smärta vid DF minskar när du komprimerar distala tibiofib. Vad tyder det på?",
+   "a": "Syndesmosskada.",
+   "varfor": "Gloeck visar vilken struktur som ger smärtan.",
+   "las": "Patienten tar DF till smärta. Du komprimerar distala tibia och fibula mot varandra och patienten gör DF igen. Om smärtan minskar håller du ihop det som syndesmosen inte längre håller ihop. Då är syndesmosen trolig orsak.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Inspektion i rörelse (Gloeck)"
+  },
+  {
+   "id": "gloeck-talocrural",
+   "q": "Smärtan vid DF minskar vid traktion via tibia. Vilken struktur?",
+   "a": "Talocruralleden.",
+   "varfor": "Då är leden orsaken och talusglid kan vara rätt behandling.",
+   "las": "Patienten belastar mot onda sidan till smärtgränsen. Du ger traktion via tibia så att leden avlastas. Minskar smärtan är det sannolikt talocruralleden. Vill du provocera i stället trycker du tibia kaudalt för mer kompression.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 3 Inspektion i rörelse (Gloeck)"
+  },
+  {
+   "id": "syndesmos-tid",
+   "q": "Ca hur lång är rehaben vid syndesmosskada?",
+   "a": "Ca 12 veckor.",
+   "varfor": "Mycket längre än FTA (ca 3 v), så missad syndesmos förklarar långdragna besvär.",
+   "las": "En syndesmosskada rehabiliteras som en ligamentskada men tar längre tid, ca 12 veckor. En vanlig FTA-stukning tar ungefär 3 veckor. Har en stukning inte blivit bra efter flera veckor ska du tänka på en missad syndesmos. Ingen mobilisering av distala tibiofibularleden vid ökat glid.",
+   "kalla": "Jasmines lathundar 7.-Fot.pdf, s. 13; Pluggblad Fot och underben.pdf, s. 4 Syndesmosskada behandling"
+  },
+  {
+   "id": "ottawa-ommhet",
+   "q": "Vilka benömma punkter ingår i Ottawa?",
+   "a": "Bakre kant lat. och med. malleol, bas MT 5, naviculare.",
+   "varfor": "Ömhet där kräver röntgen innan du behandlar.",
+   "las": "Ottawa-kriterierna avgör om en fotledsskada behöver röntgas. Du palperar bakre kanten av laterala och mediala malleolen 6 cm upp, basen av MT 5 och naviculare. Ömhet på någon av dem betyder risk för fraktur. Då ska patienten till röntgen innan någon ledbehandling görs.",
+   "kalla": "ABC fotledsdistortion Ottawa-kriterier Läkartidningen 2014, s. 1 figur Ottawa; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 6 Palpation"
+  },
+  {
+   "id": "ottawa-steg",
+   "q": "Vilket funktionskriterium finns i Ottawa?",
+   "a": "Kan inte ta fyra steg.",
+   "varfor": "Kan patienten inte belasta ska fraktur uteslutas först.",
+   "las": "Utöver palpationspunkterna finns ett funktionskriterium: patienten kan inte belasta foten fyra steg. Det gäller både direkt efter skadan och på mottagningen. Kan patienten inte gå fyra steg ska röntgen göras. Fallgrop: att glömma fråga om det i anamnesen.",
+   "kalla": "ABC fotledsdistortion Ottawa-kriterier Läkartidningen 2014, s. 1 figur Ottawa; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 6 Palpation"
+  },
+  {
+   "id": "palpera-fibula",
+   "q": "Varför palperar du hela fibula efter en fotledsskada?",
+   "a": "För att inte missa proximal fibulafraktur.",
+   "varfor": "Fraktur ej utesluten är KI mot ledbehandling.",
+   "las": "Vid en vriden fotled kan kraften fortplanta sig upp och ge fraktur högt upp på fibula. Ottawa tittar bara längst ner. Pluggbladet säger därför Ottawa plus palpation av hela fibula. Hittar du ömhet ska patienten röntgas innan du behandlar.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1–2 Lateral fotledsstukning diff och undersökning"
+  },
+  {
+   "id": "instabilitet-funktionell",
+   "q": "Patienten känns ostadig men draglådan är normal. Vad är det?",
+   "a": "Funktionell instabilitet: dålig balans och svaga peroneii.",
+   "varfor": "Då behandlar du med balans och peroneusträning, inte med att stabilisera ligament.",
+   "las": "Mekanisk instabilitet betyder att ligamentet är töjt och draglådan visar ökat glid. Funktionell instabilitet betyder normal laxitet men dålig proprioception och svaga peroneii. Båda känns ostadiga för patienten. Behandlingen vid funktionell är balansträning och peroneusträning.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 4–5 Kvarstående besvär efter stukning"
+  },
+  {
+   "id": "peroneustest-tolkning",
+   "q": "Mediala malleolerna glider isär i peroneustestet. Vad betyder det?",
+   "a": "Svaga peroneii.",
+   "varfor": "Svaga peroneii är en bidragande orsak till nya stukningar.",
+   "las": "Peroneii håller foten från att vika sig i supination. När patienten lyfter hälarna med fötterna ihop måste peroneii hålla malleolerna mot varandra. Glider de isär orkar peroneii inte. Det motiverar peroneusträning i inre bana.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 6 Muskelfunktion"
+  },
+  {
+   "id": "peroneus-communis",
+   "q": "Svag eversion och svag tåextension samtidigt. Var sitter felet?",
+   "a": "N. peroneus communis vid fibulahuvudet.",
+   "varfor": "Båda musklerna delar nerv, så det skiljer nerv från rot.",
+   "las": "N. peroneus communis går runt fibulahuvudet och delar sig sedan i superficialis (eversion) och profundus (DF och tåextension). Är båda funktionerna svaga sitter felet före delningen. Det talar för nerven vid fibulahuvudet snarare än en rot. Palpera nerven runt fibulahuvudet och gör SLR peroneus.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Nerver; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 8 Palpation underben"
+  },
+  {
+   "id": "peroneus-kontroll",
+   "q": "Dålig peroneuskontroll vid tåhäv. Vad ska du kolla mer?",
+   "a": "Cuboideums rörlighet och hallux valgus.",
+   "varfor": "Peroneus longus går runt cuboideum till stortån.",
+   "las": "Peroneus longus senan går under cuboideum och fäster vid MT 1. Är cuboideum låst eller stortån felställd fungerar senan sämre. Därför säger kursen att du ska kolla cuboideum och hallux valgus vid dålig peroneuskontroll. Det är ett exempel på att hitta varför muskeln inte fungerar.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 13 Tåhävning"
+  },
+  {
+   "id": "stigbygeln",
+   "q": "Vilka muskler bildar stigbygeln?",
+   "a": "Peroneus longus och tibialis anterior.",
+   "varfor": "Därför tränar du stigbygeln vid plantarfasciit och tib. post.",
+   "las": "Peroneus longus och tibialis anterior fäster nära varandra under mediala fotranden och bildar en slynga. Kursen räknar även tib. post. och mediala valvet till stigbygeln. Slyngan hjälper till att hålla upp valvet. Träning görs med foot shortening, handduk och stående inversion.",
+   "kalla": "Facit Quiz Fot-underben, fråga 7; S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 13 Träna stigbygeln"
+  },
+  {
+   "id": "suralis-sena-besvar",
+   "q": "Vilken nerv kan ge sena besvär efter fotledsstukning?",
+   "a": "N. suralis.",
+   "varfor": "Diffa den mot peroneustendinopati och låst cuboideum.",
+   "las": "N. suralis går bakom laterala malleolen och kan sträckas vid supinationsvåld. Kursen skriver att sena besvär efter stukning kan bero på suralis. Symtomen är brännande eller stickningar lateralt på foten. Testa SLR suralis och diffa mot peroneustendinopati och cuboideum.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24, avsnitt SLR N suralis (indikationer)"
+  },
+  {
+   "id": "slr-suralis",
+   "q": "Hur betonar du SLR mot n. suralis?",
+   "a": "DF + inversion.",
+   "varfor": "Testet bekräftar suralis som orsak till lateral fotsmärta.",
+   "las": "Suralis går bakom laterala malleolen och sträcks när foten går i DF och supination. Foten hålls där medan du gör en SLR. Jämför med andra sidan och med patientens egna symtom. Kursens dokument beskriver startpositionen som DF och supination.",
+   "kalla": "Neurodynamisk undersökning Nedre extremitet HT24, avsnitt SLR N suralis (utförande, startposition)",
+   "osaker": true
+  },
+  {
+   "id": "cook-isometri",
+   "q": "Dos isometrisk tåhäv (Cook steg 1) vid tendinopati?",
+   "a": "45 s på 70 % höjd, 5 ggr, vila 2 min, 1–2 ggr/dag.",
+   "varfor": "Isometri dämpar smärtan när senan är för irriterad för excentrisk träning.",
+   "las": "Cooks upplägg börjar med isometrisk belastning när senan är irriterad. Patienten håller tåhäv på 70 % av full höjd i 45 s och vilar 2 min, fem gånger. Sedan stegrar man till excentrisk och koncentrisk styrka, plyometri och återgång. Vid hög irritabilitet ska patienten inte hoppa.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 12 Behandling av tendinopati"
+  },
+  {
+   "id": "excentrisk-utforande",
+   "q": "Hur utför du excentrisk tåhäv?",
+   "a": "Upp på två ben, ned på ett, på trappkant.",
+   "varfor": "Så belastas senan excentriskt utan att patienten lyfter på ett ben.",
+   "las": "Patienten går upp på tå med båda fötterna, eller med friska foten. Sedan sänker hen långsamt på det onda benet. Då belastas senan bara i den förlängande fasen. Gör det både med rakt och böjt knä.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 12 Behandling av tendinopati"
+  },
+  {
+   "id": "excentrisk-dos",
+   "q": "Dos excentrisk hälseneträning?",
+   "a": "3x15, 2 ggr/dag, rakt och böjt knä, 12 veckor.",
+   "varfor": "Dosen måste kunna motiveras och är det examinatorn frågar efter.",
+   "las": "3x15 två gånger per dag med både rakt och böjt knä blir 180 repetitioner per dag. Programmet pågår i 12 veckor eftersom senan anpassar sig långsamt. Lite smärta är tillåten under träningen. Stegra sedan mot det patienten ska tillbaka till.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 12 Behandling av tendinopati; Jasmines lathundar 7.-Fot.pdf, s. 13"
+  },
+  {
+   "id": "tendinopati-smarta",
+   "q": "Hur mycket smärta är ok vid tendinopatiträning?",
+   "a": "NRS 3–4, inte mer ont morgonen efter.",
+   "varfor": "Smärtregeln styr hur du stegrar belastningen.",
+   "las": "Senan behöver belastning för att bli starkare, så helt smärtfritt behöver det inte vara. Kursen tillåter NRS 3–4 under träningen. Morgonen efter ska det inte vara värre än vanligt. Är det värre har belastningen varit för hög och du backar.",
+   "kalla": "Patientfall Akillestendinopati.pdf, s. 4; Pluggblad Fot och underben.pdf, s. 3 Akillestendinopati behandling"
+  },
+  {
+   "id": "peace",
+   "q": "Vad står PEACE för?",
+   "a": "Protection, elevation, avoid NSAID, compression, education.",
+   "varfor": "Akut omhändertagande vid stukning.",
+   "las": "PEACE gäller de första dagarna efter en mjukdelsskada. Skydda, högläge, undvik antiinflammatoriska läkemedel, kompression och information. Sedan går man över till LOVE. Kursen använder PEACE och LOVE och inte bara PRICE.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 12 Behandling av mjukdelsskada; Pluggblad Fot och underben.pdf, s. 7"
+  },
+  {
+   "id": "tibpost-dos",
+   "q": "Theraband-dos för tib. post.?",
+   "a": "3x15, två ggr/dag i 10 veckor.",
+   "varfor": "Dos ska alltid finnas med i behandlingen på tentan.",
+   "las": "Patienten sitter med foten i golvet och ett theraband runt framfoten i 45° vinkel. Med hälen i golvet förs framfoten från abduktion till adduktion. Det tränar tib. post. som håller upp mediala valvet. Kursens dos är 3x15 två gånger per dag i 10 veckor.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 14 Träning av M tibialis posterior med theraband"
+  },
+  {
+   "id": "low-dye",
+   "q": "Vilken tejpning används vid plantarfasciit?",
+   "a": "Low dye-tejp.",
+   "varfor": "Avlastar fascian och mediala valvet. KI hudåkomma.",
+   "las": "Low dye-tejpen stöder mediala valvet och minskar sträckningen av plantarfascian. Kursen tar upp den under tejpning vid plantar fasciopati. Den passar när windlass är positivt eller foten överpronerar. Kontrollera huden först.",
+   "kalla": "S0095H OMT Steg 1 Undersökning- behandling underben fot HT26, s. 12 Tejpning vid plantar fasciopati; Pluggblad Fot och underben.pdf, s. 3 Plantarfasciit behandling"
+  },
+  {
+   "id": "kaltenborn-12",
+   "q": "När och var gör du Kaltenborn grad I–II?",
+   "a": "I viloläget för smärtlindring.",
+   "varfor": "Väljs när leden är irriterad och grad III inte går.",
+   "las": "Grad I är bara en liten avlastning av leden och grad II tar upp slacket. De görs i viloläget där kapseln är slapp. Syftet är smärtlindring, inte mer rörlighet. Pluggbladet anger intermittent traktion ca 30 s, totalt ca 15 min.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Kaltenborn-dos"
+  },
+  {
+   "id": "kaltenborn-3",
+   "q": "När och var gör du Kaltenborn grad III?",
+   "a": "I aktuellt ytterläge för rörelseökning.",
+   "varfor": "Kräver ett ledfynd, t.ex. nedsatt glid.",
+   "las": "Grad III sträcker kapseln och görs där rörelsen tar stopp just nu. Den används för att öka rörligheten när ledspelet är nedsatt. Pluggbladet anger 30 s drag och 10 s vila i ca 10 min. Gör retest och låt patienten röra sig aktivt i det nya omfånget efteråt.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Kaltenborn-dos"
+  },
+  {
+   "id": "ki-grad3-led",
+   "q": "Nämn fyra KI mot grad III som gäller leden.",
+   "a": "Ledinflammation, ökat glid, hårt end-feel, fraktur ej utesluten.",
+   "varfor": "KI måste nämnas varje gång du föreslår ledbehandling.",
+   "las": "Grad III sträcker leden och kan skada en led som redan är irriterad eller instabil. Ledinflammation och ökat glid är därför KI. Hårt end-feel betyder att sträckning inte hjälper. Fraktur ej utesluten gäller särskilt efter stukning.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 KI grad III"
+  },
+  {
+   "id": "ki-grad3-allman",
+   "q": "Nämn fyra allmänna KI mot grad III.",
+   "a": "Osteoporos, kärlsjukdom, blödarsjuka, hudåkomma.",
+   "varfor": "Plus att patienten inte vill. KI ska alltid med i behandlingssvaret.",
+   "las": "De allmänna KI handlar om patientens kropp och inte om leden. Osteoporos ger risk för fraktur, blödarsjuka och kärlsjukdom ger risk för blödning. Hudåkomma gör att du inte kan greppa. Patienten som inte vill ska inte behandlas. Ökad smärta eller spasm är också KI.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 KI grad III"
+  },
+  {
+   "id": "gikt",
+   "q": "Akut röd, varm, svullen stortåsgrundled. Vad gör du?",
+   "a": "Misstänk gikt. Remiss läkare.",
+   "varfor": "Inflammatorisk orsak ska inte behandlas manuellt.",
+   "las": "Gikt ger en plötslig kraftig inflammation, oftast i stortåns grundled. Leden är röd, varm och svullen utan trauma. Det kräver läkare och inte ledbehandling, eftersom ledinflammation är KI mot grad III. Får patienten även feber ska du tänka septisk artrit.",
+   "kalla": "Pluggblad Fot och underben.pdf, s. 1 Röda flaggor; Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 7 Gikt"
+  },
+  {
+   "id": "morton",
+   "q": "Brännande smärta och domning mellan dig III och IV. Vad tänker du?",
+   "a": "Mortons neurom.",
+   "varfor": "En diff när framfotssmärtan har nervkaraktär.",
+   "las": "Mortons neurom är en förtjockad nerv mellan metatarsalhuvudena, oftast mellan tå III och IV. Den ger brännande smärta och domning ut i tårna. Trånga skor och nedtrampad framfot bidrar. Det är en diff till andra framfotsbesvär.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 8 Mortons metatarsalgi"
+  },
+  {
+   "id": "sever",
+   "q": "Hälsmärta hos ett idrottande barn. Vad tänker du?",
+   "a": "Sever (apofysit calcaneus).",
+   "varfor": "Åldern diffar bort plantarfasciit och akilles.",
+   "las": "Hos barn är tillväxtzonen på calcaneus inte färdig. Hälsenans drag kan då irritera den vid mycket springande och hoppande. Det kallas Severs sjukdom. Åldern är det som skiljer den från akillestendinopati och plantarfasciit.",
+   "kalla": "Diagnoskunskap-sjukdomlära-nedre-extremitet.pdf, s. 8 Apofysit (Severs sjukdom); Pluggblad Fot och underben.pdf, s. 3 Plantarfasciit diff"
+  }
+ ],
+ "fall": [
+  {
+   "id": "fot-1",
+   "text": "Kvinna 17 år som spelar handboll på hög nivå. För två dagar sedan landade hon efter ett hopp och foten vek sig inåt. Det gjorde direkt ont på utsidan vid yttre fotknölen och hon fick gå av planen. Foten svullnade snabbt och är blå på utsidan. Det gör ont att belasta och att vrida foten inåt. Hon stukade samma fot förra säsongen och spelade då med tejp utan att träna rehab.",
+   "diagnos": "Lateral fotledsstukning, lig. FTA",
+   "facit": {
+    "struktur": "Lig. FTA (sträckt i PF, skadas vid supination). Ev. CF",
+    "smarttyp": "Nociceptiv inflammatorisk akut eftersom det är 2 dagar sedan med snabb svullnad och blånad. Blir mekanisk när det läker",
+    "patokin": "Patokinesiologi eftersom skadan ger avlastning, hälta och nedsatt rörlighet",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Stukade samma fot förra säsongen",
+      "varfor": "Tidigare stukning är största riskfaktorn"
+     },
+     {
+      "fynd_i_fallet": "Spelade med tejp utan rehab",
+      "varfor": "Balans, proprioception och styrka återställdes inte"
+     },
+     {
+      "fynd_i_fallet": "Handboll, landning efter hopp",
+      "varfor": "Hopp och riktningsändringar belastar laterala ligamenten"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Fraktur",
+      "diffa_bort_med": "Ottawa (4 steg, lat./med. malleol, bas MT 5, naviculare) + palpera hela fibula"
+     },
+     {
+      "diagnos": "Syndesmosskada",
+      "diffa_bort_med": "Gloeck syndesmos, kompressionstest"
+     },
+     {
+      "diagnos": "Peroneussenskada",
+      "diffa_bort_med": "Palpation bakom lat. malleol, motstånd PF–pron"
+     },
+     {
+      "diagnos": "Annat ligament",
+      "diffa_bort_med": "CF-, FTP- och deltoideumtest"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Svullnad, blånad",
+      "varfor": "Akut skada"
+     },
+     {
+      "steg": "Inspektion i rörelse/funktionella test",
+      "test": "Gång, huksitt",
+      "varfor": "Hälta, nedsatt DF"
+     },
+     {
+      "steg": "Aktiv/passiv rörlighet",
+      "test": "PF + inv",
+      "varfor": "Smärta = FTA sträcks"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Draglåda (pålitligast dag 4–7), FTA-test",
+      "varfor": "Ligamentskada och laxitet"
+     },
+     {
+      "steg": "Muskelfunktion (och neurologi)",
+      "test": "Peroneii, balans när smärtan tillåter",
+      "varfor": "Inför rehab"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Ottawa",
+      "varfor": "Fraktur ska uteslutas först vid trauma och smärta vid belastning"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "PEACE & LOVE + information",
+      "motivering": "Akut svullnad. Inte farligt, belasta successivt",
+      "dos": "Smärta ok om inte värre dagen efter",
+      "ki": "Fraktur ej utesluten"
+     },
+     {
+      "atgard": "V. 1 A–Ö, handduk med tårna, viktöverföring",
+      "motivering": "Svullnad, nedsatt ROM",
+      "dos": "A–Ö 2–3 ggr/dag, 30 s x3, 10x3",
+      "ki": ""
+     },
+     {
+      "atgard": "V. 2 gummiband, tåhäv, enbensstående",
+      "motivering": "Styrka och balans",
+      "dos": "10x3, 30 s x3",
+      "ki": ""
+     },
+     {
+      "atgard": "V. 3 enbens tåhäv, klockan, balansbräda, hopp → handbollsspecifikt",
+      "motivering": "Förra gången ingen rehab. Klara kraven innan match",
+      "dos": "10–15x3, hopp 6–12x3",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Glömma Ottawa",
+     "Ge grad III-mobilisering akut eller i riktning med ökat glid",
+     "Säga bara PRICE (kursen HT26: PEACE & LOVE)",
+     "Hitta på nervsymtom som inte finns i fallet"
+    ]
+   },
+   "kalla": "Kursens patientfall: Fotledsstukning FTA-ligament hos 17-årig"
+  },
+  {
+   "id": "fot-2",
+   "text": "Man 44 år, ekonom. Spelar paddel och har på kort tid ökat från en gång till tre gånger i veckan. Sedan två månader har han ont mitt på höger hälsena. Det är stelt och gör ont i början av passet men släpper under träningen. Dagen efter är han stel på morgonen och har ont i trappan till kontoret. Han har nyligen köpt nya träningsskor.",
+   "diagnos": "Akillestendinopati mitt på senan",
+   "facit": {
+    "struktur": "Hälsenan mitt på senan (gastrocnemius + soleus)",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan är belastningsberoende, lokal och avtar under aktivitet",
+    "patokin": "Kinesiopatologi eftersom den snabbt ökade belastningen ger besvären",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Ökat från 1 till 3 pass/vecka",
+      "varfor": "Senan hann inte anpassa sig"
+     },
+     {
+      "fynd_i_fallet": "Nya skor",
+      "varfor": "Ändrad belastning på senan"
+     },
+     {
+      "fynd_i_fallet": "44 år",
+      "varfor": "Ålder är riskfaktor för tendinopati"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Hälseneruptur",
+      "diffa_bort_med": "Thompson, ingen smäll i anamnesen"
+     },
+     {
+      "diagnos": "Bursit",
+      "diffa_bort_med": "Palpation proximalt om fästet, svullnad/värme"
+     },
+     {
+      "diagnos": "Plantarfasciit",
+      "diffa_bort_med": "Ont under hälen, windlass"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Svullnad hälsenan",
+      "varfor": "Tendinopati"
+     },
+     {
+      "steg": "Inspektion i rörelse/funktionella test",
+      "test": "Tå-/hälgång, trappa, huksitt",
+      "varfor": "Återskapa smärtan"
+     },
+     {
+      "steg": "Aktiv/passiv rörlighet",
+      "test": "DF",
+      "varfor": "Nedsatt pga smärta/kort vad"
+     },
+     {
+      "steg": "Muskelfunktion (och neurologi)",
+      "test": "Enbens tåhäv, antal tills smärta",
+      "varfor": "Utvärderingsmått"
+     },
+     {
+      "steg": "Muskelfunktion (och neurologi)",
+      "test": "Isometrisk PF",
+      "varfor": "Smärta + nedsatt kraft = sena"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Senan",
+      "varfor": "Förtjockning och ömhet mitt på"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information + paus från paddel",
+      "motivering": "Snabbt ökad belastning. Inte vila helt",
+      "dos": "NRS 3–4 ok, inte mer ont morgonen efter",
+      "ki": ""
+     },
+     {
+      "atgard": "Isometrisk tåhäv",
+      "motivering": "Smärtsam sena",
+      "dos": "70 %, 45 s, vila 2 min, 5 ggr, 1–2 ggr/dag",
+      "ki": "Inga hopp i början"
+     },
+     {
+      "atgard": "Excentrisk/exc–konc tåhäv, sedan plyometri",
+      "motivering": "Bygga senans kapacitet",
+      "dos": "3x15 2 ggr/dag rakt + böjt knä",
+      "ki": ""
+     },
+     {
+      "atgard": "Återgång till paddel 1 gång/vecka",
+      "motivering": "Träningen ska matcha kraven",
+      "dos": "Ca vecka 8",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säga inflammatorisk smärta",
+     "Föreslå vila helt",
+     "Ge ledmobilisering utan ledfynd",
+     "Glömma Thompson för att utesluta ruptur"
+    ]
+   },
+   "kalla": "Kursens patientfall: Akillestendinopati"
+  },
+  {
+   "id": "fot-3",
+   "text": "Man 28 år som spelar fotboll. Han stukade höger fot för tre månader sedan och slutade med rehaben efter en vecka när det kändes bättre. Nu känns foten stel när han går ner i huksitt och när han springer. Han har ont på utsidan av mellanfoten och känner sig ostadig på ojämnt underlag. Han har stukat foten två gånger till sedan dess.",
+   "diagnos": "Kvarstående besvär efter fotledsstukning: stel fotled/låst cuboideum och funktionell instabilitet",
+   "facit": {
+    "struktur": "Talocruralleden (nedsatt dorsalt talusglid) och/eller cuboideum, ev. distala fibula. Instabilitet: proprioception och peroneii",
+    "smarttyp": "Nociceptiv mekanisk eftersom besvären är rörelse- och belastningsberoende",
+    "patokin": "Patokinesiologi: skadan gav nedsatt DF och balans som sedan gett kompensation och nya stukningar",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Slutade rehab efter en vecka",
+      "varfor": "Rörlighet, balans och styrka återställdes inte"
+     },
+     {
+      "fynd_i_fallet": "Två nya stukningar",
+      "varfor": "Ökar instabilitet och ger nya skador"
+     },
+     {
+      "fynd_i_fallet": "Fotboll, ojämnt underlag",
+      "varfor": "Krav på balans och riktningsändringar"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Mekanisk instabilitet",
+      "diffa_bort_med": "Draglåda, ligamenttest"
+     },
+     {
+      "diagnos": "Missad syndesmosskada",
+      "diffa_bort_med": "Gloeck syndesmos, kompressionstest"
+     },
+     {
+      "diagnos": "Peroneussenskada",
+      "diffa_bort_med": "Palpation, motstånd PF–pron"
+     },
+     {
+      "diagnos": "Osteokondral skada/missad fraktur MT 5",
+      "diffa_bort_med": "Långdragna besvär → ortoped"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i rörelse/funktionella test",
+      "test": "Huksitt, utfall mot vägg",
+      "varfor": "Stel vid huksitt"
+     },
+     {
+      "steg": "Ledspelstest",
+      "test": "Talus dorsalt, distala fibula, cuboideum",
+      "varfor": "Stel led eller låst cuboideum (ont i mellanfoten)"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Draglåda",
+      "varfor": "Mekanisk vs funktionell instabilitet"
+     },
+     {
+      "steg": "Muskelfunktion (och neurologi)",
+      "test": "Peroneustest, enbensstående, tåhäv",
+      "varfor": "Känner sig ostadig"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Glid talus dorsalt grad III / Mulligan tibia ventralt",
+      "motivering": "Om nedsatt DF + nedsatt talusglid",
+      "dos": "Grad III i ytterläget, retest huksitt. Hemma utfall mot vägg",
+      "ki": "Inte i riktning med ökat glid"
+     },
+     {
+      "atgard": "Cuboideum dorsalt (52b), ev. manipulation",
+      "motivering": "Om nedsatt dorsalglid cuboideum",
+      "dos": "",
+      "ki": "Allmän KI grad III"
+     },
+     {
+      "atgard": "Balans och peroneusträning, hopp",
+      "motivering": "Ostadig, nya stukningar",
+      "dos": "Tåhäv med loop 15 reps 2–3 set",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Mobilisera utan att ha hittat nedsatt ledspel",
+     "Glömma cuboideum och distala fibula",
+     "Hitta på nervsymtom: fallet nämner inga, testa nerv bara om det behövs"
+    ]
+   },
+   "kalla": "Dugga nedre grupp 3 (sena besvär efter fotledsdistorsion), omskriven till fall"
+  },
+  {
+   "id": "fot-4",
+   "text": "Kvinna 52 år som arbetar i kassan och står på hårt golv hela dagarna. Sedan två månader har hon ont under vänster häl. Det är värst de första stegen på morgonen och när hon reser sig efter att ha suttit, sedan blir det bättre en stund. Efter en lång arbetsdag är det värre igen. Hon har gått upp i vikt det senaste året och har börjat promenera mer. Hon har inga domningar.",
+   "diagnos": "Plantarfasciit",
+   "facit": {
+    "struktur": "Plantarfascians fäste anteromedialt på calcaneus",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan är belastningsberoende med startsmärta",
+    "patokin": "Kinesiopatologi eftersom stående, promenader och vikt överbelastar fascian",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Står på hårt golv hela dagarna",
+      "varfor": "Långvarig belastning på fascian"
+     },
+     {
+      "fynd_i_fallet": "Viktuppgång",
+      "varfor": "Mer belastning per steg"
+     },
+     {
+      "fynd_i_fallet": "Börjat promenera mer",
+      "varfor": "Snabbt ökad belastning"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Fettkudden",
+      "diffa_bort_med": "Palpation mitt under hälen"
+     },
+     {
+      "diagnos": "Tarsaltunnelsyndrom",
+      "diffa_bort_med": "Inga domningar. Tinel, SLR tibialis vid behov"
+     },
+     {
+      "diagnos": "Akillestendinopati",
+      "diffa_bort_med": "Ont under hälen, inte baktill. Palpation"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Fotvalv, skor",
+      "varfor": "Planus/cavus"
+     },
+     {
+      "steg": "Inspektion i rörelse/funktionella test",
+      "test": "Navicular drop, windlass belastad, soleuslängd",
+      "varfor": "Överpronation, kort vad"
+     },
+     {
+      "steg": "Specifika test",
+      "test": "Windlass-test",
+      "varfor": "Hälsmärta i slutläget = plantarfasciit"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Calcaneus anteromedialt",
+      "varfor": "Fascians fäste"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information, belastningsanpassning, mjuka fotbäddar",
+      "motivering": "Överbelastning",
+      "dos": "",
+      "ki": ""
+     },
+     {
+      "atgard": "Low dye-tejp",
+      "motivering": "Om positiv windlass/överpronation",
+      "dos": "",
+      "ki": "Hudåkomma"
+     },
+     {
+      "atgard": "Fotgymnastik, töj vad",
+      "motivering": "Om stort navicular drop/kort soleus",
+      "dos": "Foot shortening 5 s x10, handduk 30 s x3",
+      "ki": ""
+     }
+    ],
+    "fallgropar": [
+     "Säga nervpåverkan fast hon inte har domningar",
+     "Ge ledbehandling utan ledfynd"
+    ]
+   },
+   "kalla": "Egen konstruktion"
+  },
+  {
+   "id": "fot-5",
+   "text": "Kvinna 38 år som har börjat springa tre gånger i veckan inför ett lopp. Sedan en månad har hon ont på insidan av höger underben och bakom inre fotknölen. Det gör ont under och efter löpningen. Hon har platta fötter och springer i gamla slitna skor.",
+   "diagnos": "Tibialis posterior-tendinopati",
+   "facit": {
+    "struktur": "Senan m. tibialis posterior bakom mediala malleolen",
+    "smarttyp": "Nociceptiv mekanisk eftersom smärtan är aktivitets- och belastningsberoende",
+    "patokin": "Kinesiopatologi eftersom plattfot och ökad löpning belastar senan",
+    "bidragande": [
+     {
+      "fynd_i_fallet": "Börjat springa 3 ggr/vecka",
+      "varfor": "Snabbt ökad belastning"
+     },
+     {
+      "fynd_i_fallet": "Platta fötter",
+      "varfor": "Valvet sjunker och senan belastas mer"
+     },
+     {
+      "fynd_i_fallet": "Gamla slitna skor",
+      "varfor": "Mindre stöd för valvet"
+     }
+    ],
+    "diff": [
+     {
+      "diagnos": "Periostit/shin splints",
+      "diffa_bort_med": "Palpation längs tibiakanten"
+     },
+     {
+      "diagnos": "Stressfraktur tibia/naviculare",
+      "diffa_bort_med": "Punktöm ben → läkare"
+     },
+     {
+      "diagnos": "FHL-tendinopati",
+      "diffa_bort_med": "Kraft stortåflex, töj stortåext i max PF"
+     },
+     {
+      "diagnos": "Tarsaltunnel",
+      "diffa_bort_med": "Tinel, stickningar i fotsulan"
+     }
+    ],
+    "undersokning": [
+     {
+      "steg": "Inspektion i vila",
+      "test": "Pes planus, too many toes",
+      "varfor": "Överpronation"
+     },
+     {
+      "steg": "Inspektion i rörelse/funktionella test",
+      "test": "Navicular drop",
+      "varfor": "> 1 cm"
+     },
+     {
+      "steg": "Muskelfunktion (och neurologi)",
+      "test": "Isometrisk PF–sup, enbens tåhäv",
+      "varfor": "Smärta = tib. post.-sena"
+     },
+     {
+      "steg": "Palpation",
+      "test": "Senan bakom med. malleol, tibiakanten",
+      "varfor": "Sena vs periostit/stressfraktur"
+     }
+    ],
+    "behandling": [
+     {
+      "atgard": "Information, minska löpning en period, nya skor/inlägg",
+      "motivering": "Överbelastning, plattfot",
+      "dos": "",
+      "ki": ""
+     },
+     {
+      "atgard": "Theraband tib. post.",
+      "motivering": "Svag tib. post.",
+      "dos": "3x15 2 ggr/dag 10 v",
+      "ki": "Smärtsam sena: börja isometriskt"
+     },
+     {
+      "atgard": "Excentrisk tib. post. + stigbygeln",
+      "motivering": "Stort navicular drop, valvkontroll",
+      "dos": "30 s x3",
+      "ki": "Punktöm ben → läkare"
+     }
+    ],
+    "fallgropar": [
+     "Glömma stressfraktur hos löpare",
+     "Säga inflammatorisk smärta utan tecken på det"
+    ]
+   },
+   "kalla": "Egen konstruktion"
+  }
+ ]
+}

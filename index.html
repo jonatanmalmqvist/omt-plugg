@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OMT-träning</title>
+<meta name="claude:search" content="En pluggapp inför en muntlig tenta i ortopedisk manuell terapi. Man kör ett dagligt pass med repetitionskort, undersökningsschema, diagnosquiz och ett muntligt patientfall där en lärare förhör och rättar. Ser ut som en körkortsapp med streak, XP och nivåer per kroppsdel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#eceae4);--mut:light-dark(#5c5c58,#a7a59e);--pl:light-dark(#d8d8d4,#2c2c2a);--pl2:light-dark(#efefec,#232322);--acc:#ffe600;--ok:light-dark(#1d7a3a,#5fd08a);--bad:light-dark(#c0261b,#ff7a6e);--line:light-dark(#111,#eceae4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+button,select,textarea,input{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+.top{max-width:1000px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700;font-size:18px;margin-right:auto}
+.pill{background:var(--pl2);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px}
+.pill b{background:var(--acc);color:#111;border-radius:999px;padding:0 8px;margin-right:4px}
+nav{max-width:1000px;margin:0 auto;padding:0 8px;display:flex;overflow-x:auto}
+nav a{flex:none;padding:10px 12px;color:var(--mut);text-decoration:none;font-weight:600;border-bottom:4px solid transparent}
+nav a.on{color:var(--ink);border-color:var(--acc)}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 80px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:600}
+h2{font-size:22px;margin:28px 0 10px;font-weight:600}
+p{margin:0 0 12px}
+.mut{color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:stretch}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--pl);padding:20px;border-radius:4px}
+.steps{display:grid;gap:10px;margin-top:14px}
+.step{display:flex;gap:12px;align-items:center;background:var(--bg);padding:12px 14px;border-radius:4px;text-decoration:none;color:inherit;min-height:56px}
+.step .n{width:34px;height:34px;flex:none;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-weight:700}
+.step.done .n{background:var(--acc);border-color:var(--acc);color:#111}
+.step .t{flex:1}.step .t b{display:block}.step .t span{color:var(--mut);font-size:14px}
+.big{font-size:56px;font-weight:700;line-height:1}
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:14px}
+.track{height:12px;background:var(--pl2);border-radius:6px;overflow:hidden}
+.fill{height:100%;background:var(--ink)}
+.bar.today .fill{background:var(--acc)}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:4px;padding:12px 18px;font-weight:700;min-height:44px;cursor:pointer}
+.btn.y{background:var(--acc);color:#111}
+.btn.g{background:var(--pl2);color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.card{background:var(--pl2);border-radius:4px;padding:22px;margin:12px 0}
+.q{font-size:22px;font-weight:600;line-height:1.3}
+.a{margin-top:14px;padding-top:14px;border-top:2px solid var(--line);font-size:18px;white-space:pre-wrap}
+.why{margin-top:12px;font-size:16px;background:var(--bg);border-left:6px solid var(--acc);padding:10px 12px;border-radius:2px}
+.las{margin-top:12px}.las summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:6px}.las p{margin:6px 0 0;font-size:16px;line-height:1.6}
+.src{font-size:13px;color:var(--mut);margin-top:8px}
+.grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.grade .btn{padding:12px 4px}
+select{background:var(--pl2);border:0;border-radius:4px;padding:10px 12px;min-height:44px;font-size:16px}
+textarea{width:100%;min-height:110px;background:var(--bg);border:2px solid var(--line);border-radius:4px;padding:12px;font-size:16px}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);border:2px solid var(--line);border-radius:4px;padding:12px 14px;margin:8px 0;min-height:48px;cursor:pointer;font-weight:500}
+.opt.r{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--bg))}
+.opt.w{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--bg))}
+.chat{display:grid;gap:10px;margin:14px 0}
+.msg{padding:12px 14px;border-radius:4px;white-space:pre-wrap;max-width:92%}
+.msg.t{background:var(--pl)}
+.msg.s{background:var(--acc);color:#111;justify-self:end}
+.ord{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--bg);border:2px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:44px;font-weight:600}
+.chip.used{opacity:.3}
+ol.fac{padding-left:1.3em}ol.fac li{margin:6px 0}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:20px}
+.fac h3{margin:14px 0 4px;font-size:16px}
+.ul{margin:0;padding-left:1.2em}
+#pbar{max-width:1000px;margin:0 auto;padding:8px 16px 10px;display:none}#pbar.on{display:block}
+.seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.seg span{font-size:13px;font-weight:600;color:var(--mut);border-top:6px solid var(--pl2);padding-top:4px}.seg span.ok{border-color:var(--ink);color:var(--ink)}.seg span.nu{border-color:var(--acc);color:var(--ink)}
+.start{display:block;width:100%;font-size:22px;padding:20px;margin-top:16px}
+.mini{display:flex;gap:14px;flex-wrap:wrap;margin-top:14px;font-size:14px;color:var(--mut)}.mini b{color:var(--ink)}
+.done-big{font-size:clamp(36px,8vw,60px);font-weight:700;line-height:1.05;margin:10px 0}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="top"><span class="brand">OMT-träning</span><span class="pill" id="streak">streak 0</span><span class="pill" id="xp"><b>0</b>XP</span></div>
+ <nav id="nav"><a href="#hem">Idag</a><a href="#kort">Kort</a><a href="#schema">Schema</a><a href="#quiz">Diagnos</a><a href="#fall">Fall</a><a href="#logg">Logg</a></nav>
+ <div id="pbar"></div>
+</header>
+<main id="app"><h1>Laddar…</h1><p class="mut" id="load">Hämtar kursmaterialet.</p></main>
+<script>
+// Fristående läge: ersätter Claudes artifact-funktioner med egen API-nyckel (Pumplab betalar via Console).
+(function(){
+if(window.claude)return;
+const KEY="omt_api_key", MODEL="claude-opus-5-5";
+const key=()=>{try{return localStorage.getItem(KEY)||""}catch(e){return ""}};
+const raw=new Map(); // svarstext -> svarets block (tankeblock skickas tillbaka oförändrade)
+
+async function sample(msgs){
+ const k=key(); if(!k) throw {code:"no_key"};
+ const messages=msgs.map(m=>m.role==="assistant"&&raw.has(m.content)?{role:"assistant",content:raw.get(m.content)}:{role:m.role,content:m.content});
+ let r;
+ try{
+  const send=extra=>fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:Object.assign({
+   "content-type":"application/json","x-api-key":k,"anthropic-version":"2023-06-01",
+   "anthropic-dangerous-direct-browser-access":"true"},extra?{"anthropic-beta":"server-side-fallback-2026-07-01"}:{}),
+   body:JSON.stringify(Object.assign({model:MODEL,max_tokens:16000,cache_control:{type:"ephemeral"},
+    output_config:{effort:"medium"},messages},extra?{fallbacks:"default"}:{}))});
+  r=await send(true);
+  if(r.status===400)r=await send(false); // reserv om reservmodellen inte godtas
+ }catch(e){throw {code:"network",message:String(e)}}
+ if(r.status===429)throw {code:"rate_limited"};
+ if(r.status===401)throw {code:"bad_key",message:"Nyckeln fungerar inte"};
+ if(!r.ok)throw {code:"http_"+r.status,message:await r.text()};
+ const j=await r.json();
+ if(j.stop_reason==="refusal")throw {code:"refusal"};
+ const text=(j.content||[]).filter(c=>c.type==="text").map(c=>c.text).join("");
+ raw.set(text,j.content);
+ return {text};
+}
+
+// Uppläsning med telefonens egen röst (gratis)
+const tts={
+ speak(t){return new Promise(res=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="sv-SE";
+  const v=speechSynthesis.getVoices().find(v=>/^sv/i.test(v.lang));if(v)u.voice=v;u.onend=u.onerror=()=>res();speechSynthesis.speak(u)}catch(e){res()}})},
+ stop(){try{speechSynthesis.cancel()}catch(e){}}
+};
+
+// Diktering med telefonens taligenkänning (Safari/Chrome)
+function mkDict(){
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition; if(!SR)return null;
+ let rec=null,on=false,P=()=>{},F=()=>{},St=()=>{};
+ const d={
+  onPartial(f){P=f},onFinal(f){F=f},onState(f){St=f},
+  start(){return new Promise((res,rej)=>{
+   tts.stop();
+   rec=new SR();rec.lang="sv-SE";rec.interimResults=true;rec.continuous=true;
+   rec.onstart=()=>{on=true;St({state:"listening"});res()};
+   rec.onresult=e=>{let fin="",tmp="";for(let i=e.resultIndex;i<e.results.length;i++){const t=e.results[i][0].transcript;if(e.results[i].isFinal)fin+=t;else tmp+=t}
+    if(fin)F({text:fin.trim()});P({text:tmp.trim()})};
+   rec.onerror=e=>{if(!on)rej({code:e.error==="not-allowed"?"not_granted":e.error})};
+   rec.onend=()=>{on=false;St({state:"idle"})};
+   try{rec.start()}catch(e){rej(e)}})},
+  stop(){try{rec&&rec.stop()}catch(e){}return Promise.resolve()}
+ };
+ return d;
+}
+
+window.claude={use:async n=>n==="sample"?(key()?sample:null):n==="tts"?("speechSynthesis" in window?tts:null):n==="dictation"?mkDict():null};
+
+// Knapp i sidhuvudet för nyckeln
+addEventListener("DOMContentLoaded",()=>{
+ const top=document.querySelector(".top");if(!top)return;
+ const b=document.createElement("button");b.className="pill";b.style.border="0";b.style.cursor="pointer";
+ b.textContent=key()?"Lärare ✓":"Lägg in nyckel";
+ b.onclick=()=>{const v=prompt(key()?"Ny API-nyckel (lämna tomt för att ta bort):":"Klistra in API-nyckeln från Claude Console (arbetsytan OMT-plugg):","");
+  if(v===null)return;try{v.trim()?localStorage.setItem(KEY,v.trim()):localStorage.removeItem(KEY)}catch(e){}location.reload()};
+ top.appendChild(b);
+});
+})();
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/ts-fsrs@5.2.1/dist/index.umd.js"></script>
+<script>
+{
+const REG=[["cervikal","Nacke"],["lumbal","Ländrygg"],["axel","Axel"],["kna","Knä"],["hoft","Höft"],["fot","Fot"],["sil","SI-led"],["thorakal","Bröstrygg"],["armbage","Armbåge"],["hand","Hand"]];
+const RN=Object.fromEntries(REG);
+const START=new Date(2026,11,15), TENTA=new Date(2027,0,13);
+const GOAL_KORT=25;
+const STEPS=["Anamnes","Inspektion i vila","Inspektion i rörelse","Funktionella test","Aktiv rörlighet","Passiv rörlighet","Ledspel / segmentell rörlighet","Specifika test","Neurologi och neurodynamik","Muskelfunktion","Palpation"];
+const $=s=>document.querySelector(s), app=$("#app");
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const dayIdx=()=>Math.floor((new Date().setHours(0,0,0,0)-START)/864e5);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+
+const DATA={}; let LARARE="";
+let S={xp:0,rxp:{},days:{},logs:[],region:null,upd:0}, CARDS={};
+let db=null, uid=null;
+
+function dagensRegion(){if(S.region&&S.regionDag===today())return S.region;const i=dayIdx();if(i<0)return REG[0][0];if(i<10)return REG[i][0];if(i<18)return REG[i-10][0];return "blandat"}
+function regFor(){const r=dagensRegion();return r==="blandat"?pick(Object.keys(DATA)):r}
+function day(){return S.days[today()]??={kort:0,schema:0,quiz:0,fall:0}}
+function addXP(n,r){S.xp+=n;if(r)S.rxp[r]=(S.rxp[r]||0)+n;const d=day();if(!d.bonus&&stegKlart("kort")&&d.schema&&d.quiz&&d.fall){d.bonus=1;S.xp+=50}save();hdr()}
+const PASS=[["kort","Kort"],["schema","Schema"],["quiz","Diagnos"],["fall","Fall"]];
+function stegKlart(k){const d=day();return k==="kort"?(d.kort>=GOAL_KORT||!!d.kortKlar):!!d[k]}
+function nastaSteg(){return PASS.findIndex(([k])=>!stegKlart(k))}
+const inPass=()=>location.hash==="#pass";
+function klar(){if(inPass())route();else location.hash="#hem"}
+function pbar(){const e=$("#pbar");if(!inPass()){e.className="";e.innerHTML="";return}const n=nastaSteg();e.className="on";e.innerHTML=`<div class="seg">${PASS.map(([k,t],i)=>`<span class="${stegKlart(k)?"ok":i===n?"nu":""}">${stegKlart(k)?"✓ ":""}${i+1} ${t}</span>`).join("")}</div>`}
+function v_pass(){const n=nastaSteg();pbar();if(n<0){const d=day();app.innerHTML=`<div class="panel"><p class="mut">${esc(RN[dagensRegion()]||"Blandat")}</p><div class="done-big">Dagens pass är klart.</div><p>${d.kort} kort, ett schema, ett diagnosquiz och ett muntligt fall. ${d.bonus?"+50 XP i bonus.":""} Streak ${streak()} ${streak()===1?"dag":"dagar"}.</p><p class="mut">Vill du köra mer kan du välja fritt i menyn ovanför.</p><a class="btn y" href="#hem" style="text-decoration:none;display:inline-block">Till startsidan</a></div>`;return}
+ V[PASS[n][0]]();pbar()}
+function streak(){let n=0;const d=new Date();for(;;){const k=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");const x=S.days[k];if(x&&(x.kort||x.schema||x.quiz||x.fall)){n++;d.setDate(d.getDate()-1)}else if(n===0&&k===today()){d.setDate(d.getDate()-1)}else break}return n}
+function hdr(){$("#xp").innerHTML="<b>"+S.xp+"</b>XP";$("#streak").textContent="streak "+streak()+" d"}
+
+// ---- lagring: lokalt + db
+function save(){S.upd=Date.now();try{localStorage.setItem("omt_s",JSON.stringify(S));localStorage.setItem("omt_c",JSON.stringify(CARDS))}catch(e){}clearTimeout(save.t);save.t=setTimeout(push,1500)}
+async function push(){if(!db||!uid)return;try{await db.doc("data/users/"+uid+"/state").set({json:JSON.stringify(S)});await db.doc("data/users/"+uid+"/cards").set({json:JSON.stringify(CARDS)})}catch(e){}}
+function loadLocal(){try{const s=JSON.parse(localStorage.getItem("omt_s")||"null");if(s)S=Object.assign(S,s);CARDS=JSON.parse(localStorage.getItem("omt_c")||"{}")}catch(e){}}
+async function connect(){try{db=await claude.use("db");const u=await claude.use("user");if(!db||!u)return;uid=await u.id();const st=await db.doc("data/users/"+uid+"/state").get();if(st.exists){const r=JSON.parse(st.data().json);if((r.upd||0)>(S.upd||0)){S=Object.assign(S,r);const c=await db.doc("data/users/"+uid+"/cards").get();if(c.exists)CARDS=JSON.parse(c.data().json);try{localStorage.setItem("omt_s",JSON.stringify(S));localStorage.setItem("omt_c",JSON.stringify(CARDS))}catch(e){}hdr();route()}}else if(S.upd)push()}catch(e){}}
+
+// ---- FSRS
+const F=window.FSRS?FSRS.fsrs({enable_fuzz:true}):null;
+function cardOf(id){const c=CARDS[id];if(!c)return null;return {...c,due:new Date(c.due),last_review:c.last_review?new Date(c.last_review):undefined}}
+function allCards(){const out=[];for(const r in DATA)(DATA[r].kort||[]).forEach((k,i)=>out.push({...k,id:r+":"+(k.id||i),r}));return out}
+function queue(){const now=new Date(),all=allCards(),reg=regFor();const due=all.filter(c=>CARDS[c.id]&&new Date(CARDS[c.id].due)<=now);const fresh=shuffle(all.filter(c=>!CARDS[c.id]&&c.r===reg)).slice(0,Math.max(0,20-(day().nya||0)));const sv=new Set(S.svagKo||[]);const svag=all.filter(c=>sv.has(c.id));return svag.concat(shuffle(due).concat(fresh).filter(c=>!sv.has(c.id)))}
+
+// ---- vyer
+function v_hem(){
+ const r=dagensRegion(),d=day(),i=dayIdx(),kvar=Math.ceil((TENTA-new Date().setHours(0,0,0,0))/864e5);
+ const due=queue().length;
+ const st=[["kort","Kort",Math.min(d.kort,GOAL_KORT)+" av "+GOAL_KORT+" · "+due+" i kön",stegKlart("kort")],["schema","Undersökningsschemat","Säg stegen i ordning för en diagnos",d.schema],["quiz","Vilken diagnos?","10 fynd, välj diagnos och se varför",d.quiz],["fall","Muntligt fall","Läraren läser fallet och förhör dig",d.fall]];
+ const max=Math.max(100,...REG.map(([k])=>S.rxp[k]||0));
+ app.innerHTML=`<div class="hero"><section class="panel">
+ <p class="mut">${i>=0?"Dag "+(i+1)+" av 20 · ":""}${kvar} dagar till omtentan</p>
+ <h1>${r==="blandat"?"Blandat, som på tentan":esc(RN[r])}</h1>
+ <div class="row"><select id="reg" aria-label="Byt kroppsdel"><option value="">Dagens plan</option>${REG.map(([k,n])=>`<option value="${k}" ${S.region===k&&S.regionDag===today()?"selected":""} ${DATA[k]?"":"disabled"}>${n}${DATA[k]?"":" (saknas)"}</option>`).join("")}</select></div>
+ ${(()=>{const n=nastaSteg();return n<0?`<p style="margin-top:16px"><b>Dagens pass är klart.</b> ${d.bonus?"+50 XP.":""} Bra jobbat.</p><a class="btn g start" href="#pass" style="text-decoration:none;text-align:center">Visa sammanfattning</a>`:`<a class="btn y start" href="#pass" style="text-decoration:none;text-align:center">${n===0&&!d.kort?"Starta dagens pass":"Fortsätt passet · steg "+(n+1)+" av 4"}</a>`})()}
+ <div class="mini">${st.map(([h,t,s,ok])=>`<span>${ok?"✓":"○"} <b>${t}</b></span>`).join("")}</div>
+ ${svagHTML()}
+ <p class="mut" style="margin-top:10px">Ca 60 minuter. Du leds igenom kort, schema, diagnosquiz och ett muntligt fall i ordning. Passet sparas om du avbryter.</p>
+ </section><section class="panel"><p class="mut">Totalt</p><div class="big">${S.xp}</div><p>XP · streak ${streak()} dagar</p>
+ <h2 style="margin-top:18px">Nivå per kroppsdel</h2><div class="bars">${REG.map(([k,n])=>`<div class="bar ${k===r?"today":""}"><span>${n}</span><span class="track"><span class="fill" style="display:block;width:${Math.round(100*(S.rxp[k]||0)/max)}%"></span></span><span>${Math.floor((S.rxp[k]||0)/100)+1}</span></div>`).join("")}</div>
+ </section></div>`;
+ $("#reg").onchange=e=>{S.region=e.target.value||null;S.regionDag=today();save();route()};
+}
+
+let Q=[],qi=0,visad=false;
+function v_kort(){
+ if(!F){app.innerHTML="<h1>Kort</h1><p>Repetitionsbiblioteket laddades inte. Ladda om sidan.</p>";return}
+ if(!Q.length||qi>=Q.length){Q=queue();qi=0}
+ const c=Q[qi],d=day();
+ if(!c&&inPass()){d.kortKlar=1;save();route();return}
+ if(!c){app.innerHTML=`<h1>Kort</h1><p>Inga kort kvar i dag. Snyggt.</p><p class="mut">${d.kort} repetitioner i dag.</p><a class="btn y" href="#hem" style="text-decoration:none;display:inline-block">Till dagens pass</a>`;return}
+ app.innerHTML=`<p class="mut">${esc(RN[c.r])} · ${Math.min(d.kort,GOAL_KORT)} av ${GOAL_KORT} i dag · ${Q.length-qi} kvar i kön</p>
+ <div class="card">${(S.svagKo||[]).includes(c.id)?`<p class="mut" style="margin:0 0 6px">Från ditt senaste fall</p>`:""}<div class="q">${esc(c.q)}</div>${visad?`<div class="a">${esc(c.a)}</div>${c.varfor?`<div class="why"><b>Varför det spelar roll:</b> ${esc(c.varfor)}</div>`:""}${c.las||c.kalla?`<details class="las"><summary>Läs på</summary>${c.las?`<p>${esc(c.las)}</p>`:""}${c.kalla?`<div class="src">Källa: ${esc(c.kalla)}</div>`:""}</details>`:""}`:""}</div>
+ ${visad?`<div class="grade"><button class="btn g" data-g="1">Igen</button><button class="btn g" data-g="2">Svårt</button><button class="btn" data-g="3">Bra</button><button class="btn y" data-g="4">Lätt</button></div>`:`<p class="mut">Säg svaret högt först.</p><button class="btn y" id="vis" style="width:100%">Visa svar</button>`}`;
+ if(!visad)$("#vis").onclick=()=>{visad=true;v_kort()};
+ else app.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{
+  const g=+b.dataset.g,ny=!CARDS[c.id],card=cardOf(c.id)||FSRS.createEmptyCard(new Date());
+  if(g>=3)S.svagKo=(S.svagKo||[]).filter(x=>x!==c.id);const res=F.next(card,new Date(),g);CARDS[c.id]=res.card;if(ny)d.nya=(d.nya||0)+1;d.kort++;
+  if(g===1)Q.splice(Math.min(Q.length,qi+5),0,c);
+  qi++;visad=false;addXP(g>=3?3:1,c.r);if(inPass()&&d.kort>=GOAL_KORT){route();return}v_kort()});
+}
+
+let SC=null;
+function v_schema(){
+ const r=SC?.r||regFor(),D=DATA[r];if(!D){app.innerHTML="<h1>Schema</h1><p>Data saknas.</p>";return}
+ if(!SC){const dg=pick(D.diagnoser||[]);SC={r,dg,ord:[],fas:"ordna",pool:shuffle((D.schema||[]).map(s=>s.steg))}}
+ const rätt=(D.schema||[]).map(s=>s.steg);
+ if(SC.fas==="ordna"){
+  const klar=SC.ord.length===rätt.length, nästa=rätt[SC.ord.length];
+  app.innerHTML=`<p class="mut">${esc(RN[r])} · steg 1 av 2 · ordning enligt Jasmines lathund</p><h1>Ordna undersökningen</h1><p>Tryck det steg du tror kommer härnäst. Blir det fel får du en ledtråd och testar igen. Det räknas inte emot dig.</p>
+  <div class="card"><ol class="fac">${SC.ord.map(s=>`<li style="color:var(--ok)">${esc(s)}</li>`).join("")}</ol>
+  ${SC.tips?`<p class="mut" style="margin:.5em 0">${SC.tips}</p>`:""}
+  ${klar?"":`<div class="ord">${SC.pool.map((s,i)=>`<button class="chip ${SC.ord.includes(s)?"used":""}" data-i="${i}" ${SC.ord.includes(s)?"disabled":""}>${esc(s)}</button>`).join("")}</div>`}</div>
+  ${klar?`<p><b>Klart! ${SC.miss?`${SC.miss} ledtrådar på vägen. Det är så man lär sig ordningen.`:"Allt rätt på första försöket."}</b></p><p class="mut">På tentan räcker det att du motiverar varför du gör ett test. Ett steg lite tidigt är inget underkännande.</p><button class="btn y" id="nx">Vidare</button>`:""}`;
+  app.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const s=SC.pool[+b.dataset.i];
+   if(s===nästa){SC.ord.push(s);SC.tips=""}
+   else{SC.miss=(SC.miss||0)+1;const ri=rätt.indexOf(s);
+    SC.tips=`”${esc(s)}” kommer ${ri>SC.ord.length?"senare":"tidigare"}. ${SC.ord.length?`Efter ”${esc(SC.ord[SC.ord.length-1])}” kommer`:"Först kommer"} ett steg som börjar på ”${esc(nästa.slice(0,3))}…”.`}
+   v_schema()});
+  const nx=$("#nx");if(nx)nx.onclick=()=>{SC.fas="säg";v_schema()};return}
+ const dg=SC.dg;
+ if(SC.fas==="säg"){
+  app.innerHTML=`<p class="mut">${esc(RN[r])} · steg 2 av 2</p><h1>${esc(dg?.namn||"")}</h1>
+  <p>Du tror att det är detta. Gå igenom undersökningen steg för steg, högt. Säg för varje steg vad du gör och varför. Hoppa över steg som inte behövs.</p>
+  <div class="card"><ol class="fac">${(D.schema||[]).map(s=>`<li>${esc(s.steg)}${s.kalla?` <span class="mut" style="font-size:.8em">(${esc(s.kalla)})</span>`:""}</li>`).join("")}</ol></div><button class="btn y" id="fx">Visa facit</button>`;
+  $("#fx").onclick=()=>{SC.fas="facit";v_schema()};return}
+ const f=dg?.undersokning_fokus||[];
+ const per=rätt.map(s=>({s,t:f.filter(x=>(x.steg||"")===s)})).filter(x=>x.t.length);
+ const rest=f.filter(x=>!per.some(p=>p.t.includes(x)));
+ app.innerHTML=`<p class="mut">${esc(RN[r])} · facit</p><h1>${esc(dg?.namn||"")}</h1>
+ <div class="card fac">${per.map(p=>`<h3>${esc(p.s)}</h3><ul class="ul">${p.t.map(x=>`<li><b>${esc(x.test)}</b>: ${esc(x.positivt_betyder||x.varfor||"")}</li>`).join("")}</ul>`).join("")}
+ ${rest.length?`<h3>Övrigt</h3><ul class="ul">${rest.map(x=>`<li><b>${esc(x.test)}</b>: ${esc(x.positivt_betyder||"")}</li>`).join("")}</ul>`:""}</div>
+ <p>Hur gick det?</p><div class="row"><button class="btn g" data-s="1">Missade mycket</button><button class="btn" data-s="2">Det mesta</button><button class="btn y" data-s="3">Allt</button></div>`;
+ app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{day().schema=1;addXP(10*+b.dataset.s,r);SC=null;klar()});
+}
+
+let QZ=null;
+const ORD=t=>new Set(t.toLowerCase().replace(/[^a-zåäö0-9 ]/g," ").split(/\s+/).filter(w=>w.length>3));
+function unikaFynd(D,d){const andra=D.diagnoser.filter(x=>x!==d).flatMap(x=>x.kanns_igen_pa||[]).map(ORD);
+ return (d.kanns_igen_pa||[]).filter(f=>{const A=ORD(f);if(!A.size)return false;return !andra.some(B=>{let n=0;A.forEach(w=>B.has(w)&&n++);return n/Math.min(A.size,B.size)>=.5})})}
+function likNamn(a,b){const A=ORD(a),B=ORD(b);let n=0;A.forEach(w=>B.has(w)&&n++);return n>=1}
+function nyFraga(D){if(!QZ.kö||!QZ.kö.length)QZ.kö=shuffle(D.diagnoser.filter(x=>x!==QZ.sist));const d=QZ.kö.shift();QZ.sist=d;let u=unikaFynd(D,d);if(u.length<2)u=d.kanns_igen_pa||[];
+ const fynd=shuffle(u).slice(0,3);
+ const diffNamn=(d.diff||[]).map(x=>x.diagnos);
+ const nara=D.diagnoser.filter(x=>x!==d&&diffNamn.some(n=>likNamn(n,x.namn)));
+ const ovr=shuffle(D.diagnoser.filter(x=>x!==d&&!nara.includes(x)));
+ const opts=shuffle([d,...shuffle(nara).slice(0,3),...ovr].slice(0,4)).map(x=>x.namn);
+ return {d,fynd,opts}}
+function v_quiz(){
+ const r=QZ?.r||regFor(),D=DATA[r];if(!D||!(D.diagnoser||[]).length){app.innerHTML="<h1>Diagnos</h1><p>Data saknas.</p>";return}
+ if(!QZ){QZ={r,n:Math.min(8,D.diagnoser.length+2),i:0,ok:0,svar:null};QZ.it=nyFraga(D)}
+ if(QZ.i>=QZ.n){app.innerHTML=`<h1>${QZ.ok} av ${QZ.n}</h1><p>${esc(RN[r])}: minifall till diagnos.</p>
+  <h2>Förväxlingar att kunna</h2>${(D.forvaxlingar||[]).map(x=>`<div class="card"><b>${esc(x.a)}</b> eller <b>${esc(x.b)}</b>?<ul class="ul">${(x.skiljer||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`).join("")}
+  <button class="btn y" id="kl">${inPass()?"Nästa steg: muntligt fall":"Klar"}</button>`;
+  $("#kl").onclick=()=>{day().quiz=1;addXP(5+3*QZ.ok,r);QZ=null;klar()};return}
+ const it=QZ.it,dg=it.d,sv=QZ.svar;
+ const valdD=sv&&sv!==dg.namn?D.diagnoser.find(x=>x.namn===sv):null;
+ const diffRad=valdD?(dg.diff||[]).find(x=>likNamn(x.diagnos,valdD.namn)):null;
+ app.innerHTML=`<p class="mut">${esc(RN[r])} · ${QZ.i+1} av ${QZ.n}</p><div class="card"><p class="mut">Patienten berättar</p><ul class="ul q" style="font-size:1.05em">${it.fynd.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div>
+ <p>Vilken diagnos talar fynden mest för?</p>${it.opts.map((o,i)=>`<button class="opt ${sv!=null?(o===dg.namn?"r":o===sv?"w":""):""}" data-i="${i}" ${sv!=null?"disabled":""}>${esc(o)}</button>`).join("")}
+ ${sv!=null?`<div class="card"><b>${sv===dg.namn?"Rätt: ":"Det är "}${esc(dg.namn)}</b>
+  <p style="margin:6px 0 0"><span class="mut">Struktur:</span> ${esc(dg.struktur||"")}</p>
+  ${valdD?`<p style="margin:8px 0 0"><span class="mut">Varför inte ${esc(valdD.namn)}?</span> ${diffRad?esc(diffRad.skiljer_sig+". "+(diffRad.diffa_bort_med||"")):"Kolla vad som skiljer i anamnesen: "+esc((valdD.kanns_igen_pa||[]).slice(0,2).join("; "))}</p>`:""}
+  </div><button class="btn y" id="nq">Nästa</button>`:""}`;
+ app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{QZ.svar=it.opts[+b.dataset.i];if(QZ.svar===dg.namn)QZ.ok++;v_quiz()});
+ const nq=$("#nq");if(nq)nq.onclick=()=>{QZ.i++;QZ.svar=null;QZ.it=nyFraga(D);v_quiz()};
+}
+
+// ---- fall med läraren
+let FL=null, sample=null, tts=null, dict=null, tal=true;
+function fallLista(){const o=[];for(const r in DATA)(DATA[r].fall||[]).forEach(f=>o.push({r,f}));return o}
+function v_fall(){
+ if(!FL){const lst=fallLista(),reg=dagensRegion();
+  app.innerHTML=`<h1>Muntligt fall</h1><p>Som på tentan: läraren läser fallet, du svarar direkt utan att skriva först. Ca 20 minuter.</p>
+  <div class="row">${inPass()?"":`<select id="fv" aria-label="Välj fall"><option value="">Slumpa ${reg==="blandat"?"bland alla":"från "+esc(RN[reg])}</option>${lst.map((x,i)=>`<option value="${i}">${esc(RN[x.r])}: ${esc(x.f.id)}</option>`).join("")}</select>`}
+  <button class="btn y${inPass()?" start":""}" id="go">Starta fallet</button></div>
+  <p class="mut" style="margin-top:12px">${sample?"Läraren är redo.":"Läraren startar när sidan har kontakt med Claude. Utan den kör du själv och jämför med facit."}</p>`;
+  $("#go").onclick=()=>{const v=$("#fv")?.value;let x;if(v)x=lst[+v];else{const p=lst.filter(y=>reg==="blandat"||y.r===reg);x=pick(p.length?p:lst)}FL={...x,msgs:[],t0:Date.now(),busy:false,klar:false};v_fall();starta()};return}
+ const sek=Math.floor((Date.now()-FL.t0)/1000),mm=String(Math.floor(sek/60)).padStart(2,"0"),ss=String(sek%60).padStart(2,"0");
+ app.innerHTML=`<div class="row" style="justify-content:space-between"><span class="mut">${esc(RN[FL.r])} · ${esc(FL.f.id)}</span><span class="timer" id="tm">${mm}:${ss}</span></div>
+ ${sample?"":`<div class="card"><p class="mut">Fallet</p><p>${esc(FL.f.text)}</p></div>`}
+ <div class="chat" id="chat">${FL.msgs.slice(1).map(m=>`<div class="msg ${m.role==="user"?"s":"t"}">${esc(m.content)}</div>`).join("")}${FL.busy?'<div class="msg t mut">…</div>':""}</div>
+ ${FL.klar||FL.visa?facitHTML():!sample?`<div class="card"><p><b>Svara högt, fråga för fråga, utan att skriva först.</b></p><ol class="fac"><li>Vilken struktur? Motivera.</li><li>Vilken typ av smärta? Varför?</li><li>Patokinesiologi eller kinesiopatologi?</li><li>Bidragande orsaker i fallet, med motivering.</li><li>Relevanta diffar och hur du diffar bort dem.</li><li>Undersökning i programmets ordning.</li><li>Behandling utifrån fynden: dos, utförande, kontraindikation.</li></ol></div><button class="btn y start" id="visa">Visa facit</button>`:`<textarea id="sv" placeholder="Svara här"></textarea>
+ <p class="mut" id="mikinfo" style="font-size:.85em;margin:4px 0 0">${dict?"Tryck 🎙 Prata, säg ditt svar, tryck ■ Sluta och sedan Skicka.":"Prata: tryck i rutan och sedan på mikrofonen på tangentbordet. Tryck Skicka när du är klar."}</p>
+ <div class="row" style="margin-top:8px">${dict?`<button class="btn g" id="mic">🎙 Prata</button>`:""}<button class="btn y" id="skicka" ${FL.busy?"disabled":""}>Skicka</button>
+ ${tts?`<button class="btn g" id="tal">${tal?"Uppläsning på":"Uppläsning av"}</button>`:""}<button class="btn g" id="ratta" ${FL.busy?"disabled":""}>Rätta nu</button><button class="btn g" id="avbryt">Avbryt</button></div>`}`;
+ clearInterval(v_fall.iv);v_fall.iv=setInterval(()=>{const e=$("#tm");if(!e||!FL)return clearInterval(v_fall.iv);const s=Math.floor((Date.now()-FL.t0)/1000);e.textContent=String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")},1000);
+ const ch=$("#chat");if(ch)ch.lastElementChild?.scrollIntoView({block:"nearest"});
+ const sk=$("#skicka");if(sk)sk.onclick=()=>{if(dict&&$("#mic")?.dataset.on)dict.stop().catch(()=>{});const t=$("#sv").value.trim();FL.bas="";if(t)skicka(t)};
+ const rt=$("#ratta");if(rt)rt.onclick=()=>skicka("Jag är klar. Rätta nu enligt rättningsdelen i lärarfilen.",true);
+ const av=$("#avbryt");if(av)av.onclick=()=>{tts?.stop?.();FL=null;v_fall()};
+ const tl=$("#tal");if(tl)tl.onclick=()=>{tal=!tal;if(!tal)tts.stop();v_fall()};
+ const mic=$("#mic");if(mic)mic.onclick=()=>{
+  if(mic.dataset.on){dict.stop().catch(()=>{});return}
+  FL.bas=$("#sv").value;mic.textContent="… startar";
+  dict.start().catch(e=>{const r=String(e?.code||e?.message||e);$("#mikinfo").textContent=(r.includes("not_granted")?"Mikrofonen är inte tillåten.":"Mikrofonen gick inte att starta.")+" Tryck i rutan och använd mikrofonen på tangentbordet i stället.";mic.remove()});};
+ const vs=$("#visa");if(vs)vs.onclick=()=>{FL.visa=true;v_fall()};const kl=$("#klar");if(kl)kl.onclick=()=>avsluta(+kl.dataset.s||2);
+ app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>avsluta(+b.dataset.s));
+}
+function facitHTML(){const f=FL.f.facit||{},L=(a,fn)=>(a||[]).map(fn).join("");
+ return `<div class="card fac"><h2 style="margin-top:0">Facit</h2><p><b>Diagnos:</b> ${esc(FL.f.diagnos)}</p>
+ <h3>1 Struktur</h3><p>${esc(f.struktur)}</p><h3>2 Smärta</h3><p>${esc(f.smarttyp)}</p><h3>3 Patokinesiologi / kinesiopatologi</h3><p>${esc(f.patokin)}</p>
+ <h3>4 Bidragande</h3><ul class="ul">${L(f.bidragande,x=>`<li><b>${esc(x.fynd_i_fallet)}</b>: ${esc(x.varfor)}</li>`)}</ul>
+ <h3>5 Diff</h3><ul class="ul">${L(f.diff,x=>`<li><b>${esc(x.diagnos)}</b>: ${esc(x.diffa_bort_med)}</li>`)}</ul>
+ <h3>6 Undersökning</h3><ul class="ul">${L(f.undersokning,x=>`<li><b>${esc(x.steg)}: ${esc(x.test)}</b> · ${esc(x.varfor)}</li>`)}</ul>
+ <h3>7 Behandling</h3><ul class="ul">${L(f.behandling,x=>`<li><b>${esc(x.atgard)}</b>: ${esc(x.motivering)}. Dos: ${esc(x.dos)}. KI: ${esc(x.ki)}</li>`)}</ul>
+ ${(f.fallgropar||[]).length?`<h3>Fallgropar</h3><ul class="ul">${L(f.fallgropar,x=>`<li>${esc(x)}</li>`)}</ul>`:""}</div>
+ <p>Hur gick det?</p><div class="row"><button class="btn g" data-s="1">Underkänt</button><button class="btn" data-s="2">Godkänt</button><button class="btn y" data-s="3">Väl godkänt</button></div>`}
+function avsluta(s){day().fall=1;const rt=[...FL.msgs].reverse().find(m=>m.role==="assistant"&&FL.rattad);S.logs.unshift({d:today(),r:FL.r,id:FL.f.id,s,txt:(FL.rattning||"").slice(0,3000)});S.logs=S.logs.slice(0,40);addXP(30+20*s,FL.r);tts?.stop?.();analysera(FL);FL=null;if(inPass())route();else location.hash="#logg"}
+function prompt0(){return LARARE+"\n\n---\nFALLET (läs upp exakt så här):\n"+FL.f.text+"\n\nFACIT (hemligt, visa aldrig under förhöret, använd bara vid rättning):\n"+JSON.stringify({diagnos:FL.f.diagnos,...FL.f.facit})+"\n\nUndersökningsschemat för regionen i programmets ordning:\n"+(DATA[FL.r].schema||[]).map(s=>s.steg+": "+(s.punkter||[]).map(p=>p.vad).join("; ")).join("\n")+svagText()+"\n\n---\nBörja nu: säg en kort hälsning, läs upp fallet ordagrant och ställ fråga 1. Inget annat."}
+async function starta(){if(!sample)return;FL.msgs=[{role:"user",content:prompt0()}];await fraga()}
+async function skicka(t,ratta){if(!FL||FL.busy)return;FL.msgs.push({role:"user",content:t});if(ratta)FL.rattad=true;await fraga()}
+async function fraga(){FL.busy=true;v_fall();try{const r=await sample(FL.msgs,{cache:false,modelTier:"default"});FL.msgs.push({role:"assistant",content:r.text});if(FL.rattad){FL.rattning=r.text;FL.klar=true}if(tal&&tts&&!FL.klar)tts.speak(r.text.slice(0,2000),{language:"sv"}).catch(()=>{})}catch(e){FL.msgs.push({role:"assistant",content:e?.code==="rate_limited"?"Läraren behöver en paus. Vänta en minut och skicka igen.":e?.code==="bad_key"?"API-nyckeln fungerar inte. Tryck Lärare uppe till höger och klistra in den igen.":e?.code==="network"?"Ingen kontakt med internet. Försök igen.":"Kontakten med läraren bröts. Försök igen."});FL.msgs.pop&&0}FL.busy=false;if(FL)v_fall()}
+
+// ---- analys efter fallet: svagheter styr nästa pass
+function svagText(){const L=(S.svag||[]).slice(0,8);if(!L.length)return "";return "\n\nSVAGHETER FRÅN STUDENTENS TIDIGARE FALL (pressa extra på dessa när fallet ger anledning, men håll dig till fallets data):\n"+L.map(x=>"- "+x.tema+": "+x.ratt).join("\n")}
+function svagHTML(){const L=(S.svag||[]).slice(0,4);if(!L.length)return S.analys==="pågår"?`<p class="mut" style="margin-top:12px">Analyserar ditt senaste fall…</p>`:"";
+ return `<div class="card" style="margin-top:14px"><p class="mut" style="margin:0">Från dina fall, övas extra i nästa pass${(S.svagKo||[]).length?` · ${(S.svagKo||[]).length} kort först i kön`:""}</p><ul class="ul">${L.map(x=>`<li><b>${esc(x.tema)}</b>: ${esc(x.ratt)}</li>`).join("")}</ul></div>`}
+async function analysera(fl){if(!sample||!fl||fl.msgs.length<3)return;
+ const r=fl.r,kort=(DATA[r].kort||[]).map((k,i)=>(r+":"+(k.id||i))+" | "+k.q).join("\n");
+ const samtal=fl.msgs.slice(1).map(m=>(m.role==="user"?"STUDENT: ":"LÄRARE: ")+m.content).join("\n").slice(-14000);
+ const p="Du analyserar en OMT-student efter ett muntligt övningsfall. Hitta vad studenten INTE kunde eller sa fel: fel struktur, fel smärttyp, missade eller irrelevanta diffar, fel ordning i undersökningen, test som saknades eller upprepades, omotiverad behandling, påståenden utan motivering. Bara sådant som syns i samtalet. Max 5 punkter, viktigast först.\n\nFACIT:\n"+JSON.stringify({diagnos:fl.f.diagnos,...fl.f.facit}).slice(0,6000)+"\n\nSAMTALET:\n"+samtal+"\n\nKORT SOM FINNS (id | fråga):\n"+kort+"\n\nSvara ENDAST med JSON: {\"svagheter\":[{\"tema\":\"kort rubrik, max 6 ord\",\"ratt\":\"vad som är rätt, en mening, enkel svenska\",\"kort\":[\"id\",...upp till 4 id från listan som tränar just detta]}]}";
+ S.analys="pågår";save();
+ try{const a=await sample([{role:"user",content:p}],{cache:false,modelTier:"default"});const m=a.text.match(/\{[\s\S]*\}/);const j=JSON.parse(m[0]);
+  const ids=new Set(allCards().map(c=>c.id));const ny=(j.svagheter||[]).slice(0,5).map(x=>({d:today(),r,tema:String(x.tema||""),ratt:String(x.ratt||""),kort:(x.kort||[]).filter(i=>ids.has(i))}));
+  S.svag=ny.concat(S.svag||[]).slice(0,12);S.svagKo=[...new Set(ny.flatMap(x=>x.kort).concat(S.svagKo||[]))].slice(0,30);
+  const lg=S.logs.find(l=>l.id===fl.f.id&&l.d===today());if(lg)lg.svag=ny.map(x=>x.tema);
+ }catch(e){}S.analys="";save();if((location.hash||"#hem")==="#hem")route()}
+
+function v_logg(){
+ app.innerHTML=`<h1>Logg</h1><p class="mut">Dina fall och lärarens rättningar.</p>${S.logs.length?S.logs.map(l=>`<div class="card"><b>${esc(l.d)} · ${esc(RN[l.r])} · ${esc(l.id)}</b> · ${["","Underkänt","Godkänt","Väl godkänt"][l.s]||""}${l.svag?.length?`<p class="mut" style="margin:6px 0 0">Övas extra: ${esc(l.svag.join(", "))}</p>`:""}${l.txt?`<div class="a" style="font-size:16px">${esc(l.txt)}</div>`:""}</div>`).join(""):"<p>Inga fall än.</p>"}
+ <h2>Dagar</h2><div class="bars">${Object.entries(S.days).sort().reverse().slice(0,21).map(([k,d])=>`<div class="bar"><span>${esc(k.slice(5))}</span><span class="track"><span class="fill" style="display:block;width:${25*((d.kort>=GOAL_KORT)+!!d.schema+!!d.quiz+!!d.fall)}%"></span></span><span>${d.bonus?"✓":""}</span></div>`).join("")}</div>`;
+}
+
+const V={pass:v_pass,hem:v_hem,kort:v_kort,schema:v_schema,quiz:v_quiz,fall:v_fall,logg:v_logg};
+function route(){const h=(location.hash||"#hem").slice(1);const f=V[h]||v_hem;document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+(V[h]&&h!=="pass"?h:"hem")));pbar();f();window.scrollTo(0,0)}
+addEventListener("hashchange",route);
+
+async function init(){
+ loadLocal();hdr();
+ const ids=REG.map(r=>r[0]);let n=0;
+ const res=await Promise.all(ids.map(id=>fetch("data/"+id+".json").then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{n++;const e=$("#load");if(e)e.textContent="Hämtar kursmaterialet: "+n+" av "+ids.length;return j})));
+ res.forEach((j,i)=>{if(j)DATA[ids[i]]=j});
+ LARARE=await fetch("larare.md").then(r=>r.text()).catch(()=>"");
+ route();
+ connect();
+ claude.use("sample").then(s=>{sample=s;if(location.hash==="#fall"&&!FL)route()}).catch(()=>{});
+ claude.use("tts").then(t=>{tts=t}).catch(()=>{});
+ claude.use("dictation").then(d=>{dict=d;if(!d)return;d.onPartial(({text})=>{const t=$("#sv");if(t)t.value=((FL?.bas||"")+" "+text).trim()});d.onFinal(({text})=>{const t=$("#sv");if(t){FL.bas=((FL?.bas||"")+" "+text).trim();t.value=FL.bas}});d.onState(({state})=>{const m=$("#mic");if(m){m.dataset.on=state==="listening"?"1":"";m.textContent=state==="listening"?"■ Sluta (lyssnar…)":"🎙 Prata"}});if(location.hash==="#fall")route()}).catch(()=>{});
+}
+init();
+}
+</script>
+</body>
+</html>

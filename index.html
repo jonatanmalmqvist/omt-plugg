@@ -190,7 +190,7 @@ let S={xp:0,rxp:{},days:{},logs:[],region:null,upd:0}, CARDS={};
 let db=null, uid=null;
 
 function dagensRegion(){if(S.region&&S.regionDag===today())return S.region;const i=dayIdx();if(i<0)return REG[0][0];if(i<10)return REG[i][0];if(i<18)return REG[i-10][0];return "blandat"}
-function regFor(){const r=dagensRegion();return r==="blandat"?pick(Object.keys(DATA)):r}
+function regFor(){const r=dagensRegion();if(r!=="blandat")return r;const ks=Object.keys(DATA),w=ks.map(k=>1+(S.vikt?.[k]||0));let x=Math.random()*w.reduce((a,b)=>a+b,0);for(let i=0;i<ks.length;i++){x-=w[i];if(x<=0)return ks[i]}return ks[0]}
 function day(){return S.days[today()]??={kort:0,schema:0,quiz:0,fall:0}}
 function addXP(n,r){S.xp+=n;if(r)S.rxp[r]=(S.rxp[r]||0)+n;const d=day();if(!d.bonus&&stegKlart("kort")&&d.schema&&d.quiz&&d.fall){d.bonus=1;S.xp+=50}save();hdr()}
 const PASS=[["kort","Kort"],["schema","Schema"],["quiz","Diagnos"],["fall","Fall"]];
@@ -213,7 +213,7 @@ async function connect(){try{db=await claude.use("db");const u=await claude.use(
 // ---- FSRS
 const F=window.FSRS?FSRS.fsrs({enable_fuzz:true}):null;
 function cardOf(id){const c=CARDS[id];if(!c)return null;return {...c,due:new Date(c.due),last_review:c.last_review?new Date(c.last_review):undefined}}
-function allCards(){const out=[];for(const r in DATA)(DATA[r].kort||[]).forEach((k,i)=>out.push({...k,id:r+":"+(k.id||i),r}));return out}
+function allCards(){const out=[];for(const r in DATA)(DATA[r].kort||[]).forEach((k,i)=>out.push({...k,id:r+":"+(k.id||i),r}));(S.egna||[]).forEach(k=>{if(DATA[k.r])out.push(k)});return out}
 function queue(){const now=new Date(),all=allCards(),reg=regFor();const due=all.filter(c=>CARDS[c.id]&&new Date(CARDS[c.id].due)<=now);const fresh=shuffle(all.filter(c=>!CARDS[c.id]&&c.r===reg)).slice(0,Math.max(0,20-(day().nya||0)));const sv=new Set(S.svagKo||[]);const svag=all.filter(c=>sv.has(c.id));return svag.concat(shuffle(due).concat(fresh).filter(c=>!sv.has(c.id)))}
 
 // ---- vyer
@@ -235,6 +235,7 @@ function v_hem(){
  <h2 style="margin-top:18px">Nivå per kroppsdel</h2><div class="bars">${REG.map(([k,n])=>`<div class="bar ${k===r?"today":""}"><span>${n}</span><span class="track"><span class="fill" style="display:block;width:${Math.round(100*(S.rxp[k]||0)/max)}%"></span></span><span>${Math.floor((S.rxp[k]||0)/100)+1}</span></div>`).join("")}</div>
  </section></div>`;
  const ek=$("#ejk");if(ek)ek.onclick=()=>{const p=fallLista().filter(y=>y.r===S.ejKlar.r);FL={...pick(p),msgs:[],t0:Date.now(),busy:false,klar:false,ejKlar:1};location.hash="#fall";setTimeout(()=>{v_fall();starta()},0)};
+ lagesbild();
  $("#reg").onchange=e=>{S.region=e.target.value||null;S.regionDag=today();save();route()};
 }
 
@@ -258,12 +259,12 @@ function v_kort(){
 
 let SC=null;
 function v_schema(){
- const r=SC?.r||regFor(),D=DATA[r];if(!D){app.innerHTML="<h1>Schema</h1><p>Data saknas.</p>";return}
- if(!SC){const dg=pick(D.diagnoser||[]);SC={r,dg,ord:[],fas:"ordna",pool:shuffle((D.schema||[]).map(s=>s.steg))}}
+ const fk=!SC&&(S.fokus?.schema||[]).find(x=>DATA[x.r]);const r=SC?.r||fk?.r||regFor(),D=DATA[r];if(!D){app.innerHTML="<h1>Schema</h1><p>Data saknas.</p>";return}
+ if(!SC){const dg=(fk&&(D.diagnoser||[]).find(x=>likNamn(x.namn,fk.diag)))||pick(D.diagnoser||[]);SC={r,dg,ord:[],fas:"ordna",fokus:!!fk,pool:shuffle((D.schema||[]).map(s=>s.steg))}}
  const rätt=(D.schema||[]).map(s=>s.steg);
  if(SC.fas==="ordna"){
   const klar=SC.ord.length===rätt.length, nästa=rätt[SC.ord.length];
-  app.innerHTML=`<p class="mut">${esc(RN[r])} · steg 1 av 2 · ordning enligt Jasmines lathund</p><h1>Ordna undersökningen</h1><p>Tryck det steg du tror kommer härnäst. Blir det fel får du en ledtråd och testar igen. Det räknas inte emot dig.</p>
+  app.innerHTML=`<p class="mut">${esc(RN[r])} · steg 1 av 2 · ordning enligt Jasmines lathund${SC.fokus?" · <b>från ditt senaste fall</b>":""}</p><h1>Ordna undersökningen</h1><p>Tryck det steg du tror kommer härnäst. Blir det fel får du en ledtråd och testar igen. Det räknas inte emot dig.</p>
   <div class="card"><ol class="fac">${SC.ord.map(s=>`<li style="color:var(--ok)">${esc(s)}</li>`).join("")}</ol>
   ${SC.tips?`<p class="mut" style="margin:.5em 0">${SC.tips}</p>`:""}
   ${klar?"":`<div class="ord">${SC.pool.map((s,i)=>`<button class="chip ${SC.ord.includes(s)?"used":""}" data-i="${i}" ${SC.ord.includes(s)?"disabled":""}>${esc(s)}</button>`).join("")}</div>`}</div>
@@ -287,7 +288,7 @@ function v_schema(){
  <div class="card fac">${per.map(p=>`<h3>${esc(p.s)}</h3><ul class="ul">${p.t.map(x=>`<li><b>${esc(x.test)}</b>: ${esc(x.positivt_betyder||x.varfor||"")}</li>`).join("")}</ul>`).join("")}
  ${rest.length?`<h3>Övrigt</h3><ul class="ul">${rest.map(x=>`<li><b>${esc(x.test)}</b>: ${esc(x.positivt_betyder||"")}</li>`).join("")}</ul>`:""}</div>
  <p>Hur gick det?</p><div class="row"><button class="btn g" data-s="1">Missade mycket</button><button class="btn" data-s="2">Det mesta</button><button class="btn y" data-s="3">Allt</button></div>`;
- app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{day().schema=1;addXP(10*+b.dataset.s,r);SC=null;klar()});
+ app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>{if(SC.fokus&&S.fokus)S.fokus.schema=(S.fokus.schema||[]).slice(1);day().schema=1;addXP(10*+b.dataset.s,r);SC=null;klar()});
 }
 
 let QZ=null;
@@ -303,12 +304,12 @@ function nyFraga(D){if(!QZ.kö||!QZ.kö.length)QZ.kö=shuffle(D.diagnoser.filter
  const opts=shuffle([d,...shuffle(nara).slice(0,3),...ovr].slice(0,4)).map(x=>x.namn);
  return {d,fynd,opts}}
 function v_quiz(){
- const r=QZ?.r||regFor(),D=DATA[r];if(!D||!(D.diagnoser||[]).length){app.innerHTML="<h1>Diagnos</h1><p>Data saknas.</p>";return}
- if(!QZ){QZ={r,n:Math.min(8,D.diagnoser.length+2),i:0,ok:0,svar:null};QZ.it=nyFraga(D)}
+ const fk=!QZ&&(S.fokus?.quiz||[]).find(x=>DATA[x.r]);const r=QZ?.r||fk?.r||regFor(),D=DATA[r];if(!D||!(D.diagnoser||[]).length){app.innerHTML="<h1>Diagnos</h1><p>Data saknas.</p>";return}
+ if(!QZ){QZ={r,n:Math.min(8,D.diagnoser.length+2),i:0,ok:0,svar:null,fokus:!!fk};if(fk){const f=(fk.diag||[]).map(n=>D.diagnoser.find(x=>likNamn(x.namn,n))).filter(Boolean);QZ.kö=f.concat(shuffle(D.diagnoser.filter(x=>!f.includes(x))))}QZ.it=nyFraga(D)}
  if(QZ.i>=QZ.n){app.innerHTML=`<h1>${QZ.ok} av ${QZ.n}</h1><p>${esc(RN[r])}: minifall till diagnos.</p>
   <h2>Förväxlingar att kunna</h2>${(D.forvaxlingar||[]).map(x=>`<div class="card"><b>${esc(x.a)}</b> eller <b>${esc(x.b)}</b>?<ul class="ul">${(x.skiljer||[]).map(s=>`<li>${esc(s)}</li>`).join("")}</ul></div>`).join("")}
   <button class="btn y" id="kl">${inPass()?"Nästa steg: muntligt fall":"Klar"}</button>`;
-  $("#kl").onclick=()=>{day().quiz=1;addXP(5+3*QZ.ok,r);QZ=null;klar()};return}
+  $("#kl").onclick=()=>{if(QZ.fokus&&S.fokus)S.fokus.quiz=(S.fokus.quiz||[]).slice(1);day().quiz=1;addXP(5+3*QZ.ok,r);QZ=null;klar()};return}
  const it=QZ.it,dg=it.d,sv=QZ.svar;
  const valdD=sv&&sv!==dg.namn?D.diagnoser.find(x=>x.namn===sv):null;
  const diffRad=valdD?(dg.diff||[]).find(x=>likNamn(x.diagnos,valdD.namn)):null;
@@ -362,7 +363,7 @@ function facitHTML(){const f=FL.f.facit||{},L=(a,fn)=>(a||[]).map(fn).join("");
  <h3>7 Behandling</h3><ul class="ul">${L(f.behandling,x=>`<li><b>${esc(x.atgard)}</b>: ${esc(x.motivering)}. Dos: ${esc(x.dos)}. KI: ${esc(x.ki)}</li>`)}</ul>
  ${(f.fallgropar||[]).length?`<h3>Fallgropar</h3><ul class="ul">${L(f.fallgropar,x=>`<li>${esc(x)}</li>`)}</ul>`:""}</div>
  <p>Hur gick det?</p><div class="row"><button class="btn g" data-s="1">Underkänt</button><button class="btn" data-s="2">Godkänt</button><button class="btn y" data-s="3">Väl godkänt</button></div>`}
-function avsluta(s){const ek=FL.ejKlar&&S.ejKlar;if(ek){(S.days[S.ejKlar.d]??={kort:0,schema:0,quiz:0,fall:0}).fall=1;delete S.ejKlar}else day().fall=1;const rt=[...FL.msgs].reverse().find(m=>m.role==="assistant"&&FL.rattad);S.logs.unshift({d:today(),r:FL.r,id:FL.f.id,s,txt:(FL.rattning||"").slice(0,3000)});S.logs=S.logs.slice(0,40);addXP(30+20*s,FL.r);tts?.stop?.();analysera(FL);FL=null;if(ek)location.hash="#hem";else if(inPass())route();else location.hash="#logg"}
+function avsluta(s){const ek=FL.ejKlar&&S.ejKlar;if(ek){(S.days[S.ejKlar.d]??={kort:0,schema:0,quiz:0,fall:0}).fall=1;delete S.ejKlar}else day().fall=1;const rt=[...FL.msgs].reverse().find(m=>m.role==="assistant"&&FL.rattad);S.logs.unshift({d:today(),r:FL.r,id:FL.f.id,s,txt:(FL.rattning||"").slice(0,3000)});S.logs=S.logs.slice(0,40);addXP(30+20*s,FL.r);tts?.stop?.();FL.s=s;analysera(FL);FL=null;if(ek)location.hash="#hem";else if(inPass())route();else location.hash="#logg"}
 function prompt0(){return LARARE+"\n\n---\nFALLET (läs upp exakt så här):\n"+FL.f.text+"\n\nFACIT (hemligt, visa aldrig under förhöret, använd bara vid rättning):\n"+JSON.stringify({diagnos:FL.f.diagnos,...FL.f.facit})+"\n\nUndersökningsschemat för regionen i programmets ordning:\n"+(DATA[FL.r].schema||[]).map(s=>s.steg+": "+(s.punkter||[]).map(p=>p.vad).join("; ")).join("\n")+svagText()+"\n\n---\nBörja nu: säg en kort hälsning, läs upp fallet ordagrant och ställ fråga 1. Inget annat."}
 async function starta(){if(!sample)return;FL.msgs=[{role:"user",content:prompt0()}];await fraga()}
 async function skicka(t,ratta){if(!FL||FL.busy)return;FL.msgs.push({role:"user",content:t});if(ratta)FL.rattad=true;await fraga()}
@@ -370,21 +371,48 @@ async function fraga(){FL.busy=true;v_fall();try{const r=await sample(FL.msgs,{c
 
 // ---- analys efter fallet: svagheter styr nästa pass
 function svagText(){const L=(S.svag||[]).slice(0,8);if(!L.length)return "";return "\n\nSVAGHETER FRÅN STUDENTENS TIDIGARE FALL (pressa extra på dessa när fallet ger anledning, men håll dig till fallets data):\n"+L.map(x=>"- "+x.tema+": "+x.ratt).join("\n")}
-function svagHTML(){const L=(S.svag||[]).slice(0,4);if(!L.length)return S.analys==="pågår"?`<p class="mut" style="margin-top:12px">Analyserar ditt senaste fall…</p>`:"";
+function svagHTML(){const A=S.andrat&&(new Date(today())-new Date(S.andrat.d))/864e5<3&&S.andrat.rader?.length?`<div class="card" style="margin-top:14px"><p class="mut" style="margin:0">Ändrat efter ditt fall ${esc(S.andrat.d.slice(5))} (${esc(RN[S.andrat.r]||"")})</p><ul class="ul">${S.andrat.rader.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:"";const G=S.lage?`<div class="card" style="margin-top:14px"><p class="mut" style="margin:0">Lägesbild ${esc(S.lage.d.slice(5))}</p><p style="margin:6px 0 0">${esc(S.lage.text)}</p></div>`:"";return (S.analys==="pågår"?`<p class="mut" style="margin-top:12px">Analyserar ditt senaste fall och anpassar nästa pass…</p>`:"")+A+G+svagLista()}
+function svagLista(){const L=(S.svag||[]).filter(x=>(new Date(today())-new Date(x.d))/864e5<7).slice(0,4);if(!L.length)return "";
  return `<div class="card" style="margin-top:14px"><p class="mut" style="margin:0">Från dina fall, övas extra i nästa pass${(S.svagKo||[]).length?` · ${(S.svagKo||[]).length} kort först i kön`:""}</p><ul class="ul">${L.map(x=>`<li><b>${esc(x.tema)}</b>: ${esc(x.ratt)}</li>`).join("")}</ul></div>`}
 async function analysera(fl){if(!sample||!fl||fl.msgs.length<3)return;
- const r=fl.r,kort=(DATA[r].kort||[]).map((k,i)=>(r+":"+(k.id||i))+" | "+k.q).join("\n");
+ const r=fl.r,D=DATA[r],kort=allCards().filter(c=>c.r===r).map(c=>c.id+" | "+c.q).join("\n");
  const samtal=fl.msgs.slice(1).map(m=>(m.role==="user"?"STUDENT: ":"LÄRARE: ")+m.content).join("\n").slice(-14000);
- const p="Du analyserar en OMT-student efter ett muntligt övningsfall. Hitta vad studenten INTE kunde eller sa fel: fel struktur, fel smärttyp, missade eller irrelevanta diffar, fel ordning i undersökningen, test som saknades eller upprepades, omotiverad behandling, påståenden utan motivering. Bara sådant som syns i samtalet. Max 5 punkter, viktigast först.\n\nFACIT:\n"+JSON.stringify({diagnos:fl.f.diagnos,...fl.f.facit}).slice(0,6000)+"\n\nSAMTALET:\n"+samtal+"\n\nKORT SOM FINNS (id | fråga):\n"+kort+"\n\nSvara ENDAST med JSON: {\"svagheter\":[{\"tema\":\"kort rubrik, max 6 ord\",\"ratt\":\"vad som är rätt, en mening, enkel svenska\",\"kort\":[\"id\",...upp till 4 id från listan som tränar just detta]}]}";
+ const p="Du analyserar en OMT-student efter ett muntligt övningsfall och styr vad studenten ska öva härnäst. Hitta vad studenten INTE kunde eller sa fel: fel struktur, fel smärttyp, missade eller irrelevanta diffar, fel ordning i undersökningen, test som saknades eller upprepades, omotiverad behandling, påståenden utan motivering. Bara sådant som syns i samtalet. Max 5 punkter, viktigast först. Studentens betyg på fallet: "+(["","underkänt","godkänt","väl godkänt"][fl.s]||"okänt")+".\n\nFACIT:\n"+JSON.stringify({diagnos:fl.f.diagnos,...fl.f.facit}).slice(0,6000)+"\n\nSAMTALET:\n"+samtal+"\n\nKORT SOM FINNS (id | fråga):\n"+kort+"\n\nDIAGNOSER I APPEN FÖR DENNA KROPPSDEL:\n"+(D.diagnoser||[]).map(d=>d.namn).join("\n")+
+ "\n\nREGLER FÖR NYA KORT: bara när en svaghet saknar passande kort. Frågan är en klinisk situation, en fråga. Svaret 15-20 ord. varfor = en mening om varför det spelar roll på tentan. las = 3-6 meningar att läsa på, enkel svenska. Namnge muskler, nerver och test exakt. Max 3 nya kort. Hitta inte på fakta som inte stöds av facit eller vedertagen OMT-kunskap."+
+ "\n\nSvara ENDAST med JSON: {\"svagheter\":[{\"tema\":\"kort rubrik, max 6 ord\",\"ratt\":\"vad som är rätt, en mening, enkel svenska\",\"kort\":[\"upp till 4 id från listan som tränar just detta\"]}],\"nya_kort\":[{\"q\":\"\",\"a\":\"\",\"varfor\":\"\",\"las\":\"\"}],\"schema_fokus\":\"en diagnos från listan om undersökningens ordning eller test brast, annars null\",\"quiz_fokus\":[\"upp till 3 diagnoser från listan som studenten blandade ihop eller missade som diff\"]}";
  S.analys="pågår";save();
  try{const a=await sample([{role:"user",content:p}],{cache:false,modelTier:"default"});const m=a.text.match(/\{[\s\S]*\}/);const j=JSON.parse(m[0]);
-  const ids=new Set(allCards().map(c=>c.id));const ny=(j.svagheter||[]).slice(0,5).map(x=>({d:today(),r,tema:String(x.tema||""),ratt:String(x.ratt||""),kort:(x.kort||[]).filter(i=>ids.has(i))}));
-  S.svag=ny.concat(S.svag||[]).slice(0,12);S.svagKo=[...new Set(ny.flatMap(x=>x.kort).concat(S.svagKo||[]))].slice(0,30);
-  const lg=S.logs.find(l=>l.id===fl.f.id&&l.d===today());if(lg)lg.svag=ny.map(x=>x.tema);
+  const ids=new Set(allCards().map(c=>c.id)),nu=Date.now();
+  const nyK=(j.nya_kort||[]).filter(k=>k&&k.q&&k.a).slice(0,3).map((k,i)=>({id:"egen:"+nu+"-"+i,r,q:String(k.q),a:String(k.a),varfor:String(k.varfor||""),las:String(k.las||""),kalla:"Skrivet efter ditt fall "+today()+" ("+fl.f.id+")"}));
+  S.egna=(S.egna||[]).concat(nyK);
+  const ny=(j.svagheter||[]).slice(0,5).map(x=>({d:today(),r,tema:String(x.tema||""),ratt:String(x.ratt||""),kort:(x.kort||[]).filter(i=>ids.has(i))}));
+  S.svag=ny.concat(S.svag||[]).slice(0,30);
+  const ko=nyK.map(k=>k.id).concat(ny.flatMap(x=>x.kort));
+  S.svagKo=[...new Set(ko.concat(S.svagKo||[]))].slice(0,30);
+  const dn=n=>(D.diagnoser||[]).find(x=>likNamn(x.namn,String(n||"")));
+  S.fokus=S.fokus||{schema:[],quiz:[]};
+  const sf=j.schema_fokus&&dn(j.schema_fokus);if(sf)S.fokus.schema=[{r,diag:sf.namn}].concat(S.fokus.schema||[]).slice(0,4);
+  const qf=(j.quiz_fokus||[]).map(dn).filter(Boolean).map(x=>x.namn);if(qf.length)S.fokus.quiz=[{r,diag:qf}].concat(S.fokus.quiz||[]).slice(0,4);
+  S.vikt=S.vikt||{};S.vikt[r]=Math.max(0,(S.vikt[r]||0)+(fl.s===1?3:fl.s===2?1:-1)+Math.min(2,ny.length>=3?1:0));
+  const kn=n=>n.split(/ \/ | \(|, /)[0].trim();const rader=[];
+  if(nyK.length)rader.push(nyK.length===1?"1 nytt kort skrivet för det du missade":nyK.length+" nya kort skrivna för det du missade");
+  const fr=ko.length;if(fr)rader.push(fr+" kort först i kön i nästa pass");
+  if(sf)rader.push("Schemat i nästa pass: undersökningen vid "+kn(sf.namn).toLowerCase()+" ("+RN[r]+")");
+  if(qf.length)rader.push("Diagnosquizet: "+qf.map(kn).join(" och ")+" kommer först");
+  if(fl.s===1)rader.push(RN[r]+" kommer oftare i den blandade perioden före tentan");
+  S.andrat={d:today(),r,rader};
+  const lg=S.logs.find(l=>l.id===fl.f.id&&l.d===today());if(lg){lg.svag=ny.map(x=>x.tema);lg.andrat=rader}
  }catch(e){}S.analys="";save();if((location.hash||"#hem")==="#hem")route()}
 
+// ---- lägesbild var tredje dag
+async function lagesbild(){if(!sample||S.lagePagar)return;const L=S.svag||[];if(L.length<4)return;
+ if(S.lage&&(new Date(today())-new Date(S.lage.d))/864e5<3)return;
+ S.lagePagar=1;
+ const p="Du är lärare för en fysioterapeutstudent inför en muntlig omtenta i OMT 13 januari. Här är svagheter som analyserats fram efter studentens muntliga övningsfall, nyast först (datum, kroppsdel, tema, vad som är rätt):\n"+L.map(x=>x.d+" | "+(RN[x.r]||x.r)+" | "+x.tema+" | "+x.ratt).join("\n")+"\n\nBetyg per fall: "+S.logs.slice(0,15).map(l=>l.d+" "+(RN[l.r]||l.r)+" "+(["","U","G","VG"][l.s]||"")).join(", ")+"\n\nSkriv en kort lägesbild på enkel svenska, 3-5 meningar, du-form: vilka fel som återkommer, vad som verkar fixat (tema som inte kommit tillbaka i senare fall), och den enda viktigaste sak att fokusera på kommande tre dagar. Ingen inledning, inga rubriker, inga listor.";
+ try{const a=await sample([{role:"user",content:p}],{cache:false,modelTier:"default"});S.lage={d:today(),text:a.text.trim().slice(0,1200)};save();if((location.hash||"#hem")==="#hem")route()}catch(e){}S.lagePagar=0}
+
 function v_logg(){
- app.innerHTML=`<h1>Logg</h1><p class="mut">Dina fall och lärarens rättningar.</p>${S.logs.length?S.logs.map(l=>`<div class="card"><b>${esc(l.d)} · ${esc(RN[l.r])} · ${esc(l.id)}</b> · ${["","Underkänt","Godkänt","Väl godkänt"][l.s]||""}${l.svag?.length?`<p class="mut" style="margin:6px 0 0">Övas extra: ${esc(l.svag.join(", "))}</p>`:""}${l.txt?`<div class="a" style="font-size:16px">${esc(l.txt)}</div>`:""}</div>`).join(""):"<p>Inga fall än.</p>"}
+ app.innerHTML=`<h1>Logg</h1><p class="mut">Dina fall och lärarens rättningar.</p>${S.logs.length?S.logs.map(l=>`<div class="card"><b>${esc(l.d)} · ${esc(RN[l.r])} · ${esc(l.id)}</b> · ${["","Underkänt","Godkänt","Väl godkänt"][l.s]||""}${l.svag?.length?`<p class="mut" style="margin:6px 0 0">Övas extra: ${esc(l.svag.join(", "))}</p>`:""}${l.andrat?.length?`<p class="mut" style="margin:4px 0 0">Ändrat: ${esc(l.andrat.join(" · "))}</p>`:""}${l.txt?`<div class="a" style="font-size:16px">${esc(l.txt)}</div>`:""}</div>`).join(""):"<p>Inga fall än.</p>"}
  <h2>Dagar</h2><div class="bars">${Object.entries(S.days).sort().reverse().slice(0,21).map(([k,d])=>`<div class="bar"><span>${esc(k.slice(5))}</span><span class="track"><span class="fill" style="display:block;width:${25*((d.kort>=GOAL_KORT)+!!d.schema+!!d.quiz+!!d.fall)}%"></span></span><span>${d.bonus?"✓":""}</span></div>`).join("")}</div>`;
 }
 

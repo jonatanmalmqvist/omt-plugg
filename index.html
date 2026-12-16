@@ -108,7 +108,7 @@ async function sample(msgs){
   if(r.status===400)r=await send(false); // reserv om reservmodellen inte godtas
  }catch(e){throw {code:"network",message:String(e)}}
  if(r.status===429)throw {code:"rate_limited"};
- if(r.status===401)throw {code:"bad_key",message:"Nyckeln fungerar inte"};
+ if(r.status===401){dodNyckel(k);throw {code:"bad_key",message:"Nyckeln fungerar inte. Lägg in den nya med knappen uppe till höger."}}
  if(!r.ok)throw {code:"http_"+r.status,message:await r.text()};
  const j=await r.json();
  if(j.stop_reason==="refusal")throw {code:"refusal"};
@@ -177,6 +177,10 @@ async function skicka(){
 Storage.prototype.setItem=function(k,v){sset.call(this,k,v);if(this===localStorage&&(k==="omt_s"||k==="omt_c")){clearTimeout(pt);pt=setTimeout(skicka,2500)}};
 let dold=0;addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){dold=Date.now();if(pt){clearTimeout(pt);pt=null;skicka()}}else if(dold&&Date.now()-dold>60000&&!busy&&!pt){if(hamta())location.reload()}});
 hamta();
+// Raderad nyckel: ta bort den här och i synken, om ingen annan enhet redan lagt in en ny
+function dodNyckel(bad){hamta();if(key()===bad){localStorage.removeItem(KEY);skicka()}visa()}
+function kollaNyckel(){const k=key();if(!k)return;fetch("https://api.anthropic.com/v1/models?limit=1",{headers:{"x-api-key":k,"anthropic-version":"2023-06-01","anthropic-dangerous-direct-browser-access":"true"}}).then(r=>{if(r.status===401)dodNyckel(k)}).catch(()=>{})}
+addEventListener("DOMContentLoaded",kollaNyckel);
 
 // Flytt av framsteg från Claude-versionen (en gång per telefon)
 try{const x=new XMLHttpRequest();x.open("GET","flytt.json?"+Date.now(),false);x.send();

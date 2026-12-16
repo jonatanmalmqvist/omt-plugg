@@ -127,6 +127,7 @@ const tts={
 // Diktering med telefonens taligenkänning (Safari/Chrome)
 function mkDict(){
  const SR=window.SpeechRecognition||window.webkitSpeechRecognition; if(!SR)return null;
+ if(navigator.standalone)return null; // iPhone-hemskärmsapp: taligenkänningen hänger sig, tangentbordets mikrofon används i stället
  let rec=null,on=false,P=()=>{},F=()=>{},St=()=>{};
  const d={
   onPartial(f){P=f},onFinal(f){F=f},onState(f){St=f},
@@ -138,7 +139,8 @@ function mkDict(){
     if(fin)F({text:fin.trim()});P({text:tmp.trim()})};
    rec.onerror=e=>{if(!on)rej({code:e.error==="not-allowed"?"not_granted":e.error})};
    rec.onend=()=>{on=false;St({state:"idle"})};
-   try{rec.start()}catch(e){rej(e)}})},
+   try{rec.start()}catch(e){rej(e)}
+   setTimeout(()=>{if(!on){try{rec.abort()}catch(e){}rej({code:"timeout"})}},4000)})},
   stop(){try{rec&&rec.stop()}catch(e){}return Promise.resolve()}
  };
  return d;

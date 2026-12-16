@@ -144,6 +144,18 @@ function mkDict(){
  return d;
 }
 
+
+// Flytt av framsteg från Claude-versionen (en gång per telefon)
+try{const x=new XMLHttpRequest();x.open("GET","flytt.json?"+Date.now(),false);x.send();
+ if(x.status===200){const F=JSON.parse(x.responseText),flag="omt_flytt_"+F.id;
+  if(!localStorage.getItem(flag)){
+   const s=JSON.parse(localStorage.getItem("omt_s")||"{}"),c=JSON.parse(localStorage.getItem("omt_c")||"{}");
+   s.xp=(s.xp||0)+(F.S.xp||0);s.rxp=s.rxp||{};for(const k in F.S.rxp)s.rxp[k]=(s.rxp[k]||0)+F.S.rxp[k];
+   s.days=s.days||{};for(const d in F.S.days)if(!s.days[d])s.days[d]=F.S.days[d];
+   if(F.S.ejKlar&&!s.days[F.S.ejKlar.d]?.fall)s.ejKlar=F.S.ejKlar;
+   for(const k in F.C)if(!c[k])c[k]=F.C[k];
+   localStorage.setItem("omt_s",JSON.stringify(s));localStorage.setItem("omt_c",JSON.stringify(c));localStorage.setItem(flag,"1")}}}catch(e){}
+
 window.claude={use:async n=>n==="sample"?(key()?sample:null):n==="tts"?("speechSynthesis" in window?tts:null):n==="dictation"?mkDict():null};
 
 // Knapp i sidhuvudet för nyckeln
@@ -214,6 +226,7 @@ function v_hem(){
  <p class="mut">${i>=0?"Dag "+(i+1)+" av 20 · ":""}${kvar} dagar till omtentan</p>
  <h1>${r==="blandat"?"Blandat, som på tentan":esc(RN[r])}</h1>
  <div class="row"><select id="reg" aria-label="Byt kroppsdel"><option value="">Dagens plan</option>${REG.map(([k,n])=>`<option value="${k}" ${S.region===k&&S.regionDag===today()?"selected":""} ${DATA[k]?"":"disabled"}>${n}${DATA[k]?"":" (saknas)"}</option>`).join("")}</select></div>
+ ${S.ejKlar&&DATA[S.ejKlar.r]?`<div class="card" style="margin-top:14px"><p style="margin:0 0 8px"><b>Gårdagens pass (${esc(RN[S.ejKlar.r])}) har kvar: muntligt fall.</b> Gör det först, sedan dagens pass.</p><button class="btn y" id="ejk">Gör ${esc(RN[S.ejKlar.r]).toLowerCase()}fallet</button></div>`:""}
  ${(()=>{const n=nastaSteg();return n<0?`<p style="margin-top:16px"><b>Dagens pass är klart.</b> ${d.bonus?"+50 XP.":""} Bra jobbat.</p><a class="btn g start" href="#pass" style="text-decoration:none;text-align:center">Visa sammanfattning</a>`:`<a class="btn y start" href="#pass" style="text-decoration:none;text-align:center">${n===0&&!d.kort?"Starta dagens pass":"Fortsätt passet · steg "+(n+1)+" av 4"}</a>`})()}
  <div class="mini">${st.map(([h,t,s,ok])=>`<span>${ok?"✓":"○"} <b>${t}</b></span>`).join("")}</div>
  ${svagHTML()}
@@ -221,6 +234,7 @@ function v_hem(){
  </section><section class="panel"><p class="mut">Totalt</p><div class="big">${S.xp}</div><p>XP · streak ${streak()} dagar</p>
  <h2 style="margin-top:18px">Nivå per kroppsdel</h2><div class="bars">${REG.map(([k,n])=>`<div class="bar ${k===r?"today":""}"><span>${n}</span><span class="track"><span class="fill" style="display:block;width:${Math.round(100*(S.rxp[k]||0)/max)}%"></span></span><span>${Math.floor((S.rxp[k]||0)/100)+1}</span></div>`).join("")}</div>
  </section></div>`;
+ const ek=$("#ejk");if(ek)ek.onclick=()=>{const p=fallLista().filter(y=>y.r===S.ejKlar.r);FL={...pick(p),msgs:[],t0:Date.now(),busy:false,klar:false,ejKlar:1};location.hash="#fall";setTimeout(()=>{v_fall();starta()},0)};
  $("#reg").onchange=e=>{S.region=e.target.value||null;S.regionDag=today();save();route()};
 }
 
@@ -348,7 +362,7 @@ function facitHTML(){const f=FL.f.facit||{},L=(a,fn)=>(a||[]).map(fn).join("");
  <h3>7 Behandling</h3><ul class="ul">${L(f.behandling,x=>`<li><b>${esc(x.atgard)}</b>: ${esc(x.motivering)}. Dos: ${esc(x.dos)}. KI: ${esc(x.ki)}</li>`)}</ul>
  ${(f.fallgropar||[]).length?`<h3>Fallgropar</h3><ul class="ul">${L(f.fallgropar,x=>`<li>${esc(x)}</li>`)}</ul>`:""}</div>
  <p>Hur gick det?</p><div class="row"><button class="btn g" data-s="1">Underkänt</button><button class="btn" data-s="2">Godkänt</button><button class="btn y" data-s="3">Väl godkänt</button></div>`}
-function avsluta(s){day().fall=1;const rt=[...FL.msgs].reverse().find(m=>m.role==="assistant"&&FL.rattad);S.logs.unshift({d:today(),r:FL.r,id:FL.f.id,s,txt:(FL.rattning||"").slice(0,3000)});S.logs=S.logs.slice(0,40);addXP(30+20*s,FL.r);tts?.stop?.();analysera(FL);FL=null;if(inPass())route();else location.hash="#logg"}
+function avsluta(s){const ek=FL.ejKlar&&S.ejKlar;if(ek){(S.days[S.ejKlar.d]??={kort:0,schema:0,quiz:0,fall:0}).fall=1;delete S.ejKlar}else day().fall=1;const rt=[...FL.msgs].reverse().find(m=>m.role==="assistant"&&FL.rattad);S.logs.unshift({d:today(),r:FL.r,id:FL.f.id,s,txt:(FL.rattning||"").slice(0,3000)});S.logs=S.logs.slice(0,40);addXP(30+20*s,FL.r);tts?.stop?.();analysera(FL);FL=null;if(ek)location.hash="#hem";else if(inPass())route();else location.hash="#logg"}
 function prompt0(){return LARARE+"\n\n---\nFALLET (läs upp exakt så här):\n"+FL.f.text+"\n\nFACIT (hemligt, visa aldrig under förhöret, använd bara vid rättning):\n"+JSON.stringify({diagnos:FL.f.diagnos,...FL.f.facit})+"\n\nUndersökningsschemat för regionen i programmets ordning:\n"+(DATA[FL.r].schema||[]).map(s=>s.steg+": "+(s.punkter||[]).map(p=>p.vad).join("; ")).join("\n")+svagText()+"\n\n---\nBörja nu: säg en kort hälsning, läs upp fallet ordagrant och ställ fråga 1. Inget annat."}
 async function starta(){if(!sample)return;FL.msgs=[{role:"user",content:prompt0()}];await fraga()}
 async function skicka(t,ratta){if(!FL||FL.busy)return;FL.msgs.push({role:"user",content:t});if(ratta)FL.rattad=true;await fraga()}

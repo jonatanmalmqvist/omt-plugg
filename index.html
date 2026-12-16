@@ -158,7 +158,7 @@ function hamta(forst){ // synkront före appen, så att appen startar med senast
   if(x.status!==200){synkFel=x.status===401?"GitHub-token fungerar inte":"Synk misslyckades ("+x.status+")";return}
   const j=JSON.parse(x.responseText);sha=j.sha;const R=JSON.parse(b64d(j.content));
   const L=JSON.parse(localStorage.getItem("omt_s")||"{}");
-  if(R.key&&!key())localStorage.setItem(KEY,R.key);
+  if(R.key&&R.key!==key())localStorage.setItem(KEY,R.key);
   if(R.S&&(forst||(R.S.upd||0)>(L.upd||0))){sset.call(localStorage,"omt_s",JSON.stringify(R.S));sset.call(localStorage,"omt_c",JSON.stringify(R.C||{}));return true}
  }catch(e){synkFel="Ingen kontakt med GitHub"}
 }
